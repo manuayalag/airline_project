@@ -61,7 +61,7 @@ python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (ap
 - After UI changes: `python -m pytest tests/test_ui_smoke.py`, then `ux_test` (0 axe violations, all tasks pass) and update `UX_TEST_REPORT.md`.
 
 ## Git and GitHub
-- Remote: `https://github.com/manuayalag/airline_project` (public), branch `main`. Commit or push only when the user asks.
+- Remote: `https://github.com/manuayalag/airline_project` (private, by Manu's decision: it holds the class materials), branch `main`. Commit or push only when the user asks.
 - Before every push check that `git ls-files | grep -i env` is empty: the key must never reach GitHub.
 - Not committed (see `.gitignore`): `.env`, SQLite databases (rebuild with `build_db` and `agents.run`), UX screenshots, video renders.
 
