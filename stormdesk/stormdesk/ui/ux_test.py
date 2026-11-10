@@ -162,10 +162,12 @@ def tasks(page: Page, port: int) -> list[dict]:
 
     def t_inbox_role():
         page.goto(f"http://localhost:{port}/inbox", wait_until="domcontentloaded"); wait_idle(page)
+        jump(page, "Day 2 18:00 · Closure risk")             # whole day, whatever moment earlier tasks left
         page.locator('[data-testid="stSelectbox"]', has_text="Sign in as").click()
         page.get_by_role("option", name="Crew scheduling manager").click(); wait_idle(page)
-        body = page.locator('[data-testid="stMain"]').inner_text()
-        found = "Position reserve crews" in body or "crew assignment" in body
+        has = lambda b: "Position reserve crews" in b or "crew assignment" in b
+        body = until(lambda: (lambda b: b if has(b) else None)(page.locator('[data-testid="stMain"]').inner_text())) or             page.locator('[data-testid="stMain"]').inner_text()
+        found = has(body)
         batched = "batches" in body and "Cycle " in body
         return found and batched, f"pending item found: {found}; grouped by cycle: {batched}"
 
@@ -173,6 +175,7 @@ def tasks(page: Page, port: int) -> list[dict]:
         def run():
             page.goto(f"http://localhost:{port}/assistant", wait_until="domcontentloaded"); wait_idle(page, 240000)
             box = page.locator('[data-testid="stChatInputTextArea"]')
+            box.wait_for(state="visible", timeout=240000)        # the first visit builds the storm state
             box.fill(msg); box.press("Enter"); wait_idle(page)
             msgs = page.locator('[data-testid="stChatMessage"]').all_inner_texts()
             reply = msgs[-1] if msgs else ""

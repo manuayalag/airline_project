@@ -38,6 +38,7 @@ html, body, [data-testid="stApp"] {font-family:'Plus Jakarta Sans',system-ui,san
 [data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {color:var(--dim) !important;opacity:1 !important}
 [data-testid="stMain"] button {transition:scale 150ms ease-out, background-color 150ms ease-out}
 [data-testid="stMain"] button:not(:disabled):active {scale:.96}
+[data-testid="stBaseButton-primary"] p, [data-testid="stBaseButton-primary"] span {color:#0B111E !important;font-weight:700}
 code, .mono {font-family:'JetBrains Mono',Consolas,monospace}
 
 @keyframes rise {from {opacity:0;filter:blur(4px);transform:translateY(12px)} to {opacity:1;filter:blur(0);transform:none}}

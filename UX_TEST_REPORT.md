@@ -73,3 +73,20 @@ Use [USER_TEST_KIT.md](USER_TEST_KIT.md): 8 tasks, Single Ease Question per task
 
 ## 7. Live Demo (added after user feedback: "the UI is horrible, I don't understand anything")
 The analysis pages answered *how good is the plan*; the user needed to *watch the storm*. The new default page tells it as a story: plain-English banner per event, departures board, one card per agent (active or standing by), and the people who must act. Motion follows the `better-ui` recipes (300 ms ease-out entrances staggered 100 ms, 150 ms press scale, count-up numbers, flash on changed flights) and is switched off under `prefers-reduced-motion`. Result of the final sweep: 0 axe violations, 0 overflow on desktop, laptop, tablet and phone, autoplay verified in a browser. Human testing of this page is still to do with `USER_TEST_KIT.md`.
+
+## 8. Round three (2026-11-10): Airport 3D, Stakeholders, How it thinks, Simulator, one dark theme
+| Measure | Result |
+|---|---|
+| Views tested | 84 (14 pages; 3 storm moments on desktop; laptop, tablet and phone) |
+| App exceptions | 0 |
+| Horizontal overflow | 0 |
+| Median page load | 3.8 s |
+| User tasks (real browser) | 13 / 13 (3 new: Airport 3D ramp and human-only call, crew scheduling perspective, simulator responds to a storm change) |
+| axe, colour contrast | 4 nodes found (white text on the red BLOCKED chip and on the emerald primary button); fixed with dark text and re-checked: 0 |
+| axe, `list` / `listitem` | 1 + 10-14 nodes on every page, all in `stSidebarNavItems`: Streamlit's markup for navigation **sections** puts section headers inside the list. Framework behaviour, not fixable in app code; kept because grouping the 14 pages into Watch / Decide / Understand / Operate is the bigger usability win |
+| Console errors | 156: 154 are the framework's `/_stcore/health` 404 (section 2), 2 network suspensions during screenshots |
+
+**Found by the tests in this round**
+- deck.gl `PathLayer` draws runways and taxiways hundreds of pixels wide in headless Chrome. Lines are now drawn as polygons of the real width (`ribbon()` in `ui/airport.py`), which renders the same everywhere.
+- With navigation sections the "Jump to a key moment" selector sits near the bottom edge and its virtualized list hides later options; the test now types to filter, as a person would.
+- Tasks depended on the moment left by the previous task (session state is shared across pages); each task now sets its own moment.

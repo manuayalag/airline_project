@@ -358,7 +358,7 @@ def decision_room():
         with c:
             ok = o.pcs_status == "OK"
             st.markdown(f"### {o.option}")
-            st.markdown(f"<span style='background:{AI if ok else WARN};color:#fff;padding:3px 10px;border-radius:999px'>"
+            st.markdown(f"<span style='background:{AI if ok else WARN};color:#0B111E;font-weight:700;padding:3px 10px;border-radius:999px'>"
                         f"Compliance {o.pcs} · {o.pcs_status}</span>" + ("  ✅ **COO chose**" if o.option in chosen else ""),
                         unsafe_allow_html=True)
             st.metric("Flights cancelled", o.cancelled)
