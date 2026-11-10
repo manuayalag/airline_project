@@ -1,0 +1,1526 @@
+{
+  "agents": [
+    {
+      "key": "orchestrator",
+      "name": "Orchestrator",
+      "department": "Executive",
+      "parent": null,
+      "proposed": false,
+      "mission": "One shared picture; delegates, merges proposals and ranks 2-3 options for the COO"
+    },
+    {
+      "key": "customer_service",
+      "name": "Customer Service",
+      "department": "Customer Service",
+      "parent": null,
+      "proposed": false,
+      "mission": "A seat, hotel, transport or refund for every passenger, vulnerable first"
+    },
+    {
+      "key": "passenger_assistant",
+      "name": "Passenger Assistant",
+      "department": "Customer Service",
+      "parent": "customer_service",
+      "proposed": false,
+      "mission": "Chats with passengers; reversible offers only; hands hard cases to people"
+    },
+    {
+      "key": "maintenance",
+      "name": "Maintenance",
+      "department": "Maintenance",
+      "parent": null,
+      "proposed": false,
+      "mission": "Keeps aircraft airworthy and inside maintenance deadlines"
+    },
+    {
+      "key": "finance",
+      "name": "Finance",
+      "department": "Finance",
+      "parent": null,
+      "proposed": true,
+      "mission": "Puts the cost of each option in front of the COO; flags spending over the limit"
+    },
+    {
+      "key": "logistics",
+      "name": "Logistics",
+      "department": "Logistics",
+      "parent": null,
+      "proposed": true,
+      "mission": "Fuel, parts, catering and ground supplies where and when they are needed"
+    },
+    {
+      "key": "aircraft_route",
+      "name": "Aircraft & Route Planning",
+      "department": "Operations",
+      "parent": null,
+      "proposed": false,
+      "mission": "Which flights to protect, hold, consolidate or cancel; aircraft in place for tomorrow"
+    },
+    {
+      "key": "scheduling",
+      "name": "Scheduling",
+      "department": "Operations",
+      "parent": null,
+      "proposed": false,
+      "mission": "A legal, rested workforce on every plan: crews, ground staff, vendor staff"
+    },
+    {
+      "key": "crew_legality",
+      "name": "Crew Legality",
+      "department": "Operations",
+      "parent": "scheduling",
+      "proposed": false,
+      "mission": "Explains each crew's legal duty countdown from the official calculator"
+    },
+    {
+      "key": "legal",
+      "name": "Legal",
+      "department": "Legal",
+      "parent": null,
+      "proposed": true,
+      "mission": "Flags legal risk in gray areas; never lifts a compliance block"
+    },
+    {
+      "key": "compliance",
+      "name": "Compliance & Safety",
+      "department": "Safety / Security",
+      "parent": null,
+      "proposed": false,
+      "mission": "Scores every plan 0-100 against the rules; can block, never approve"
+    },
+    {
+      "key": "communications",
+      "name": "Communications",
+      "department": "All",
+      "parent": null,
+      "proposed": false,
+      "mission": "One truth for employees, vendors, airport management, CBP and TSA"
+    }
+  ],
+  "roles": [
+    {
+      "key": "ceo",
+      "title": "CEO",
+      "department": "Executive",
+      "level": "Executive",
+      "verified": true
+    },
+    {
+      "key": "coo",
+      "title": "COO / Network Operations duty director",
+      "department": "Executive",
+      "level": "Executive",
+      "verified": true
+    },
+    {
+      "key": "evp",
+      "title": "EVP (department executives)",
+      "department": "Executive",
+      "level": "Executive",
+      "verified": false
+    },
+    {
+      "key": "cs_director",
+      "title": "Director, Customer Support",
+      "department": "Customer Service",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "mx_control",
+      "title": "Director, Maintenance Control",
+      "department": "Maintenance",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "finance_director",
+      "title": "CFO / Finance director",
+      "department": "Finance",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "supply_chain_director",
+      "title": "Director, Supply Chain",
+      "department": "Logistics",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "noc_director",
+      "title": "Director, Network Operations Control",
+      "department": "Operations",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "crew_sched_director",
+      "title": "Director, Crew Scheduling",
+      "department": "Operations",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "counsel_lead",
+      "title": "Chief Legal Officer's team (regulatory counsel)",
+      "department": "Legal",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "safety_director",
+      "title": "Director, Safety (SMS)",
+      "department": "Safety / Security",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "comms_lead",
+      "title": "Communications lead",
+      "department": "All",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "cs_supervisor",
+      "title": "Customer service supervisor",
+      "department": "Customer Service",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "mx_supervisor",
+      "title": "Station maintenance supervisor",
+      "department": "Maintenance",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "budget_manager",
+      "title": "Budget manager",
+      "department": "Finance",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "provisioning_manager",
+      "title": "Materials, fuel and provisioning managers",
+      "department": "Logistics",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "chief_dispatcher",
+      "title": "Chief dispatcher",
+      "department": "Operations",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "crew_scheduler",
+      "title": "Crew scheduling manager",
+      "department": "Operations",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "ramp_supervisor",
+      "title": "Ramp supervisor",
+      "department": "Operations",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "station_leader",
+      "title": "Southwest at MCI station leadership",
+      "department": "Operations",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "counsel",
+      "title": "Counsel on duty",
+      "department": "Legal",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "safety_manager",
+      "title": "Safety programs and security managers",
+      "department": "Safety / Security",
+      "level": "Manager",
+      "verified": false
+    },
+    {
+      "key": "dispatcher_captain",
+      "title": "Dispatcher + captain",
+      "department": "Operations",
+      "level": "Employee",
+      "verified": true
+    },
+    {
+      "key": "certified_mechanic",
+      "title": "Certified mechanic",
+      "department": "Maintenance",
+      "level": "Employee",
+      "verified": true
+    },
+    {
+      "key": "crew_member",
+      "title": "The crew member",
+      "department": "Operations",
+      "level": "Employee",
+      "verified": true
+    },
+    {
+      "key": "cs_agent",
+      "title": "Customer service / gate agent",
+      "department": "Customer Service",
+      "level": "Employee",
+      "verified": false
+    },
+    {
+      "key": "corporate_comms",
+      "title": "Southwest corporate communications",
+      "department": "All",
+      "level": "Director",
+      "verified": false
+    },
+    {
+      "key": "faa",
+      "title": "FAA (ATC / Command Center)",
+      "department": "External",
+      "level": "External",
+      "verified": true
+    }
+  ],
+  "levels": [
+    {
+      "key": "watch",
+      "number": 0,
+      "name": "Watch",
+      "trigger": "Severe-storm forecast for MCI within 12 h",
+      "heartbeat_min": 30,
+      "bridge": [
+        "noc_director",
+        "mx_control"
+      ],
+      "scenario_time": "Day 2 06:00-11:00"
+    },
+    {
+      "key": "gdp",
+      "number": 1,
+      "name": "Ground Delay Program",
+      "trigger": "FAA issues a GDP / EDCTs for MCI",
+      "heartbeat_min": 15,
+      "bridge": [
+        "noc_director",
+        "crew_sched_director",
+        "mx_control",
+        "cs_director",
+        "station_leader"
+      ],
+      "scenario_time": "Day 2 11:15"
+    },
+    {
+      "key": "ground_stop",
+      "number": 2,
+      "name": "Ground Stop",
+      "trigger": "FAA ground stop at MCI; lightning stops the ramp",
+      "heartbeat_min": 15,
+      "bridge": [
+        "coo",
+        "noc_director",
+        "crew_sched_director",
+        "mx_control",
+        "cs_director",
+        "station_leader",
+        "comms_lead"
+      ],
+      "scenario_time": "Day 2 12:20"
+    },
+    {
+      "key": "closure_risk",
+      "number": 3,
+      "name": "Closure risk",
+      "trigger": "Probability of extension high or a 12-36 h closure is possible",
+      "heartbeat_min": 15,
+      "bridge": [
+        "coo",
+        "evp",
+        "noc_director",
+        "crew_sched_director",
+        "mx_control",
+        "cs_director",
+        "station_leader",
+        "comms_lead",
+        "finance_director",
+        "safety_director"
+      ],
+      "scenario_time": "Day 2 afternoon"
+    },
+    {
+      "key": "recovery",
+      "number": 4,
+      "name": "Recovery",
+      "trigger": "Airport reopens; rebuild the network and Thursday's first wave",
+      "heartbeat_min": 30,
+      "bridge": [
+        "coo",
+        "noc_director",
+        "crew_sched_director",
+        "mx_control",
+        "cs_director",
+        "station_leader",
+        "comms_lead"
+      ],
+      "scenario_time": "Day 2 night - Day 3 05:00"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "OR-01",
+      "agent": "orchestrator",
+      "name": "Detect a phase change",
+      "trigger": "New event or heartbeat",
+      "tool": "state_get_events",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Within 1 min of the event",
+      "output": "Phase + what changed",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "OR-02",
+      "agent": "orchestrator",
+      "name": "Delegate impact assessment",
+      "trigger": "Phase change or new event",
+      "tool": "delegate",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Within 2 min",
+      "output": "Delegations to affected agents",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "OR-03",
+      "agent": "orchestrator",
+      "name": "Merge proposals into 2-3 options",
+      "trigger": "All proposals and the compliance report in",
+      "tool": "whatif_run",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Within 10 min of the event",
+      "output": "Options with metrics and expiry times",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "Confidence < 0.6 or a specialist reports missing inputs"
+    },
+    {
+      "id": "OR-04",
+      "agent": "orchestrator",
+      "name": "Ask the COO to choose an option",
+      "trigger": "Options ready",
+      "tool": "request_approval",
+      "tier": "T2",
+      "approver": "coo",
+      "deadline": "Before the earliest option expires",
+      "output": "Decision with reason code",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "Deadline under 30 min"
+    },
+    {
+      "id": "OR-05",
+      "agent": "orchestrator",
+      "name": "Publish the sitrep",
+      "trigger": "Every cycle",
+      "tool": "brief_publish",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Every heartbeat",
+      "output": "5-line sitrep on the dashboard",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "OR-06",
+      "agent": "orchestrator",
+      "name": "Recommend moving to the closure plan",
+      "trigger": "POE high or COO asks",
+      "tool": "request_approval",
+      "tier": "T2",
+      "approver": "coo",
+      "deadline": "Before crews and hotels run out",
+      "output": "Closure plan approved or rejected",
+      "levels": [
+        "ground_stop",
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "OR-07",
+      "agent": "orchestrator",
+      "name": "Declare a ground stop or close the airport",
+      "trigger": "-",
+      "tool": null,
+      "tier": "T3",
+      "approver": "faa",
+      "deadline": "-",
+      "output": "Human only: FAA and airport, COO for Southwest",
+      "levels": [
+        "ground_stop",
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "OR-08",
+      "agent": "orchestrator",
+      "name": "Write the after-action report",
+      "trigger": "Recovery complete",
+      "tool": "brief_publish",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Day 3",
+      "output": "Report from the audit log",
+      "levels": [
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "MX-01",
+      "agent": "maintenance",
+      "name": "Publish must-fly-by times",
+      "trigger": "Storm forecast",
+      "tool": "mx_deadlines",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before the storm window opens",
+      "output": "Deadline per aircraft",
+      "levels": [
+        "watch",
+        "gdp"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "MX-02",
+      "agent": "maintenance",
+      "name": "Flag aircraft that would be grounded at MCI",
+      "trigger": "Deadline inside the storm window",
+      "tool": "mx_status",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Every cycle",
+      "output": "AOG risk list",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "Deadline in the window with no ferry plan"
+    },
+    {
+      "id": "MX-03",
+      "agent": "maintenance",
+      "name": "Queue lightning or hail inspection",
+      "trigger": "Strike or hail report",
+      "tool": "mx_work_order_draft",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Before the aircraft's next departure",
+      "output": "Draft work order",
+      "levels": [
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "Inspections exceed technicians before the first wave"
+    },
+    {
+      "id": "MX-04",
+      "agent": "maintenance",
+      "name": "Request a ferry to a hangar base",
+      "trigger": "Deadline at risk",
+      "tool": "mx_ferry_request",
+      "tier": "T2",
+      "approver": "mx_control",
+      "deadline": "Before the deadline minus ferry time",
+      "output": "Ferry request",
+      "levels": [
+        "watch",
+        "gdp",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "MX-05",
+      "agent": "maintenance",
+      "name": "Sign off an aircraft as airworthy",
+      "trigger": "-",
+      "tool": null,
+      "tier": "T3",
+      "approver": "certified_mechanic",
+      "deadline": "-",
+      "output": "Human only",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "AR-01",
+      "agent": "aircraft_route",
+      "name": "Propose proactive cancellations and consolidations",
+      "trigger": "Forecast or GDP rate cut",
+      "tool": "solver_cancel_consolidate",
+      "tier": "T2",
+      "approver": "noc_director",
+      "deadline": "Before crews and passengers report",
+      "output": "Cancellation set, round trips first",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "AR-02",
+      "agent": "aircraft_route",
+      "name": "Rank flights for GDP slot substitution",
+      "trigger": "GDP issued",
+      "tool": "solver_slot_substitution",
+      "tier": "T2",
+      "approver": "noc_director",
+      "deadline": "Before the FAA substitution window",
+      "output": "Slot ranking",
+      "levels": [
+        "gdp"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "AR-03",
+      "agent": "aircraft_route",
+      "name": "Propose holds, tail swaps and repositioning",
+      "trigger": "Rotation break",
+      "tool": "ac_submit_plan",
+      "tier": "T2",
+      "approver": "noc_director",
+      "deadline": "Before the affected departure",
+      "output": "Aircraft plan",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "AR-04",
+      "agent": "aircraft_route",
+      "name": "Recommend gate assignments",
+      "trigger": "Gate conflict or ground stop",
+      "tool": "ac_submit_plan",
+      "tier": "T2",
+      "approver": "ramp_supervisor",
+      "deadline": "Before arrival",
+      "output": "Gate plan",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "AR-05",
+      "agent": "aircraft_route",
+      "name": "Rank diversion airports for airborne flights",
+      "trigger": "Inbound flight cannot land",
+      "tool": "diversion_options",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Immediately",
+      "output": "Ranked diversion list (advisory)",
+      "levels": [
+        "gdp",
+        "ground_stop"
+      ],
+      "escalate_if": "Always: sent straight to dispatch + captain"
+    },
+    {
+      "id": "AR-06",
+      "agent": "aircraft_route",
+      "name": "Release, dispatch or divert a flight",
+      "trigger": "-",
+      "tool": null,
+      "tier": "T3",
+      "approver": "dispatcher_captain",
+      "deadline": "-",
+      "output": "Human only",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "AR-07",
+      "agent": "aircraft_route",
+      "name": "Plan Thursday's first wave",
+      "trigger": "Closure risk or recovery",
+      "tool": "ac_submit_plan",
+      "tier": "T2",
+      "approver": "coo",
+      "deadline": "Aircraft at MCI by 05:00",
+      "output": "First-wave aircraft plan",
+      "levels": [
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "SC-01",
+      "agent": "crew_legality",
+      "name": "Count down each crew's legal duty time",
+      "trigger": "Every cycle",
+      "tool": "crew_check_legality",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Every cycle",
+      "output": "Countdown per crew",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "A crew times out within 60 min with no solution"
+    },
+    {
+      "id": "SC-02",
+      "agent": "scheduling",
+      "name": "Position reserve crews",
+      "trigger": "Crew at risk of timing out",
+      "tool": "crew_list_reserves",
+      "tier": "T2",
+      "approver": "crew_scheduler",
+      "deadline": "60 min before the timeout",
+      "output": "Reserve plan",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "SC-03",
+      "agent": "scheduling",
+      "name": "Send a crew assignment and wait for acknowledgment",
+      "trigger": "Approved crew move",
+      "tool": "crew_send_assignment",
+      "tier": "T2",
+      "approver": "crew_scheduler",
+      "deadline": "Acknowledged within 15 min",
+      "output": "Assignment + ack status",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "No acknowledgment after 15 min"
+    },
+    {
+      "id": "SC-04",
+      "agent": "scheduling",
+      "name": "Report crew hotel needs",
+      "trigger": "Crew will overnight at MCI",
+      "tool": "crew_hotel_need",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before passenger rooms are assigned",
+      "output": "Crew room count",
+      "levels": [
+        "ground_stop",
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "SC-05",
+      "agent": "scheduling",
+      "name": "Change ground or vendor staffing",
+      "trigger": "Plan changes the station workload",
+      "tool": "staff_change_request",
+      "tier": "T2",
+      "approver": "station_leader",
+      "deadline": "Before the next shift",
+      "output": "Staffing change",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "SC-06",
+      "agent": "scheduling",
+      "name": "Call fatigue and stop flying",
+      "trigger": "-",
+      "tool": null,
+      "tier": "T3",
+      "approver": "crew_member",
+      "deadline": "-",
+      "output": "Human only",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CS-01",
+      "agent": "customer_service",
+      "name": "List affected passengers by priority group",
+      "trigger": "Flight changed",
+      "tool": "pax_list_affected",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Within 10 min",
+      "output": "Groups: minors, wheelchair, international, connecting, last flight",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CS-02",
+      "agent": "passenger_assistant",
+      "name": "Offer rebooking to a passenger",
+      "trigger": "Passenger affected",
+      "tool": "pax_offer_rebooking",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Passenger accepts or declines",
+      "output": "Offer; the passenger decides",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "Out-of-policy request or manipulation attempt"
+    },
+    {
+      "id": "CS-03",
+      "agent": "customer_service",
+      "name": "Rebook a whole flight in bulk",
+      "trigger": "Cancellation approved",
+      "tool": "pax_bulk_rebook",
+      "tier": "T2",
+      "approver": "cs_supervisor",
+      "deadline": "Within 30 min of the cancellation",
+      "output": "Rebooked groups",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CS-04",
+      "agent": "customer_service",
+      "name": "Hold hotel rooms",
+      "trigger": "Overnight risk",
+      "tool": "hotel_hold",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Hold expires in 2 h",
+      "output": "Room holds, crew first",
+      "levels": [
+        "ground_stop",
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CS-05",
+      "agent": "customer_service",
+      "name": "Confirm hotel spending over the limit",
+      "trigger": "Holds exceed budget",
+      "tool": "hotel_confirm",
+      "tier": "T2",
+      "approver": "coo",
+      "deadline": "Before the hold expires",
+      "output": "Confirmed rooms",
+      "levels": [
+        "ground_stop",
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CS-06",
+      "agent": "customer_service",
+      "name": "Book ground transport",
+      "trigger": "No seat available soon",
+      "tool": "ground_transport_book",
+      "tier": "T2",
+      "approver": "cs_supervisor",
+      "deadline": "Before the last practical departure",
+      "output": "Transport booking",
+      "levels": [
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CS-07",
+      "agent": "customer_service",
+      "name": "Issue refunds and vouchers",
+      "trigger": "Refund due or requested",
+      "tool": "pax_issue_refund",
+      "tier": "T2",
+      "approver": "cs_supervisor",
+      "deadline": "Refund within 7 business days",
+      "output": "Refund issued",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CS-08",
+      "agent": "customer_service",
+      "name": "Plan custody for unaccompanied minors",
+      "trigger": "Minor on a disrupted flight",
+      "tool": "um_custody_check",
+      "tier": "T2",
+      "approver": "cs_supervisor",
+      "deadline": "Before the flight is cancelled or diverted",
+      "output": "Custody plan per minor",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "Always: a human agent contacts the guardian"
+    },
+    {
+      "id": "CS-09",
+      "agent": "customer_service",
+      "name": "Hand a case to a human agent",
+      "trigger": "Complex, medical or upset passenger",
+      "tool": "handoff_to_human",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Immediately",
+      "output": "Case in the human queue",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CP-01",
+      "agent": "compliance",
+      "name": "Score every flight (priority, risk, quadrant)",
+      "trigger": "Every cycle",
+      "tool": "rules_evaluate",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Every cycle",
+      "output": "FPS, FRS and quadrant per flight",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CP-02",
+      "agent": "compliance",
+      "name": "Score and block plans",
+      "trigger": "Combined plan ready",
+      "tool": "rules_evaluate",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before the COO sees the plan",
+      "output": "PCS 0-100; BLOCKED if any rule fails",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CP-03",
+      "agent": "compliance",
+      "name": "Classify each delay's cause",
+      "trigger": "Flight delayed or cancelled",
+      "tool": "cause_classify",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before passenger messages go out",
+      "output": "Controllable or weather, with evidence",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CP-04",
+      "agent": "compliance",
+      "name": "Watch the clocks",
+      "trigger": "Every cycle",
+      "tool": "clocks_status",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Continuous",
+      "output": "Alerts: tarmac 2 h / 3 h, 30-min notice, crew timeout, maintenance deadline",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "Any clock crosses its threshold"
+    },
+    {
+      "id": "CP-05",
+      "agent": "compliance",
+      "name": "Change a rule or a score weight",
+      "trigger": "-",
+      "tool": null,
+      "tier": "T3",
+      "approver": "safety_director",
+      "deadline": "-",
+      "output": "Human only",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CO-01",
+      "agent": "communications",
+      "name": "Draft messages per audience",
+      "trigger": "Plan version approved",
+      "tool": "comms_draft",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Within 10 min of the decision",
+      "output": "Drafts for staff, vendors, airport, CBP, TSA",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CO-02",
+      "agent": "communications",
+      "name": "Check every message against the current plan",
+      "trigger": "Drafts ready",
+      "tool": "comms_check_consistency",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before sending",
+      "output": "Consistency report",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CO-03",
+      "agent": "communications",
+      "name": "Send mass messages",
+      "trigger": "Drafts consistent",
+      "tool": "comms_send",
+      "tier": "T2",
+      "approver": "comms_lead",
+      "deadline": "Passengers told within 30 min (14 CFR 259.8)",
+      "output": "Messages sent",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": "The 30-min rule is at risk"
+    },
+    {
+      "id": "CO-04",
+      "agent": "communications",
+      "name": "Correct a rumor",
+      "trigger": "Conflicting information spotted",
+      "tool": "comms_rumor_check",
+      "tier": "T2",
+      "approver": "comms_lead",
+      "deadline": "Within 15 min",
+      "output": "Correction sent",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "CO-05",
+      "agent": "communications",
+      "name": "Speak to the media or the public",
+      "trigger": "-",
+      "tool": null,
+      "tier": "T3",
+      "approver": "corporate_comms",
+      "deadline": "-",
+      "output": "Human only",
+      "levels": [
+        "watch",
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "FI-01",
+      "agent": "finance",
+      "name": "Cost each option",
+      "trigger": "Options being built",
+      "tool": "cost_estimate",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before options go to the COO",
+      "output": "Cost per option: block minutes, hotels, meals, refunds",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "FI-02",
+      "agent": "finance",
+      "name": "Flag spending over the limit",
+      "trigger": "Option or holds exceed the limit",
+      "tool": "cost_limit_check",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Immediately",
+      "output": "Alert + approval request for the finance director",
+      "levels": [
+        "ground_stop",
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "FI-03",
+      "agent": "finance",
+      "name": "Approve spending over the limit",
+      "trigger": "Alert from FI-02",
+      "tool": "request_approval",
+      "tier": "T2",
+      "approver": "finance_director",
+      "deadline": "Before the hold expires",
+      "output": "Spending approved or rejected",
+      "levels": [
+        "ground_stop",
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "FI-04",
+      "agent": "finance",
+      "name": "Keep the event cost ledger",
+      "trigger": "Every approved action",
+      "tool": "cost_ledger_update",
+      "tier": "T1",
+      "approver": null,
+      "deadline": "Every cycle",
+      "output": "Running cost of the event",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "LG-01",
+      "agent": "logistics",
+      "name": "Check fuel supply at MCI and diversion airports",
+      "trigger": "Storm forecast or diversion risk",
+      "tool": "fuel_supply_status",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before the storm window",
+      "output": "Fuel availability",
+      "levels": [
+        "watch",
+        "gdp"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "LG-02",
+      "agent": "logistics",
+      "name": "Change catering and provisioning schedules",
+      "trigger": "Flights cancelled or retimed",
+      "tool": "vendor_schedule_change",
+      "tier": "T2",
+      "approver": "provisioning_manager",
+      "deadline": "Before the next vendor cutoff",
+      "output": "Vendor change request",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "LG-03",
+      "agent": "logistics",
+      "name": "Source and move parts for maintenance",
+      "trigger": "Maintenance needs a part",
+      "tool": "parts_transfer_request",
+      "tier": "T2",
+      "approver": "supply_chain_director",
+      "deadline": "Before the aircraft's deadline",
+      "output": "Part shipment",
+      "levels": [
+        "watch",
+        "ground_stop",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "LG-04",
+      "agent": "logistics",
+      "name": "Supply stranded people at the airport",
+      "trigger": "Overnight with passengers in the terminal",
+      "tool": "terminal_supply_request",
+      "tier": "T2",
+      "approver": "station_leader",
+      "deadline": "Before midnight",
+      "output": "Cots, water, food orders",
+      "levels": [
+        "closure_risk"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "LE-01",
+      "agent": "legal",
+      "name": "Flag legal risk in a plan",
+      "trigger": "Plan touches refunds, minors, international or labor rules",
+      "tool": "legal_risk_scan",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before the COO sees the plan",
+      "output": "Risk notes (cannot lift a block)",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "LE-02",
+      "agent": "legal",
+      "name": "Review a gray-area case",
+      "trigger": "Flagged case",
+      "tool": "request_approval",
+      "tier": "T2",
+      "approver": "counsel",
+      "deadline": "Within 30 min",
+      "output": "Counsel decision",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    },
+    {
+      "id": "LE-03",
+      "agent": "legal",
+      "name": "Check labor-contract rules on crew and staff moves",
+      "trigger": "Crew or staff change proposed",
+      "tool": "labor_rule_check",
+      "tier": "T0",
+      "approver": null,
+      "deadline": "Before the move is approved",
+      "output": "Contract issues found",
+      "levels": [
+        "gdp",
+        "ground_stop",
+        "closure_risk",
+        "recovery"
+      ],
+      "escalate_if": ""
+    }
+  ],
+  "stages": [
+    {
+      "number": 1,
+      "name": "Detect",
+      "owner": "Event Monitor (code)",
+      "does": "Reads every source, timestamps the event and writes a new state version.",
+      "tasks": [],
+      "exit": "Event recorded with its source"
+    },
+    {
+      "number": 2,
+      "name": "Classify",
+      "owner": "Orchestrator",
+      "does": "Sets the escalation level, the cycle frequency and who joins the bridge.",
+      "tasks": [
+        "OR-01"
+      ],
+      "exit": "Level confirmed"
+    },
+    {
+      "number": 3,
+      "name": "Assess",
+      "owner": "Affected agents, in parallel",
+      "does": "Each agent measures what is at risk in its department.",
+      "tasks": [
+        "OR-02",
+        "MX-01",
+        "MX-02",
+        "CP-01",
+        "SC-01",
+        "CS-01",
+        "LG-01"
+      ],
+      "exit": "Impact known for aircraft, crews, passengers, supplies"
+    },
+    {
+      "number": 4,
+      "name": "Plan",
+      "owner": "Agents, in dependency order",
+      "does": "Maintenance, then aircraft, then crew, then passengers and supplies.",
+      "tasks": [
+        "AR-01",
+        "AR-02",
+        "AR-03",
+        "SC-02",
+        "SC-04",
+        "CS-03",
+        "CS-04",
+        "LG-02"
+      ],
+      "exit": "Each agent has a proposal"
+    },
+    {
+      "number": 5,
+      "name": "Check",
+      "owner": "Compliance & Safety, Legal, Finance",
+      "does": "Score the combined plan, flag legal risk, cost it. A blocked plan goes back to the agents for repair, at most 2 rounds.",
+      "tasks": [
+        "CP-02",
+        "LE-01",
+        "FI-01"
+      ],
+      "exit": "No blocking violation"
+    },
+    {
+      "number": 6,
+      "name": "Decide",
+      "owner": "Orchestrator \u2192 COO",
+      "does": "2-3 options with cost, compliance and expiry time. Human-only calls go straight to their owners.",
+      "tasks": [
+        "OR-03",
+        "OR-04",
+        "AR-06"
+      ],
+      "exit": "A named human chose, with a reason"
+    },
+    {
+      "number": 7,
+      "name": "Execute",
+      "owner": "Approval Gate \u2192 Directors \u2192 Managers \u2192 employees",
+      "does": "Only approved actions run; crews must acknowledge within 15 min.",
+      "tasks": [
+        "SC-03",
+        "CS-03",
+        "AR-04"
+      ],
+      "exit": "Actions done and acknowledged"
+    },
+    {
+      "number": 8,
+      "name": "Communicate",
+      "owner": "Communications",
+      "does": "One message per audience from the approved plan version.",
+      "tasks": [
+        "CO-01",
+        "CO-02",
+        "CO-03",
+        "CO-04"
+      ],
+      "exit": "Everyone told, inside the 30-minute rule"
+    },
+    {
+      "number": 9,
+      "name": "Monitor",
+      "owner": "Compliance & Safety, Orchestrator",
+      "does": "Watch the clocks and wait for the next event or heartbeat.",
+      "tasks": [
+        "CP-04",
+        "OR-05"
+      ],
+      "exit": "Next event \u2192 back to stage 1"
+    }
+  ],
+  "sources": [
+    {
+      "name": "NWS alerts and forecasts",
+      "detects": "Severe-thunderstorm watches and warnings, forecast confidence",
+      "prototype": "Live adapter ready (free); keynote forecasts replayed"
+    },
+    {
+      "name": "Aviation weather (METAR, TAF, SIGMET)",
+      "detects": "Conditions and forecasts at MCI and diversion airports",
+      "prototype": "Live adapter ready (free)"
+    },
+    {
+      "name": "FAA NAS Status",
+      "detects": "Ground Delay Programs, ground stops, airport delays",
+      "prototype": "Live adapter ready (free); keynote GDP and ground stop replayed"
+    },
+    {
+      "name": "FAA ATCSCC advisories and CDM / EDCTs",
+      "detects": "Arrival rates, slot times, probability of extension",
+      "prototype": "Synthetic (Southwest's CDM link is not available)"
+    },
+    {
+      "name": "Airport lightning detection",
+      "detects": "Strikes within 3 and 5 miles; ramp all-clear",
+      "prototype": "Synthetic"
+    },
+    {
+      "name": "Flight tracking",
+      "detects": "Airborne flights such as A31: position, fuel, delay",
+      "prototype": "Keynote; FlightAware adapter stub (paid, needs team approval)"
+    },
+    {
+      "name": "Southwest operational systems",
+      "detects": "Schedule, aircraft, crew duty, maintenance, passengers, hotels",
+      "prototype": "Class files + synthetic data in SQLite"
+    },
+    {
+      "name": "Airport operations and social media",
+      "detects": "Airport notices; rumors such as 'the airport is closing'",
+      "prototype": "Synthetic"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+#f12-ring{position:absolute;left:96px;top:200px;width:800px;height:640px;transform-origin:0 0}
+.f12-ag{position:absolute;width:220px;height:66px;border-radius:12px;background:#fdfae7;border:2px solid #1e2bfa;font:700 28px/62px "Space Grotesk",sans-serif;text-align:center;color:#111}
+.f12-ln{position:absolute;left:900px;width:924px;height:178px;padding:22px 30px}
+.f12-cp{display:inline-block;margin:14px 12px 0 0;padding:8px 20px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 24px "Space Grotesk",sans-serif}
+</style>
+<div id="root" data-composition-id="12-agents" data-width="1920" data-height="1080">
+<div class="bg clip" id="f12-bg" data-start="0" data-duration="23.72" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f12-eb">The system</div><div class="pill" id="f12-tag">Part one</div></div><div class="prog"><span style="width:92.31%"></span></div>
+<div class="ttl" id="f12-ttl">Agents with guardrails</div>
+
+<div id="f12-ring">
+ <svg class="abs" style="left:0;top:0" width="800" height="640" viewBox="0 0 800 640">
+  <g stroke="#1e2bfa" stroke-width="3" fill="none" opacity=".55"><line id="f12-ln0" x1="400" y1="320" x2="400" y2="90" pathLength="1" stroke-dasharray="1"/><line id="f12-ln1" x1="400" y1="320" x2="660" y2="205" pathLength="1" stroke-dasharray="1"/><line id="f12-ln2" x1="400" y1="320" x2="660" y2="435" pathLength="1" stroke-dasharray="1"/><line id="f12-ln3" x1="400" y1="320" x2="400" y2="550" pathLength="1" stroke-dasharray="1"/><line id="f12-ln4" x1="400" y1="320" x2="140" y2="435" pathLength="1" stroke-dasharray="1"/><line id="f12-ln5" x1="400" y1="320" x2="140" y2="205" pathLength="1" stroke-dasharray="1"/></g>
+  <circle id="f12-ph" cx="400" cy="320" r="100" fill="none" stroke="rgba(30,43,250,.5)" stroke-width="3" stroke-dasharray="10 9"/>
+ </svg>
+ <div class="f12-ag" id="f12-a0" style="left:290px;top:57px">Weather</div><div class="f12-ag" id="f12-a1" style="left:550px;top:172px">Aircraft</div><div class="f12-ag" id="f12-a2" style="left:550px;top:402px">Crew</div><div class="f12-ag" id="f12-a3" style="left:290px;top:517px">Passengers</div><div class="f12-ag" id="f12-a4" style="left:30px;top:402px">Hotels</div><div class="f12-ag" id="f12-a5" style="left:30px;top:172px">Comms</div>
+ <div class="abs" id="f12-hub" style="left:295px;top:215px;width:210px;height:210px;border-radius:50%;background:#1e2bfa;color:#fdfae7;display:flex;align-items:center;justify-content:center;text-align:center;font:700 28px/1.1 'Space Grotesk',sans-serif">Orchestrator</div>
+</div>
+<div class="abs card f12-ln" id="f12-l1" style="top:200px"><div class="lab">AI executes</div><div class="h3" style="margin-top:8px;font-size:30px">Low-risk, reversible actions</div><span class="f12-cp">Alerts</span><span class="f12-cp">Hotel holds</span><span class="f12-cp">Rebook on open seats</span></div>
+<div class="abs card f12-ln" id="f12-l2" style="top:400px"><div class="lab">AI recommends</div><div class="h3" style="margin-top:8px;font-size:30px">Humans approve the rest</div><span class="f12-cp">Cancellations</span><span class="f12-cp">Crew moves</span><span class="f12-cp">Diversion options</span></div>
+<div class="abs card f12-ln" id="f12-l3" style="top:600px;background:rgba(30,43,250,.09);border-color:#1e2bfa"><div class="lab">Humans decide</div><div class="h3" style="margin-top:8px;font-size:30px">Accountable for the high stakes</div><span class="f12-cp" id="f12-h1">Safety</span><span class="f12-cp" id="f12-h2">Flight release</span><span class="f12-cp" id="f12-h3">Diversions</span></div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f12-eb",0.05,.5);FADE("#f12-tag",0.1,.5);IN("#f12-ttl",0.1,.7,18);
+
+tl.set("#f12-ring",{x:464,scale:1},0);
+FADE("#f12-ph",0.4,.6);
+POP("#f12-a0",3.3,.5);
+POP("#f12-a1",3.5,.5);
+POP("#f12-a2",4.7,.5);
+POP("#f12-a3",5.4,.5);
+POP("#f12-a4",6.1,.5);
+POP("#f12-a5",6.7,.5);
+
+tl.fromTo("#f12-hub",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.6,ease:"back.out(1.5)"},10.0);
+[0,1,2,3,4,5].forEach(k=>{DRAW("#f12-ln"+k,10.0+k*.08,.7)});
+tl.to("#f12-ring",{x:0,scale:.9,duration:1.0,ease:"power2.inOut"},10.9);
+IN("#f12-l1",11.5,.6);IN("#f12-l2",15.6,.6);IN("#f12-l3",16.7,.6);
+POP("#f12-h1",19.0,.4);POP("#f12-h2",19.8,.4);POP("#f12-h3",20.7,.4);
+
+window.__timelines["12-agents"]=tl;
+</script>
+</template>

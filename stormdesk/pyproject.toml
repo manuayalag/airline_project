@@ -1,0 +1,28 @@
+[project]
+name = "stormdesk"
+version = "0.1.0"
+description = "Agentic AI operations system prototype for Southwest IROPS at MCI (ID-701 class project)"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.0",
+  "openpyxl>=3.1",
+  "python-docx>=1.1",
+  "pydantic>=2.0",
+  "ortools>=9.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+live = ["anthropic>=2.0"]
+sim = ["simpy>=4.1"]
+ui = ["streamlit>=1.40", "plotly>=5.0", "pyvis>=0.3", "playwright>=1.40"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["stormdesk*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

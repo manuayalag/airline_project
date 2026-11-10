@@ -1,0 +1,4333 @@
+{
+  "total_duration_s": 201.854,
+  "width": 1920,
+  "height": 1080,
+  "groups": [
+    {
+      "id": "caption-group-0",
+      "frame": 1,
+      "start": 0,
+      "end": 0.78,
+      "text": "Tuesday night,",
+      "words": [
+        {
+          "id": "caption-word-0-0",
+          "text": "Tuesday",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "id": "caption-word-0-1",
+          "text": "night,",
+          "start": 0.16,
+          "end": 0.66
+        }
+      ]
+    },
+    {
+      "id": "caption-group-1",
+      "frame": 1,
+      "start": 1.22,
+      "end": 1.62,
+      "text": "a storm",
+      "words": [
+        {
+          "id": "caption-word-1-0",
+          "text": "a",
+          "start": 1.22,
+          "end": 1.3
+        },
+        {
+          "id": "caption-word-1-1",
+          "text": "storm",
+          "start": 1.3,
+          "end": 1.62
+        }
+      ]
+    },
+    {
+      "id": "caption-group-2",
+      "frame": 1,
+      "start": 1.62,
+      "end": 2.18,
+      "text": "is heading",
+      "words": [
+        {
+          "id": "caption-word-2-0",
+          "text": "is",
+          "start": 1.62,
+          "end": 1.94
+        },
+        {
+          "id": "caption-word-2-1",
+          "text": "heading",
+          "start": 1.94,
+          "end": 2.18
+        }
+      ]
+    },
+    {
+      "id": "caption-group-3",
+      "frame": 1,
+      "start": 2.18,
+      "end": 3.3,
+      "text": "for Kansas City.",
+      "words": [
+        {
+          "id": "caption-word-3-0",
+          "text": "for",
+          "start": 2.18,
+          "end": 2.42
+        },
+        {
+          "id": "caption-word-3-1",
+          "text": "Kansas",
+          "start": 2.42,
+          "end": 2.76
+        },
+        {
+          "id": "caption-word-3-2",
+          "text": "City.",
+          "start": 2.76,
+          "end": 3.18
+        }
+      ]
+    },
+    {
+      "id": "caption-group-4",
+      "frame": 1,
+      "start": 4,
+      "end": 5,
+      "text": "Southwest has 67",
+      "words": [
+        {
+          "id": "caption-word-4-0",
+          "text": "Southwest",
+          "start": 4,
+          "end": 4.04
+        },
+        {
+          "id": "caption-word-4-1",
+          "text": "has",
+          "start": 4.04,
+          "end": 4.58
+        },
+        {
+          "id": "caption-word-4-2",
+          "text": "67",
+          "start": 4.58,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "caption-group-5",
+      "frame": 1,
+      "start": 5,
+      "end": 7.24,
+      "text": "flights and 9,000 passengers",
+      "words": [
+        {
+          "id": "caption-word-5-0",
+          "text": "flights",
+          "start": 5,
+          "end": 5.7
+        },
+        {
+          "id": "caption-word-5-1",
+          "text": "and",
+          "start": 5.7,
+          "end": 6.04
+        },
+        {
+          "id": "caption-word-5-2",
+          "text": "9,000",
+          "start": 6.04,
+          "end": 6.84
+        },
+        {
+          "id": "caption-word-5-3",
+          "text": "passengers",
+          "start": 6.84,
+          "end": 7.24
+        }
+      ]
+    },
+    {
+      "id": "caption-group-6",
+      "frame": 1,
+      "start": 7.24,
+      "end": 8.3,
+      "text": "in its path.",
+      "words": [
+        {
+          "id": "caption-word-6-0",
+          "text": "in",
+          "start": 7.24,
+          "end": 7.74
+        },
+        {
+          "id": "caption-word-6-1",
+          "text": "its",
+          "start": 7.74,
+          "end": 7.88
+        },
+        {
+          "id": "caption-word-6-2",
+          "text": "path.",
+          "start": 7.88,
+          "end": 8.18
+        }
+      ]
+    },
+    {
+      "id": "caption-group-7",
+      "frame": 1,
+      "start": 8.92,
+      "end": 9.18,
+      "text": "Here is",
+      "words": [
+        {
+          "id": "caption-word-7-0",
+          "text": "Here",
+          "start": 8.92,
+          "end": 9.02
+        },
+        {
+          "id": "caption-word-7-1",
+          "text": "is",
+          "start": 9.02,
+          "end": 9.18
+        }
+      ]
+    },
+    {
+      "id": "caption-group-8",
+      "frame": 1,
+      "start": 9.18,
+      "end": 9.9,
+      "text": "everything you",
+      "words": [
+        {
+          "id": "caption-word-8-0",
+          "text": "everything",
+          "start": 9.18,
+          "end": 9.6
+        },
+        {
+          "id": "caption-word-8-1",
+          "text": "you",
+          "start": 9.6,
+          "end": 9.9
+        }
+      ]
+    },
+    {
+      "id": "caption-group-9",
+      "frame": 1,
+      "start": 9.9,
+      "end": 10.28,
+      "text": "need to",
+      "words": [
+        {
+          "id": "caption-word-9-0",
+          "text": "need",
+          "start": 9.9,
+          "end": 10.1
+        },
+        {
+          "id": "caption-word-9-1",
+          "text": "to",
+          "start": 10.1,
+          "end": 10.28
+        }
+      ]
+    },
+    {
+      "id": "caption-group-10",
+      "frame": 1,
+      "start": 10.28,
+      "end": 10.62,
+      "text": "know.",
+      "words": [
+        {
+          "id": "caption-word-10-0",
+          "text": "know.",
+          "start": 10.28,
+          "end": 10.5
+        }
+      ]
+    },
+    {
+      "id": "caption-group-11",
+      "frame": 2,
+      "start": 10.837,
+      "end": 11.197,
+      "text": "Here is",
+      "words": [
+        {
+          "id": "caption-word-11-0",
+          "text": "Here",
+          "start": 10.837,
+          "end": 10.997
+        },
+        {
+          "id": "caption-word-11-1",
+          "text": "is",
+          "start": 10.997,
+          "end": 11.197
+        }
+      ]
+    },
+    {
+      "id": "caption-group-12",
+      "frame": 2,
+      "start": 11.197,
+      "end": 11.717,
+      "text": "the case.",
+      "words": [
+        {
+          "id": "caption-word-12-0",
+          "text": "the",
+          "start": 11.197,
+          "end": 11.317
+        },
+        {
+          "id": "caption-word-12-1",
+          "text": "case.",
+          "start": 11.317,
+          "end": 11.597
+        }
+      ]
+    },
+    {
+      "id": "caption-group-13",
+      "frame": 2,
+      "start": 12.497,
+      "end": 13.617,
+      "text": "Forecast confidence climbs",
+      "words": [
+        {
+          "id": "caption-word-13-0",
+          "text": "Forecast",
+          "start": 12.497,
+          "end": 12.737
+        },
+        {
+          "id": "caption-word-13-1",
+          "text": "confidence",
+          "start": 12.737,
+          "end": 13.297
+        },
+        {
+          "id": "caption-word-13-2",
+          "text": "climbs",
+          "start": 13.297,
+          "end": 13.617
+        }
+      ]
+    },
+    {
+      "id": "caption-group-14",
+      "frame": 2,
+      "start": 13.617,
+      "end": 14.397,
+      "text": "from 50%",
+      "words": [
+        {
+          "id": "caption-word-14-0",
+          "text": "from",
+          "start": 13.617,
+          "end": 14.017
+        },
+        {
+          "id": "caption-word-14-1",
+          "text": "50%",
+          "start": 14.017,
+          "end": 14.397
+        }
+      ]
+    },
+    {
+      "id": "caption-group-15",
+      "frame": 2,
+      "start": 14.397,
+      "end": 15.497,
+      "text": "to 90%.",
+      "words": [
+        {
+          "id": "caption-word-15-0",
+          "text": "to",
+          "start": 14.397,
+          "end": 14.597
+        },
+        {
+          "id": "caption-word-15-1",
+          "text": "90%.",
+          "start": 14.597,
+          "end": 15.497
+        }
+      ]
+    },
+    {
+      "id": "caption-group-16",
+      "frame": 2,
+      "start": 15.497,
+      "end": 16.857,
+      "text": "At 11:15,",
+      "words": [
+        {
+          "id": "caption-word-16-0",
+          "text": "At",
+          "start": 15.497,
+          "end": 15.977
+        },
+        {
+          "id": "caption-word-16-1",
+          "text": "11:15,",
+          "start": 15.977,
+          "end": 16.737
+        }
+      ]
+    },
+    {
+      "id": "caption-group-17",
+      "frame": 2,
+      "start": 16.957,
+      "end": 17.277,
+      "text": "the FAA",
+      "words": [
+        {
+          "id": "caption-word-17-0",
+          "text": "the",
+          "start": 16.957,
+          "end": 17.017
+        },
+        {
+          "id": "caption-word-17-1",
+          "text": "FAA",
+          "start": 17.017,
+          "end": 17.277
+        }
+      ]
+    },
+    {
+      "id": "caption-group-18",
+      "frame": 2,
+      "start": 17.277,
+      "end": 18.557,
+      "text": "slows arrivals.",
+      "words": [
+        {
+          "id": "caption-word-18-0",
+          "text": "slows",
+          "start": 17.277,
+          "end": 17.937
+        },
+        {
+          "id": "caption-word-18-1",
+          "text": "arrivals.",
+          "start": 17.937,
+          "end": 18.437
+        }
+      ]
+    },
+    {
+      "id": "caption-group-19",
+      "frame": 2,
+      "start": 19.217,
+      "end": 20.257,
+      "text": "At 12:20,",
+      "words": [
+        {
+          "id": "caption-word-19-0",
+          "text": "At",
+          "start": 19.217,
+          "end": 19.337
+        },
+        {
+          "id": "caption-word-19-1",
+          "text": "12:20,",
+          "start": 19.337,
+          "end": 20.137
+        }
+      ]
+    },
+    {
+      "id": "caption-group-20",
+      "frame": 2,
+      "start": 20.257,
+      "end": 20.577,
+      "text": "it stops",
+      "words": [
+        {
+          "id": "caption-word-20-0",
+          "text": "it",
+          "start": 20.257,
+          "end": 20.317
+        },
+        {
+          "id": "caption-word-20-1",
+          "text": "stops",
+          "start": 20.317,
+          "end": 20.577
+        }
+      ]
+    },
+    {
+      "id": "caption-group-21",
+      "frame": 2,
+      "start": 20.577,
+      "end": 21.437,
+      "text": "them completely.",
+      "words": [
+        {
+          "id": "caption-word-21-0",
+          "text": "them",
+          "start": 20.577,
+          "end": 20.877
+        },
+        {
+          "id": "caption-word-21-1",
+          "text": "completely.",
+          "start": 20.877,
+          "end": 21.317
+        }
+      ]
+    },
+    {
+      "id": "caption-group-22",
+      "frame": 2,
+      "start": 22.117,
+      "end": 23.137,
+      "text": "By 6 PM,",
+      "words": [
+        {
+          "id": "caption-word-22-0",
+          "text": "By",
+          "start": 22.117,
+          "end": 22.237
+        },
+        {
+          "id": "caption-word-22-1",
+          "text": "6",
+          "start": 22.237,
+          "end": 22.497
+        },
+        {
+          "id": "caption-word-22-2",
+          "text": "PM,",
+          "start": 22.497,
+          "end": 23.017
+        }
+      ]
+    },
+    {
+      "id": "caption-group-23",
+      "frame": 2,
+      "start": 23.917,
+      "end": 24.397,
+      "text": "the airport",
+      "words": [
+        {
+          "id": "caption-word-23-0",
+          "text": "the",
+          "start": 23.917,
+          "end": 24.177
+        },
+        {
+          "id": "caption-word-23-1",
+          "text": "airport",
+          "start": 24.177,
+          "end": 24.397
+        }
+      ]
+    },
+    {
+      "id": "caption-group-24",
+      "frame": 2,
+      "start": 24.397,
+      "end": 24.957,
+      "text": "may be",
+      "words": [
+        {
+          "id": "caption-word-24-0",
+          "text": "may",
+          "start": 24.397,
+          "end": 24.817
+        },
+        {
+          "id": "caption-word-24-1",
+          "text": "be",
+          "start": 24.817,
+          "end": 24.957
+        }
+      ]
+    },
+    {
+      "id": "caption-group-25",
+      "frame": 2,
+      "start": 24.957,
+      "end": 25.597,
+      "text": "down for",
+      "words": [
+        {
+          "id": "caption-word-25-0",
+          "text": "down",
+          "start": 24.957,
+          "end": 25.237
+        },
+        {
+          "id": "caption-word-25-1",
+          "text": "for",
+          "start": 25.237,
+          "end": 25.597
+        }
+      ]
+    },
+    {
+      "id": "caption-group-26",
+      "frame": 2,
+      "start": 25.597,
+      "end": 25.877,
+      "text": "up to",
+      "words": [
+        {
+          "id": "caption-word-26-0",
+          "text": "up",
+          "start": 25.597,
+          "end": 25.717
+        },
+        {
+          "id": "caption-word-26-1",
+          "text": "to",
+          "start": 25.717,
+          "end": 25.877
+        }
+      ]
+    },
+    {
+      "id": "caption-group-27",
+      "frame": 2,
+      "start": 25.877,
+      "end": 27.097,
+      "text": "36 hours.",
+      "words": [
+        {
+          "id": "caption-word-27-0",
+          "text": "36",
+          "start": 25.877,
+          "end": 26.357
+        },
+        {
+          "id": "caption-word-27-1",
+          "text": "hours.",
+          "start": 26.357,
+          "end": 26.977
+        }
+      ]
+    },
+    {
+      "id": "caption-group-28",
+      "frame": 3,
+      "start": 27.349,
+      "end": 27.889,
+      "text": "The COO",
+      "words": [
+        {
+          "id": "caption-word-28-0",
+          "text": "The",
+          "start": 27.349,
+          "end": 27.449
+        },
+        {
+          "id": "caption-word-28-1",
+          "text": "COO",
+          "start": 27.449,
+          "end": 27.889
+        }
+      ]
+    },
+    {
+      "id": "caption-group-29",
+      "frame": 3,
+      "start": 27.889,
+      "end": 28.809,
+      "text": "says it best,",
+      "words": [
+        {
+          "id": "caption-word-29-0",
+          "text": "says",
+          "start": 27.889,
+          "end": 28.309
+        },
+        {
+          "id": "caption-word-29-1",
+          "text": "it",
+          "start": 28.309,
+          "end": 28.509
+        },
+        {
+          "id": "caption-word-29-2",
+          "text": "best,",
+          "start": 28.509,
+          "end": 28.689
+        }
+      ]
+    },
+    {
+      "id": "caption-group-30",
+      "frame": 3,
+      "start": 29.469,
+      "end": 29.729,
+      "text": "this is",
+      "words": [
+        {
+          "id": "caption-word-30-0",
+          "text": "this",
+          "start": 29.469,
+          "end": 29.609
+        },
+        {
+          "id": "caption-word-30-1",
+          "text": "is",
+          "start": 29.609,
+          "end": 29.729
+        }
+      ]
+    },
+    {
+      "id": "caption-group-31",
+      "frame": 3,
+      "start": 29.729,
+      "end": 30.369,
+      "text": "no longer",
+      "words": [
+        {
+          "id": "caption-word-31-0",
+          "text": "no",
+          "start": 29.729,
+          "end": 29.949
+        },
+        {
+          "id": "caption-word-31-1",
+          "text": "longer",
+          "start": 29.949,
+          "end": 30.369
+        }
+      ]
+    },
+    {
+      "id": "caption-group-32",
+      "frame": 3,
+      "start": 30.369,
+      "end": 31.289,
+      "text": "a weather problem,",
+      "words": [
+        {
+          "id": "caption-word-32-0",
+          "text": "a",
+          "start": 30.369,
+          "end": 30.509
+        },
+        {
+          "id": "caption-word-32-1",
+          "text": "weather",
+          "start": 30.509,
+          "end": 30.689
+        },
+        {
+          "id": "caption-word-32-2",
+          "text": "problem,",
+          "start": 30.689,
+          "end": 31.169
+        }
+      ]
+    },
+    {
+      "id": "caption-group-33",
+      "frame": 3,
+      "start": 31.729,
+      "end": 31.989,
+      "text": "it is",
+      "words": [
+        {
+          "id": "caption-word-33-0",
+          "text": "it",
+          "start": 31.729,
+          "end": 31.869
+        },
+        {
+          "id": "caption-word-33-1",
+          "text": "is",
+          "start": 31.869,
+          "end": 31.989
+        }
+      ]
+    },
+    {
+      "id": "caption-group-34",
+      "frame": 3,
+      "start": 31.989,
+      "end": 32.389,
+      "text": "an airline",
+      "words": [
+        {
+          "id": "caption-word-34-0",
+          "text": "an",
+          "start": 31.989,
+          "end": 32.109
+        },
+        {
+          "id": "caption-word-34-1",
+          "text": "airline",
+          "start": 32.109,
+          "end": 32.389
+        }
+      ]
+    },
+    {
+      "id": "caption-group-35",
+      "frame": 3,
+      "start": 32.389,
+      "end": 33.769,
+      "text": "system problem.",
+      "words": [
+        {
+          "id": "caption-word-35-0",
+          "text": "system",
+          "start": 32.389,
+          "end": 32.949
+        },
+        {
+          "id": "caption-word-35-1",
+          "text": "problem.",
+          "start": 32.949,
+          "end": 33.649
+        }
+      ]
+    },
+    {
+      "id": "caption-group-36",
+      "frame": 3,
+      "start": 34.089,
+      "end": 35.109,
+      "text": "Cancel one flight",
+      "words": [
+        {
+          "id": "caption-word-36-0",
+          "text": "Cancel",
+          "start": 34.089,
+          "end": 34.429
+        },
+        {
+          "id": "caption-word-36-1",
+          "text": "one",
+          "start": 34.429,
+          "end": 34.709
+        },
+        {
+          "id": "caption-word-36-2",
+          "text": "flight",
+          "start": 34.709,
+          "end": 35.109
+        }
+      ]
+    },
+    {
+      "id": "caption-group-37",
+      "frame": 3,
+      "start": 35.109,
+      "end": 35.589,
+      "text": "and you",
+      "words": [
+        {
+          "id": "caption-word-37-0",
+          "text": "and",
+          "start": 35.109,
+          "end": 35.489
+        },
+        {
+          "id": "caption-word-37-1",
+          "text": "you",
+          "start": 35.489,
+          "end": 35.589
+        }
+      ]
+    },
+    {
+      "id": "caption-group-38",
+      "frame": 3,
+      "start": 35.589,
+      "end": 36.529,
+      "text": "strand an aircraft,",
+      "words": [
+        {
+          "id": "caption-word-38-0",
+          "text": "strand",
+          "start": 35.589,
+          "end": 35.869
+        },
+        {
+          "id": "caption-word-38-1",
+          "text": "an",
+          "start": 35.869,
+          "end": 36.149
+        },
+        {
+          "id": "caption-word-38-2",
+          "text": "aircraft,",
+          "start": 36.149,
+          "end": 36.409
+        }
+      ]
+    },
+    {
+      "id": "caption-group-39",
+      "frame": 3,
+      "start": 37.029,
+      "end": 38.469,
+      "text": "a crew and",
+      "words": [
+        {
+          "id": "caption-word-39-0",
+          "text": "a",
+          "start": 37.029,
+          "end": 37.089
+        },
+        {
+          "id": "caption-word-39-1",
+          "text": "crew",
+          "start": 37.089,
+          "end": 37.349
+        },
+        {
+          "id": "caption-word-39-2",
+          "text": "and",
+          "start": 37.349,
+          "end": 38.469
+        }
+      ]
+    },
+    {
+      "id": "caption-group-40",
+      "frame": 3,
+      "start": 38.469,
+      "end": 38.729,
+      "text": "passengers three",
+      "words": [
+        {
+          "id": "caption-word-40-0",
+          "text": "passengers",
+          "start": 38.469,
+          "end": 38.469
+        },
+        {
+          "id": "caption-word-40-1",
+          "text": "three",
+          "start": 38.469,
+          "end": 38.729
+        }
+      ]
+    },
+    {
+      "id": "caption-group-41",
+      "frame": 3,
+      "start": 38.729,
+      "end": 39.569,
+      "text": "cities away.",
+      "words": [
+        {
+          "id": "caption-word-41-0",
+          "text": "cities",
+          "start": 38.729,
+          "end": 39.069
+        },
+        {
+          "id": "caption-word-41-1",
+          "text": "away.",
+          "start": 39.069,
+          "end": 39.449
+        }
+      ]
+    },
+    {
+      "id": "caption-group-42",
+      "frame": 4,
+      "start": 39.829,
+      "end": 40.169,
+      "text": "Why?",
+      "words": [
+        {
+          "id": "caption-word-42-0",
+          "text": "Why?",
+          "start": 39.829,
+          "end": 40.049
+        }
+      ]
+    },
+    {
+      "id": "caption-group-43",
+      "frame": 4,
+      "start": 40.329,
+      "end": 40.829,
+      "text": "Because planes",
+      "words": [
+        {
+          "id": "caption-word-43-0",
+          "text": "Because",
+          "start": 40.329,
+          "end": 40.489
+        },
+        {
+          "id": "caption-word-43-1",
+          "text": "planes",
+          "start": 40.489,
+          "end": 40.829
+        }
+      ]
+    },
+    {
+      "id": "caption-group-44",
+      "frame": 4,
+      "start": 40.829,
+      "end": 41.709,
+      "text": "fly chains.",
+      "words": [
+        {
+          "id": "caption-word-44-0",
+          "text": "fly",
+          "start": 40.829,
+          "end": 41.269
+        },
+        {
+          "id": "caption-word-44-1",
+          "text": "chains.",
+          "start": 41.269,
+          "end": 41.589
+        }
+      ]
+    },
+    {
+      "id": "caption-group-45",
+      "frame": 4,
+      "start": 42.949,
+      "end": 43.249,
+      "text": "Aircraft a",
+      "words": [
+        {
+          "id": "caption-word-45-0",
+          "text": "Aircraft",
+          "start": 42.949,
+          "end": 42.949
+        },
+        {
+          "id": "caption-word-45-1",
+          "text": "a",
+          "start": 42.949,
+          "end": 43.249
+        }
+      ]
+    },
+    {
+      "id": "caption-group-46",
+      "frame": 4,
+      "start": 43.249,
+      "end": 43.889,
+      "text": "zero one",
+      "words": [
+        {
+          "id": "caption-word-46-0",
+          "text": "zero",
+          "start": 43.249,
+          "end": 43.609
+        },
+        {
+          "id": "caption-word-46-1",
+          "text": "one",
+          "start": 43.609,
+          "end": 43.889
+        }
+      ]
+    },
+    {
+      "id": "caption-group-47",
+      "frame": 4,
+      "start": 43.889,
+      "end": 44.409,
+      "text": "goes from",
+      "words": [
+        {
+          "id": "caption-word-47-0",
+          "text": "goes",
+          "start": 43.889,
+          "end": 44.109
+        },
+        {
+          "id": "caption-word-47-1",
+          "text": "from",
+          "start": 44.109,
+          "end": 44.409
+        }
+      ]
+    },
+    {
+      "id": "caption-group-48",
+      "frame": 4,
+      "start": 44.409,
+      "end": 45.489,
+      "text": "Kansas City to",
+      "words": [
+        {
+          "id": "caption-word-48-0",
+          "text": "Kansas",
+          "start": 44.409,
+          "end": 44.849
+        },
+        {
+          "id": "caption-word-48-1",
+          "text": "City",
+          "start": 44.849,
+          "end": 45.249
+        },
+        {
+          "id": "caption-word-48-2",
+          "text": "to",
+          "start": 45.249,
+          "end": 45.489
+        }
+      ]
+    },
+    {
+      "id": "caption-group-49",
+      "frame": 4,
+      "start": 45.489,
+      "end": 45.929,
+      "text": "Orlando,",
+      "words": [
+        {
+          "id": "caption-word-49-0",
+          "text": "Orlando,",
+          "start": 45.489,
+          "end": 45.809
+        }
+      ]
+    },
+    {
+      "id": "caption-group-50",
+      "frame": 4,
+      "start": 46.049,
+      "end": 46.869,
+      "text": "then Baltimore.",
+      "words": [
+        {
+          "id": "caption-word-50-0",
+          "text": "then",
+          "start": 46.049,
+          "end": 46.429
+        },
+        {
+          "id": "caption-word-50-1",
+          "text": "Baltimore.",
+          "start": 46.429,
+          "end": 46.749
+        }
+      ]
+    },
+    {
+      "id": "caption-group-51",
+      "frame": 4,
+      "start": 47.829,
+      "end": 48.309,
+      "text": "Crews are",
+      "words": [
+        {
+          "id": "caption-word-51-0",
+          "text": "Crews",
+          "start": 47.829,
+          "end": 48.229
+        },
+        {
+          "id": "caption-word-51-1",
+          "text": "are",
+          "start": 48.229,
+          "end": 48.309
+        }
+      ]
+    },
+    {
+      "id": "caption-group-52",
+      "frame": 4,
+      "start": 48.309,
+      "end": 49.609,
+      "text": "scheduled separately from",
+      "words": [
+        {
+          "id": "caption-word-52-0",
+          "text": "scheduled",
+          "start": 48.309,
+          "end": 48.669
+        },
+        {
+          "id": "caption-word-52-1",
+          "text": "separately",
+          "start": 48.669,
+          "end": 49.129
+        },
+        {
+          "id": "caption-word-52-2",
+          "text": "from",
+          "start": 49.129,
+          "end": 49.609
+        }
+      ]
+    },
+    {
+      "id": "caption-group-53",
+      "frame": 4,
+      "start": 49.609,
+      "end": 49.989,
+      "text": "planes.",
+      "words": [
+        {
+          "id": "caption-word-53-0",
+          "text": "planes.",
+          "start": 49.609,
+          "end": 49.869
+        }
+      ]
+    },
+    {
+      "id": "caption-group-54",
+      "frame": 4,
+      "start": 50.809,
+      "end": 52.109,
+      "text": "Passengers connect across",
+      "words": [
+        {
+          "id": "caption-word-54-0",
+          "text": "Passengers",
+          "start": 50.809,
+          "end": 51.269
+        },
+        {
+          "id": "caption-word-54-1",
+          "text": "connect",
+          "start": 51.269,
+          "end": 51.769
+        },
+        {
+          "id": "caption-word-54-2",
+          "text": "across",
+          "start": 51.769,
+          "end": 52.109
+        }
+      ]
+    },
+    {
+      "id": "caption-group-55",
+      "frame": 4,
+      "start": 52.109,
+      "end": 52.749,
+      "text": "both.",
+      "words": [
+        {
+          "id": "caption-word-55-0",
+          "text": "both.",
+          "start": 52.109,
+          "end": 52.629
+        }
+      ]
+    },
+    {
+      "id": "caption-group-56",
+      "frame": 4,
+      "start": 53.369,
+      "end": 53.909,
+      "text": "Fix one,",
+      "words": [
+        {
+          "id": "caption-word-56-0",
+          "text": "Fix",
+          "start": 53.369,
+          "end": 53.409
+        },
+        {
+          "id": "caption-word-56-1",
+          "text": "one,",
+          "start": 53.409,
+          "end": 53.789
+        }
+      ]
+    },
+    {
+      "id": "caption-group-57",
+      "frame": 4,
+      "start": 54.009,
+      "end": 54.329,
+      "text": "and you",
+      "words": [
+        {
+          "id": "caption-word-57-0",
+          "text": "and",
+          "start": 54.009,
+          "end": 54.189
+        },
+        {
+          "id": "caption-word-57-1",
+          "text": "you",
+          "start": 54.189,
+          "end": 54.329
+        }
+      ]
+    },
+    {
+      "id": "caption-group-58",
+      "frame": 4,
+      "start": 54.329,
+      "end": 54.729,
+      "text": "can break",
+      "words": [
+        {
+          "id": "caption-word-58-0",
+          "text": "can",
+          "start": 54.329,
+          "end": 54.469
+        },
+        {
+          "id": "caption-word-58-1",
+          "text": "break",
+          "start": 54.469,
+          "end": 54.729
+        }
+      ]
+    },
+    {
+      "id": "caption-group-59",
+      "frame": 4,
+      "start": 54.729,
+      "end": 55.569,
+      "text": "the other two.",
+      "words": [
+        {
+          "id": "caption-word-59-0",
+          "text": "the",
+          "start": 54.729,
+          "end": 54.989
+        },
+        {
+          "id": "caption-word-59-1",
+          "text": "other",
+          "start": 54.989,
+          "end": 55.229
+        },
+        {
+          "id": "caption-word-59-2",
+          "text": "two.",
+          "start": 55.229,
+          "end": 55.449
+        }
+      ]
+    },
+    {
+      "id": "caption-group-60",
+      "frame": 5,
+      "start": 55.786,
+      "end": 56.846,
+      "text": "and Southwest controls",
+      "words": [
+        {
+          "id": "caption-word-60-0",
+          "text": "and",
+          "start": 55.786,
+          "end": 55.946
+        },
+        {
+          "id": "caption-word-60-1",
+          "text": "Southwest",
+          "start": 55.946,
+          "end": 56.266
+        },
+        {
+          "id": "caption-word-60-2",
+          "text": "controls",
+          "start": 56.266,
+          "end": 56.846
+        }
+      ]
+    },
+    {
+      "id": "caption-group-61",
+      "frame": 5,
+      "start": 56.846,
+      "end": 58.386,
+      "text": "almost none of it.",
+      "words": [
+        {
+          "id": "caption-word-61-0",
+          "text": "almost",
+          "start": 56.846,
+          "end": 57.606
+        },
+        {
+          "id": "caption-word-61-1",
+          "text": "none",
+          "start": 57.606,
+          "end": 57.926
+        },
+        {
+          "id": "caption-word-61-2",
+          "text": "of",
+          "start": 57.926,
+          "end": 58.146
+        },
+        {
+          "id": "caption-word-61-3",
+          "text": "it.",
+          "start": 58.146,
+          "end": 58.266
+        }
+      ]
+    },
+    {
+      "id": "caption-group-62",
+      "frame": 5,
+      "start": 58.886,
+      "end": 59.926,
+      "text": "The FAA decides",
+      "words": [
+        {
+          "id": "caption-word-62-0",
+          "text": "The",
+          "start": 58.886,
+          "end": 58.906
+        },
+        {
+          "id": "caption-word-62-1",
+          "text": "FAA",
+          "start": 58.906,
+          "end": 59.126
+        },
+        {
+          "id": "caption-word-62-2",
+          "text": "decides",
+          "start": 59.126,
+          "end": 59.926
+        }
+      ]
+    },
+    {
+      "id": "caption-group-63",
+      "frame": 5,
+      "start": 59.926,
+      "end": 61.026,
+      "text": "who may land.",
+      "words": [
+        {
+          "id": "caption-word-63-0",
+          "text": "who",
+          "start": 59.926,
+          "end": 60.366
+        },
+        {
+          "id": "caption-word-63-1",
+          "text": "may",
+          "start": 60.366,
+          "end": 60.526
+        },
+        {
+          "id": "caption-word-63-2",
+          "text": "land.",
+          "start": 60.526,
+          "end": 60.906
+        }
+      ]
+    },
+    {
+      "id": "caption-group-64",
+      "frame": 5,
+      "start": 61.606,
+      "end": 62.626,
+      "text": "The airport closes",
+      "words": [
+        {
+          "id": "caption-word-64-0",
+          "text": "The",
+          "start": 61.606,
+          "end": 61.686
+        },
+        {
+          "id": "caption-word-64-1",
+          "text": "airport",
+          "start": 61.686,
+          "end": 61.946
+        },
+        {
+          "id": "caption-word-64-2",
+          "text": "closes",
+          "start": 61.946,
+          "end": 62.626
+        }
+      ]
+    },
+    {
+      "id": "caption-group-65",
+      "frame": 5,
+      "start": 62.626,
+      "end": 63.106,
+      "text": "the ramp",
+      "words": [
+        {
+          "id": "caption-word-65-0",
+          "text": "the",
+          "start": 62.626,
+          "end": 62.866
+        },
+        {
+          "id": "caption-word-65-1",
+          "text": "ramp",
+          "start": 62.866,
+          "end": 63.106
+        }
+      ]
+    },
+    {
+      "id": "caption-group-66",
+      "frame": 5,
+      "start": 63.106,
+      "end": 63.686,
+      "text": "when lightning",
+      "words": [
+        {
+          "id": "caption-word-66-0",
+          "text": "when",
+          "start": 63.106,
+          "end": 63.406
+        },
+        {
+          "id": "caption-word-66-1",
+          "text": "lightning",
+          "start": 63.406,
+          "end": 63.686
+        }
+      ]
+    },
+    {
+      "id": "caption-group-67",
+      "frame": 5,
+      "start": 63.686,
+      "end": 64.446,
+      "text": "is near.",
+      "words": [
+        {
+          "id": "caption-word-67-0",
+          "text": "is",
+          "start": 63.686,
+          "end": 64.066
+        },
+        {
+          "id": "caption-word-67-1",
+          "text": "near.",
+          "start": 64.066,
+          "end": 64.326
+        }
+      ]
+    },
+    {
+      "id": "caption-group-68",
+      "frame": 5,
+      "start": 65.086,
+      "end": 65.866,
+      "text": "When that happens,",
+      "words": [
+        {
+          "id": "caption-word-68-0",
+          "text": "When",
+          "start": 65.086,
+          "end": 65.166
+        },
+        {
+          "id": "caption-word-68-1",
+          "text": "that",
+          "start": 65.166,
+          "end": 65.306
+        },
+        {
+          "id": "caption-word-68-2",
+          "text": "happens,",
+          "start": 65.306,
+          "end": 65.746
+        }
+      ]
+    },
+    {
+      "id": "caption-group-69",
+      "frame": 5,
+      "start": 66.166,
+      "end": 66.986,
+      "text": "nothing moves,",
+      "words": [
+        {
+          "id": "caption-word-69-0",
+          "text": "nothing",
+          "start": 66.166,
+          "end": 66.486
+        },
+        {
+          "id": "caption-word-69-1",
+          "text": "moves,",
+          "start": 66.486,
+          "end": 66.866
+        }
+      ]
+    },
+    {
+      "id": "caption-group-70",
+      "frame": 5,
+      "start": 67.386,
+      "end": 67.926,
+      "text": "even with",
+      "words": [
+        {
+          "id": "caption-word-70-0",
+          "text": "even",
+          "start": 67.386,
+          "end": 67.726
+        },
+        {
+          "id": "caption-word-70-1",
+          "text": "with",
+          "start": 67.726,
+          "end": 67.926
+        }
+      ]
+    },
+    {
+      "id": "caption-group-71",
+      "frame": 5,
+      "start": 67.926,
+      "end": 69.026,
+      "text": "legal crews and",
+      "words": [
+        {
+          "id": "caption-word-71-0",
+          "text": "legal",
+          "start": 67.926,
+          "end": 68.146
+        },
+        {
+          "id": "caption-word-71-1",
+          "text": "crews",
+          "start": 68.146,
+          "end": 68.686
+        },
+        {
+          "id": "caption-word-71-2",
+          "text": "and",
+          "start": 68.686,
+          "end": 69.026
+        }
+      ]
+    },
+    {
+      "id": "caption-group-72",
+      "frame": 5,
+      "start": 69.026,
+      "end": 69.886,
+      "text": "boarded passengers.",
+      "words": [
+        {
+          "id": "caption-word-72-0",
+          "text": "boarded",
+          "start": 69.026,
+          "end": 69.386
+        },
+        {
+          "id": "caption-word-72-1",
+          "text": "passengers.",
+          "start": 69.386,
+          "end": 69.766
+        }
+      ]
+    },
+    {
+      "id": "caption-group-73",
+      "frame": 6,
+      "start": 70.463,
+      "end": 71.323,
+      "text": "Now the numbers,",
+      "words": [
+        {
+          "id": "caption-word-73-0",
+          "text": "Now",
+          "start": 70.463,
+          "end": 70.663
+        },
+        {
+          "id": "caption-word-73-1",
+          "text": "the",
+          "start": 70.663,
+          "end": 70.883
+        },
+        {
+          "id": "caption-word-73-2",
+          "text": "numbers,",
+          "start": 70.883,
+          "end": 71.203
+        }
+      ]
+    },
+    {
+      "id": "caption-group-74",
+      "frame": 6,
+      "start": 71.983,
+      "end": 74.003,
+      "text": "9,017 passengers,",
+      "words": [
+        {
+          "id": "caption-word-74-0",
+          "text": "9,017",
+          "start": 71.983,
+          "end": 73.043
+        },
+        {
+          "id": "caption-word-74-1",
+          "text": "passengers,",
+          "start": 73.043,
+          "end": 73.883
+        }
+      ]
+    },
+    {
+      "id": "caption-group-75",
+      "frame": 6,
+      "start": 74.703,
+      "end": 76.603,
+      "text": "2,200 of them connecting,",
+      "words": [
+        {
+          "id": "caption-word-75-0",
+          "text": "2,200",
+          "start": 74.703,
+          "end": 75.383
+        },
+        {
+          "id": "caption-word-75-1",
+          "text": "of",
+          "start": 75.383,
+          "end": 75.983
+        },
+        {
+          "id": "caption-word-75-2",
+          "text": "them",
+          "start": 75.983,
+          "end": 76.123
+        },
+        {
+          "id": "caption-word-75-3",
+          "text": "connecting,",
+          "start": 76.123,
+          "end": 76.483
+        }
+      ]
+    },
+    {
+      "id": "caption-group-76",
+      "frame": 6,
+      "start": 77.303,
+      "end": 79.363,
+      "text": "69 unaccompanied minors,",
+      "words": [
+        {
+          "id": "caption-word-76-0",
+          "text": "69",
+          "start": 77.303,
+          "end": 77.723
+        },
+        {
+          "id": "caption-word-76-1",
+          "text": "unaccompanied",
+          "start": 77.723,
+          "end": 78.403
+        },
+        {
+          "id": "caption-word-76-2",
+          "text": "minors,",
+          "start": 78.403,
+          "end": 79.363
+        }
+      ]
+    },
+    {
+      "id": "caption-group-77",
+      "frame": 6,
+      "start": 79.363,
+      "end": 82.703,
+      "text": "291 needing wheelchair service.",
+      "words": [
+        {
+          "id": "caption-word-77-0",
+          "text": "291",
+          "start": 79.363,
+          "end": 80.723
+        },
+        {
+          "id": "caption-word-77-1",
+          "text": "needing",
+          "start": 80.723,
+          "end": 81.503
+        },
+        {
+          "id": "caption-word-77-2",
+          "text": "wheelchair",
+          "start": 81.503,
+          "end": 81.903
+        },
+        {
+          "id": "caption-word-77-3",
+          "text": "service.",
+          "start": 81.903,
+          "end": 82.583
+        }
+      ]
+    },
+    {
+      "id": "caption-group-78",
+      "frame": 7,
+      "start": 82.879,
+      "end": 83.219,
+      "text": "The walls",
+      "words": [
+        {
+          "id": "caption-word-78-0",
+          "text": "The",
+          "start": 82.879,
+          "end": 82.959
+        },
+        {
+          "id": "caption-word-78-1",
+          "text": "walls",
+          "start": 82.959,
+          "end": 83.219
+        }
+      ]
+    },
+    {
+      "id": "caption-group-79",
+      "frame": 7,
+      "start": 83.219,
+      "end": 84.219,
+      "text": "appear fast.",
+      "words": [
+        {
+          "id": "caption-word-79-0",
+          "text": "appear",
+          "start": 83.219,
+          "end": 83.599
+        },
+        {
+          "id": "caption-word-79-1",
+          "text": "fast.",
+          "start": 83.599,
+          "end": 84.099
+        }
+      ]
+    },
+    {
+      "id": "caption-group-80",
+      "frame": 7,
+      "start": 84.899,
+      "end": 85.319,
+      "text": "Hotels,",
+      "words": [
+        {
+          "id": "caption-word-80-0",
+          "text": "Hotels,",
+          "start": 84.899,
+          "end": 85.199
+        }
+      ]
+    },
+    {
+      "id": "caption-group-81",
+      "frame": 7,
+      "start": 85.799,
+      "end": 87.479,
+      "text": "207 rooms available,",
+      "words": [
+        {
+          "id": "caption-word-81-0",
+          "text": "207",
+          "start": 85.799,
+          "end": 86.319
+        },
+        {
+          "id": "caption-word-81-1",
+          "text": "rooms",
+          "start": 86.319,
+          "end": 86.979
+        },
+        {
+          "id": "caption-word-81-2",
+          "text": "available,",
+          "start": 86.979,
+          "end": 87.359
+        }
+      ]
+    },
+    {
+      "id": "caption-group-82",
+      "frame": 7,
+      "start": 87.999,
+      "end": 89.179,
+      "text": "1,300 needed.",
+      "words": [
+        {
+          "id": "caption-word-82-0",
+          "text": "1,300",
+          "start": 87.999,
+          "end": 88.339
+        },
+        {
+          "id": "caption-word-82-1",
+          "text": "needed.",
+          "start": 88.339,
+          "end": 89.059
+        }
+      ]
+    },
+    {
+      "id": "caption-group-83",
+      "frame": 7,
+      "start": 89.919,
+      "end": 91.219,
+      "text": "Over 7,000 passengers",
+      "words": [
+        {
+          "id": "caption-word-83-0",
+          "text": "Over",
+          "start": 89.919,
+          "end": 89.919
+        },
+        {
+          "id": "caption-word-83-1",
+          "text": "7,000",
+          "start": 89.919,
+          "end": 90.799
+        },
+        {
+          "id": "caption-word-83-2",
+          "text": "passengers",
+          "start": 90.799,
+          "end": 91.219
+        }
+      ]
+    },
+    {
+      "id": "caption-group-84",
+      "frame": 7,
+      "start": 91.219,
+      "end": 92.439,
+      "text": "have no seat",
+      "words": [
+        {
+          "id": "caption-word-84-0",
+          "text": "have",
+          "start": 91.219,
+          "end": 91.799
+        },
+        {
+          "id": "caption-word-84-1",
+          "text": "no",
+          "start": 91.799,
+          "end": 91.999
+        },
+        {
+          "id": "caption-word-84-2",
+          "text": "seat",
+          "start": 91.999,
+          "end": 92.439
+        }
+      ]
+    },
+    {
+      "id": "caption-group-85",
+      "frame": 7,
+      "start": 92.439,
+      "end": 92.699,
+      "text": "on a",
+      "words": [
+        {
+          "id": "caption-word-85-0",
+          "text": "on",
+          "start": 92.439,
+          "end": 92.639
+        },
+        {
+          "id": "caption-word-85-1",
+          "text": "a",
+          "start": 92.639,
+          "end": 92.699
+        }
+      ]
+    },
+    {
+      "id": "caption-group-86",
+      "frame": 7,
+      "start": 92.699,
+      "end": 93.319,
+      "text": "later flight.",
+      "words": [
+        {
+          "id": "caption-word-86-0",
+          "text": "later",
+          "start": 92.699,
+          "end": 92.919
+        },
+        {
+          "id": "caption-word-86-1",
+          "text": "flight.",
+          "start": 92.919,
+          "end": 93.199
+        }
+      ]
+    },
+    {
+      "id": "caption-group-87",
+      "frame": 7,
+      "start": 94.159,
+      "end": 94.659,
+      "text": "13 crews",
+      "words": [
+        {
+          "id": "caption-word-87-0",
+          "text": "13",
+          "start": 94.159,
+          "end": 94.159
+        },
+        {
+          "id": "caption-word-87-1",
+          "text": "crews",
+          "start": 94.159,
+          "end": 94.659
+        }
+      ]
+    },
+    {
+      "id": "caption-group-88",
+      "frame": 7,
+      "start": 94.659,
+      "end": 95.259,
+      "text": "are close",
+      "words": [
+        {
+          "id": "caption-word-88-0",
+          "text": "are",
+          "start": 94.659,
+          "end": 95.019
+        },
+        {
+          "id": "caption-word-88-1",
+          "text": "close",
+          "start": 95.019,
+          "end": 95.259
+        }
+      ]
+    },
+    {
+      "id": "caption-group-89",
+      "frame": 7,
+      "start": 95.259,
+      "end": 96.279,
+      "text": "to timing out.",
+      "words": [
+        {
+          "id": "caption-word-89-0",
+          "text": "to",
+          "start": 95.259,
+          "end": 95.519
+        },
+        {
+          "id": "caption-word-89-1",
+          "text": "timing",
+          "start": 95.519,
+          "end": 95.859
+        },
+        {
+          "id": "caption-word-89-2",
+          "text": "out.",
+          "start": 95.859,
+          "end": 96.159
+        }
+      ]
+    },
+    {
+      "id": "caption-group-90",
+      "frame": 7,
+      "start": 96.919,
+      "end": 97.999,
+      "text": "12 aircraft are",
+      "words": [
+        {
+          "id": "caption-word-90-0",
+          "text": "12",
+          "start": 96.919,
+          "end": 97.059
+        },
+        {
+          "id": "caption-word-90-1",
+          "text": "aircraft",
+          "start": 97.059,
+          "end": 97.479
+        },
+        {
+          "id": "caption-word-90-2",
+          "text": "are",
+          "start": 97.479,
+          "end": 97.999
+        }
+      ]
+    },
+    {
+      "id": "caption-group-91",
+      "frame": 7,
+      "start": 97.999,
+      "end": 99.159,
+      "text": "near maintenance deadlines.",
+      "words": [
+        {
+          "id": "caption-word-91-0",
+          "text": "near",
+          "start": 97.999,
+          "end": 98.199
+        },
+        {
+          "id": "caption-word-91-1",
+          "text": "maintenance",
+          "start": 98.199,
+          "end": 98.659
+        },
+        {
+          "id": "caption-word-91-2",
+          "text": "deadlines.",
+          "start": 98.659,
+          "end": 99.039
+        }
+      ]
+    },
+    {
+      "id": "caption-group-92",
+      "frame": 7,
+      "start": 100.259,
+      "end": 100.399,
+      "text": "Even the",
+      "words": [
+        {
+          "id": "caption-word-92-0",
+          "text": "Even",
+          "start": 100.259,
+          "end": 100.259
+        },
+        {
+          "id": "caption-word-92-1",
+          "text": "the",
+          "start": 100.259,
+          "end": 100.399
+        }
+      ]
+    },
+    {
+      "id": "caption-group-93",
+      "frame": 7,
+      "start": 100.399,
+      "end": 101.399,
+      "text": "reserve crews are",
+      "words": [
+        {
+          "id": "caption-word-93-0",
+          "text": "reserve",
+          "start": 100.399,
+          "end": 100.679
+        },
+        {
+          "id": "caption-word-93-1",
+          "text": "crews",
+          "start": 100.679,
+          "end": 101.059
+        },
+        {
+          "id": "caption-word-93-2",
+          "text": "are",
+          "start": 101.059,
+          "end": 101.399
+        }
+      ]
+    },
+    {
+      "id": "caption-group-94",
+      "frame": 7,
+      "start": 101.399,
+      "end": 101.959,
+      "text": "sitting in",
+      "words": [
+        {
+          "id": "caption-word-94-0",
+          "text": "sitting",
+          "start": 101.399,
+          "end": 101.699
+        },
+        {
+          "id": "caption-word-94-1",
+          "text": "in",
+          "start": 101.699,
+          "end": 101.959
+        }
+      ]
+    },
+    {
+      "id": "caption-group-95",
+      "frame": 7,
+      "start": 101.959,
+      "end": 102.819,
+      "text": "Kansas City.",
+      "words": [
+        {
+          "id": "caption-word-95-0",
+          "text": "Kansas",
+          "start": 101.959,
+          "end": 102.279
+        },
+        {
+          "id": "caption-word-95-1",
+          "text": "City.",
+          "start": 102.279,
+          "end": 102.699
+        }
+      ]
+    },
+    {
+      "id": "caption-group-96",
+      "frame": 8,
+      "start": 102.996,
+      "end": 103.996,
+      "text": "One more warning,",
+      "words": [
+        {
+          "id": "caption-word-96-0",
+          "text": "One",
+          "start": 102.996,
+          "end": 103.176
+        },
+        {
+          "id": "caption-word-96-1",
+          "text": "more",
+          "start": 103.176,
+          "end": 103.396
+        },
+        {
+          "id": "caption-word-96-2",
+          "text": "warning,",
+          "start": 103.396,
+          "end": 103.876
+        }
+      ]
+    },
+    {
+      "id": "caption-group-97",
+      "frame": 8,
+      "start": 104.336,
+      "end": 105.396,
+      "text": "our files disagree.",
+      "words": [
+        {
+          "id": "caption-word-97-0",
+          "text": "our",
+          "start": 104.336,
+          "end": 104.396
+        },
+        {
+          "id": "caption-word-97-1",
+          "text": "files",
+          "start": 104.396,
+          "end": 104.856
+        },
+        {
+          "id": "caption-word-97-2",
+          "text": "disagree.",
+          "start": 104.856,
+          "end": 105.276
+        }
+      ]
+    },
+    {
+      "id": "caption-group-98",
+      "frame": 8,
+      "start": 106.176,
+      "end": 107.696,
+      "text": "37 aircraft types",
+      "words": [
+        {
+          "id": "caption-word-98-0",
+          "text": "37",
+          "start": 106.176,
+          "end": 106.476
+        },
+        {
+          "id": "caption-word-98-1",
+          "text": "aircraft",
+          "start": 106.476,
+          "end": 107.136
+        },
+        {
+          "id": "caption-word-98-2",
+          "text": "types",
+          "start": 107.136,
+          "end": 107.696
+        }
+      ]
+    },
+    {
+      "id": "caption-group-99",
+      "frame": 8,
+      "start": 107.696,
+      "end": 108.496,
+      "text": "don't match.",
+      "words": [
+        {
+          "id": "caption-word-99-0",
+          "text": "don't",
+          "start": 107.696,
+          "end": 108.116
+        },
+        {
+          "id": "caption-word-99-1",
+          "text": "match.",
+          "start": 108.116,
+          "end": 108.376
+        }
+      ]
+    },
+    {
+      "id": "caption-group-100",
+      "frame": 8,
+      "start": 109.336,
+      "end": 110.776,
+      "text": "53 priorities differ.",
+      "words": [
+        {
+          "id": "caption-word-100-0",
+          "text": "53",
+          "start": 109.336,
+          "end": 109.336
+        },
+        {
+          "id": "caption-word-100-1",
+          "text": "priorities",
+          "start": 109.336,
+          "end": 110.136
+        },
+        {
+          "id": "caption-word-100-2",
+          "text": "differ.",
+          "start": 110.136,
+          "end": 110.656
+        }
+      ]
+    },
+    {
+      "id": "caption-group-101",
+      "frame": 8,
+      "start": 111.556,
+      "end": 111.836,
+      "text": "Three different",
+      "words": [
+        {
+          "id": "caption-word-101-0",
+          "text": "Three",
+          "start": 111.556,
+          "end": 111.556
+        },
+        {
+          "id": "caption-word-101-1",
+          "text": "different",
+          "start": 111.556,
+          "end": 111.836
+        }
+      ]
+    },
+    {
+      "id": "caption-group-102",
+      "frame": 8,
+      "start": 111.836,
+      "end": 112.956,
+      "text": "passenger totals.",
+      "words": [
+        {
+          "id": "caption-word-102-0",
+          "text": "passenger",
+          "start": 111.836,
+          "end": 112.276
+        },
+        {
+          "id": "caption-word-102-1",
+          "text": "totals.",
+          "start": 112.276,
+          "end": 112.836
+        }
+      ]
+    },
+    {
+      "id": "caption-group-103",
+      "frame": 8,
+      "start": 113.636,
+      "end": 113.916,
+      "text": "Before any",
+      "words": [
+        {
+          "id": "caption-word-103-0",
+          "text": "Before",
+          "start": 113.636,
+          "end": 113.636
+        },
+        {
+          "id": "caption-word-103-1",
+          "text": "any",
+          "start": 113.636,
+          "end": 113.916
+        }
+      ]
+    },
+    {
+      "id": "caption-group-104",
+      "frame": 8,
+      "start": 113.916,
+      "end": 115.216,
+      "text": "AI can help,",
+      "words": [
+        {
+          "id": "caption-word-104-0",
+          "text": "AI",
+          "start": 113.916,
+          "end": 114.356
+        },
+        {
+          "id": "caption-word-104-1",
+          "text": "can",
+          "start": 114.356,
+          "end": 114.776
+        },
+        {
+          "id": "caption-word-104-2",
+          "text": "help,",
+          "start": 114.776,
+          "end": 115.096
+        }
+      ]
+    },
+    {
+      "id": "caption-group-105",
+      "frame": 8,
+      "start": 115.356,
+      "end": 115.616,
+      "text": "it needs",
+      "words": [
+        {
+          "id": "caption-word-105-0",
+          "text": "it",
+          "start": 115.356,
+          "end": 115.456
+        },
+        {
+          "id": "caption-word-105-1",
+          "text": "needs",
+          "start": 115.456,
+          "end": 115.616
+        }
+      ]
+    },
+    {
+      "id": "caption-group-106",
+      "frame": 8,
+      "start": 115.616,
+      "end": 116.316,
+      "text": "one source",
+      "words": [
+        {
+          "id": "caption-word-106-0",
+          "text": "one",
+          "start": 115.616,
+          "end": 115.936
+        },
+        {
+          "id": "caption-word-106-1",
+          "text": "source",
+          "start": 115.936,
+          "end": 116.316
+        }
+      ]
+    },
+    {
+      "id": "caption-group-107",
+      "frame": 8,
+      "start": 116.316,
+      "end": 116.856,
+      "text": "of truth.",
+      "words": [
+        {
+          "id": "caption-word-107-0",
+          "text": "of",
+          "start": 116.316,
+          "end": 116.536
+        },
+        {
+          "id": "caption-word-107-1",
+          "text": "truth.",
+          "start": 116.536,
+          "end": 116.736
+        }
+      ]
+    },
+    {
+      "id": "caption-group-108",
+      "frame": 9,
+      "start": 117.161,
+      "end": 117.901,
+      "text": "who is involved.",
+      "words": [
+        {
+          "id": "caption-word-108-0",
+          "text": "who",
+          "start": 117.161,
+          "end": 117.301
+        },
+        {
+          "id": "caption-word-108-1",
+          "text": "is",
+          "start": 117.301,
+          "end": 117.421
+        },
+        {
+          "id": "caption-word-108-2",
+          "text": "involved.",
+          "start": 117.421,
+          "end": 117.781
+        }
+      ]
+    },
+    {
+      "id": "caption-group-109",
+      "frame": 9,
+      "start": 118.781,
+      "end": 119.741,
+      "text": "Inside Southwest,",
+      "words": [
+        {
+          "id": "caption-word-109-0",
+          "text": "Inside",
+          "start": 118.781,
+          "end": 118.781
+        },
+        {
+          "id": "caption-word-109-1",
+          "text": "Southwest,",
+          "start": 118.781,
+          "end": 119.621
+        }
+      ]
+    },
+    {
+      "id": "caption-group-110",
+      "frame": 9,
+      "start": 120.321,
+      "end": 120.681,
+      "text": "the COO,",
+      "words": [
+        {
+          "id": "caption-word-110-0",
+          "text": "the",
+          "start": 120.321,
+          "end": 120.421
+        },
+        {
+          "id": "caption-word-110-1",
+          "text": "COO,",
+          "start": 120.421,
+          "end": 120.681
+        }
+      ]
+    },
+    {
+      "id": "caption-group-111",
+      "frame": 9,
+      "start": 120.681,
+      "end": 122.101,
+      "text": "network control dispatch",
+      "words": [
+        {
+          "id": "caption-word-111-0",
+          "text": "network",
+          "start": 120.681,
+          "end": 121.041
+        },
+        {
+          "id": "caption-word-111-1",
+          "text": "control",
+          "start": 121.041,
+          "end": 121.581
+        },
+        {
+          "id": "caption-word-111-2",
+          "text": "dispatch",
+          "start": 121.581,
+          "end": 122.101
+        }
+      ]
+    },
+    {
+      "id": "caption-group-112",
+      "frame": 9,
+      "start": 122.101,
+      "end": 124.101,
+      "text": "crew scheduling maintenance and",
+      "words": [
+        {
+          "id": "caption-word-112-0",
+          "text": "crew",
+          "start": 122.101,
+          "end": 122.681
+        },
+        {
+          "id": "caption-word-112-1",
+          "text": "scheduling",
+          "start": 122.681,
+          "end": 123.281
+        },
+        {
+          "id": "caption-word-112-2",
+          "text": "maintenance",
+          "start": 123.281,
+          "end": 123.621
+        },
+        {
+          "id": "caption-word-112-3",
+          "text": "and",
+          "start": 123.621,
+          "end": 124.101
+        }
+      ]
+    },
+    {
+      "id": "caption-group-113",
+      "frame": 9,
+      "start": 124.101,
+      "end": 125.081,
+      "text": "station operations.",
+      "words": [
+        {
+          "id": "caption-word-113-0",
+          "text": "station",
+          "start": 124.101,
+          "end": 124.401
+        },
+        {
+          "id": "caption-word-113-1",
+          "text": "operations.",
+          "start": 124.401,
+          "end": 124.961
+        }
+      ]
+    },
+    {
+      "id": "caption-group-114",
+      "frame": 9,
+      "start": 126.001,
+      "end": 126.321,
+      "text": "Outside,",
+      "words": [
+        {
+          "id": "caption-word-114-0",
+          "text": "Outside,",
+          "start": 126.001,
+          "end": 126.201
+        }
+      ]
+    },
+    {
+      "id": "caption-group-115",
+      "frame": 9,
+      "start": 126.941,
+      "end": 127.581,
+      "text": "the FAA,",
+      "words": [
+        {
+          "id": "caption-word-115-0",
+          "text": "the",
+          "start": 126.941,
+          "end": 127.141
+        },
+        {
+          "id": "caption-word-115-1",
+          "text": "FAA,",
+          "start": 127.141,
+          "end": 127.461
+        }
+      ]
+    },
+    {
+      "id": "caption-group-116",
+      "frame": 9,
+      "start": 127.661,
+      "end": 128.081,
+      "text": "the airport,",
+      "words": [
+        {
+          "id": "caption-word-116-0",
+          "text": "the",
+          "start": 127.661,
+          "end": 127.681
+        },
+        {
+          "id": "caption-word-116-1",
+          "text": "airport,",
+          "start": 127.681,
+          "end": 127.961
+        }
+      ]
+    },
+    {
+      "id": "caption-group-117",
+      "frame": 9,
+      "start": 128.341,
+      "end": 129.201,
+      "text": "the weather service,",
+      "words": [
+        {
+          "id": "caption-word-117-0",
+          "text": "the",
+          "start": 128.341,
+          "end": 128.401
+        },
+        {
+          "id": "caption-word-117-1",
+          "text": "weather",
+          "start": 128.401,
+          "end": 128.561
+        },
+        {
+          "id": "caption-word-117-2",
+          "text": "service,",
+          "start": 128.561,
+          "end": 129.081
+        }
+      ]
+    },
+    {
+      "id": "caption-group-118",
+      "frame": 9,
+      "start": 129.381,
+      "end": 129.681,
+      "text": "customs,",
+      "words": [
+        {
+          "id": "caption-word-118-0",
+          "text": "customs,",
+          "start": 129.381,
+          "end": 129.561
+        }
+      ]
+    },
+    {
+      "id": "caption-group-119",
+      "frame": 9,
+      "start": 130.081,
+      "end": 130.301,
+      "text": "hotels,",
+      "words": [
+        {
+          "id": "caption-word-119-0",
+          "text": "hotels,",
+          "start": 130.081,
+          "end": 130.181
+        }
+      ]
+    },
+    {
+      "id": "caption-group-120",
+      "frame": 9,
+      "start": 130.701,
+      "end": 131.561,
+      "text": "and other airlines.",
+      "words": [
+        {
+          "id": "caption-word-120-0",
+          "text": "and",
+          "start": 130.701,
+          "end": 130.761
+        },
+        {
+          "id": "caption-word-120-1",
+          "text": "other",
+          "start": 130.761,
+          "end": 130.981
+        },
+        {
+          "id": "caption-word-120-2",
+          "text": "airlines.",
+          "start": 130.981,
+          "end": 131.441
+        }
+      ]
+    },
+    {
+      "id": "caption-group-121",
+      "frame": 9,
+      "start": 132.641,
+      "end": 133.021,
+      "text": "Customers are",
+      "words": [
+        {
+          "id": "caption-word-121-0",
+          "text": "Customers",
+          "start": 132.641,
+          "end": 132.641
+        },
+        {
+          "id": "caption-word-121-1",
+          "text": "are",
+          "start": 132.641,
+          "end": 133.021
+        }
+      ]
+    },
+    {
+      "id": "caption-group-122",
+      "frame": 9,
+      "start": 133.021,
+      "end": 133.301,
+      "text": "who we",
+      "words": [
+        {
+          "id": "caption-word-122-0",
+          "text": "who",
+          "start": 133.021,
+          "end": 133.181
+        },
+        {
+          "id": "caption-word-122-1",
+          "text": "we",
+          "start": 133.181,
+          "end": 133.301
+        }
+      ]
+    },
+    {
+      "id": "caption-group-123",
+      "frame": 9,
+      "start": 133.301,
+      "end": 133.761,
+      "text": "serve,",
+      "words": [
+        {
+          "id": "caption-word-123-0",
+          "text": "serve,",
+          "start": 133.301,
+          "end": 133.641
+        }
+      ]
+    },
+    {
+      "id": "caption-group-124",
+      "frame": 9,
+      "start": 133.861,
+      "end": 134.481,
+      "text": "not stakeholders.",
+      "words": [
+        {
+          "id": "caption-word-124-0",
+          "text": "not",
+          "start": 133.861,
+          "end": 134.021
+        },
+        {
+          "id": "caption-word-124-1",
+          "text": "stakeholders.",
+          "start": 134.021,
+          "end": 134.361
+        }
+      ]
+    },
+    {
+      "id": "caption-group-125",
+      "frame": 10,
+      "start": 135.102,
+      "end": 136.242,
+      "text": "Extreme cases test",
+      "words": [
+        {
+          "id": "caption-word-125-0",
+          "text": "Extreme",
+          "start": 135.102,
+          "end": 135.442
+        },
+        {
+          "id": "caption-word-125-1",
+          "text": "cases",
+          "start": 135.442,
+          "end": 135.922
+        },
+        {
+          "id": "caption-word-125-2",
+          "text": "test",
+          "start": 135.922,
+          "end": 136.242
+        }
+      ]
+    },
+    {
+      "id": "caption-group-126",
+      "frame": 10,
+      "start": 136.242,
+      "end": 136.882,
+      "text": "everything.",
+      "words": [
+        {
+          "id": "caption-word-126-0",
+          "text": "everything.",
+          "start": 136.242,
+          "end": 136.762
+        }
+      ]
+    },
+    {
+      "id": "caption-group-127",
+      "frame": 10,
+      "start": 137.662,
+      "end": 138.102,
+      "text": "Flight a",
+      "words": [
+        {
+          "id": "caption-word-127-0",
+          "text": "Flight",
+          "start": 137.662,
+          "end": 137.862
+        },
+        {
+          "id": "caption-word-127-1",
+          "text": "a",
+          "start": 137.862,
+          "end": 138.102
+        }
+      ]
+    },
+    {
+      "id": "caption-group-128",
+      "frame": 10,
+      "start": 138.102,
+      "end": 139.322,
+      "text": "31 is airborne",
+      "words": [
+        {
+          "id": "caption-word-128-0",
+          "text": "31",
+          "start": 138.102,
+          "end": 138.482
+        },
+        {
+          "id": "caption-word-128-1",
+          "text": "is",
+          "start": 138.482,
+          "end": 138.982
+        },
+        {
+          "id": "caption-word-128-2",
+          "text": "airborne",
+          "start": 138.982,
+          "end": 139.322
+        }
+      ]
+    },
+    {
+      "id": "caption-group-129",
+      "frame": 10,
+      "start": 139.322,
+      "end": 141.242,
+      "text": "with 158 passengers",
+      "words": [
+        {
+          "id": "caption-word-129-0",
+          "text": "with",
+          "start": 139.322,
+          "end": 139.822
+        },
+        {
+          "id": "caption-word-129-1",
+          "text": "158",
+          "start": 139.822,
+          "end": 140.482
+        },
+        {
+          "id": "caption-word-129-2",
+          "text": "passengers",
+          "start": 140.482,
+          "end": 141.122
+        }
+      ]
+    },
+    {
+      "id": "caption-group-130",
+      "frame": 10,
+      "start": 141.362,
+      "end": 142.602,
+      "text": "and 55 minutes",
+      "words": [
+        {
+          "id": "caption-word-130-0",
+          "text": "and",
+          "start": 141.362,
+          "end": 141.702
+        },
+        {
+          "id": "caption-word-130-1",
+          "text": "55",
+          "start": 141.702,
+          "end": 142.082
+        },
+        {
+          "id": "caption-word-130-2",
+          "text": "minutes",
+          "start": 142.082,
+          "end": 142.602
+        }
+      ]
+    },
+    {
+      "id": "caption-group-131",
+      "frame": 10,
+      "start": 142.602,
+      "end": 143.282,
+      "text": "of fuel.",
+      "words": [
+        {
+          "id": "caption-word-131-0",
+          "text": "of",
+          "start": 142.602,
+          "end": 142.782
+        },
+        {
+          "id": "caption-word-131-1",
+          "text": "fuel.",
+          "start": 142.782,
+          "end": 143.162
+        }
+      ]
+    },
+    {
+      "id": "caption-group-132",
+      "frame": 10,
+      "start": 143.842,
+      "end": 144.422,
+      "text": "Divert to",
+      "words": [
+        {
+          "id": "caption-word-132-0",
+          "text": "Divert",
+          "start": 143.842,
+          "end": 144.122
+        },
+        {
+          "id": "caption-word-132-1",
+          "text": "to",
+          "start": 144.122,
+          "end": 144.422
+        }
+      ]
+    },
+    {
+      "id": "caption-group-133",
+      "frame": 10,
+      "start": 144.422,
+      "end": 145.442,
+      "text": "the closest airport,",
+      "words": [
+        {
+          "id": "caption-word-133-0",
+          "text": "the",
+          "start": 144.422,
+          "end": 144.522
+        },
+        {
+          "id": "caption-word-133-1",
+          "text": "closest",
+          "start": 144.522,
+          "end": 144.902
+        },
+        {
+          "id": "caption-word-133-2",
+          "text": "airport,",
+          "start": 144.902,
+          "end": 145.322
+        }
+      ]
+    },
+    {
+      "id": "caption-group-134",
+      "frame": 10,
+      "start": 146.002,
+      "end": 146.502,
+      "text": "or the",
+      "words": [
+        {
+          "id": "caption-word-134-0",
+          "text": "or",
+          "start": 146.002,
+          "end": 146.122
+        },
+        {
+          "id": "caption-word-134-1",
+          "text": "the",
+          "start": 146.122,
+          "end": 146.502
+        }
+      ]
+    },
+    {
+      "id": "caption-group-135",
+      "frame": 10,
+      "start": 146.502,
+      "end": 146.862,
+      "text": "one that",
+      "words": [
+        {
+          "id": "caption-word-135-0",
+          "text": "one",
+          "start": 146.502,
+          "end": 146.682
+        },
+        {
+          "id": "caption-word-135-1",
+          "text": "that",
+          "start": 146.682,
+          "end": 146.862
+        }
+      ]
+    },
+    {
+      "id": "caption-group-136",
+      "frame": 10,
+      "start": 146.862,
+      "end": 147.862,
+      "text": "best protects the",
+      "words": [
+        {
+          "id": "caption-word-136-0",
+          "text": "best",
+          "start": 146.862,
+          "end": 147.142
+        },
+        {
+          "id": "caption-word-136-1",
+          "text": "protects",
+          "start": 147.142,
+          "end": 147.542
+        },
+        {
+          "id": "caption-word-136-2",
+          "text": "the",
+          "start": 147.542,
+          "end": 147.862
+        }
+      ]
+    },
+    {
+      "id": "caption-group-137",
+      "frame": 10,
+      "start": 147.862,
+      "end": 148.302,
+      "text": "network.",
+      "words": [
+        {
+          "id": "caption-word-137-0",
+          "text": "network.",
+          "start": 147.862,
+          "end": 148.182
+        }
+      ]
+    },
+    {
+      "id": "caption-group-138",
+      "frame": 10,
+      "start": 148.982,
+      "end": 149.662,
+      "text": "Decide before",
+      "words": [
+        {
+          "id": "caption-word-138-0",
+          "text": "Decide",
+          "start": 148.982,
+          "end": 149.402
+        },
+        {
+          "id": "caption-word-138-1",
+          "text": "before",
+          "start": 149.402,
+          "end": 149.662
+        }
+      ]
+    },
+    {
+      "id": "caption-group-139",
+      "frame": 10,
+      "start": 149.662,
+      "end": 150.122,
+      "text": "the fuel",
+      "words": [
+        {
+          "id": "caption-word-139-0",
+          "text": "the",
+          "start": 149.662,
+          "end": 149.902
+        },
+        {
+          "id": "caption-word-139-1",
+          "text": "fuel",
+          "start": 149.902,
+          "end": 150.122
+        }
+      ]
+    },
+    {
+      "id": "caption-group-140",
+      "frame": 10,
+      "start": 150.122,
+      "end": 150.942,
+      "text": "runs out.",
+      "words": [
+        {
+          "id": "caption-word-140-0",
+          "text": "runs",
+          "start": 150.122,
+          "end": 150.462
+        },
+        {
+          "id": "caption-word-140-1",
+          "text": "out.",
+          "start": 150.462,
+          "end": 150.822
+        }
+      ]
+    },
+    {
+      "id": "caption-group-141",
+      "frame": 10,
+      "start": 151.482,
+      "end": 151.622,
+      "text": "And if",
+      "words": [
+        {
+          "id": "caption-word-141-0",
+          "text": "And",
+          "start": 151.482,
+          "end": 151.522
+        },
+        {
+          "id": "caption-word-141-1",
+          "text": "if",
+          "start": 151.522,
+          "end": 151.622
+        }
+      ]
+    },
+    {
+      "id": "caption-group-142",
+      "frame": 10,
+      "start": 151.622,
+      "end": 152.042,
+      "text": "the airport",
+      "words": [
+        {
+          "id": "caption-word-142-0",
+          "text": "the",
+          "start": 151.622,
+          "end": 151.762
+        },
+        {
+          "id": "caption-word-142-1",
+          "text": "airport",
+          "start": 151.762,
+          "end": 152.042
+        }
+      ]
+    },
+    {
+      "id": "caption-group-143",
+      "frame": 10,
+      "start": 152.042,
+      "end": 153.402,
+      "text": "stays down 36",
+      "words": [
+        {
+          "id": "caption-word-143-0",
+          "text": "stays",
+          "start": 152.042,
+          "end": 152.542
+        },
+        {
+          "id": "caption-word-143-1",
+          "text": "down",
+          "start": 152.542,
+          "end": 152.922
+        },
+        {
+          "id": "caption-word-143-2",
+          "text": "36",
+          "start": 152.922,
+          "end": 153.402
+        }
+      ]
+    },
+    {
+      "id": "caption-group-144",
+      "frame": 10,
+      "start": 153.402,
+      "end": 154.222,
+      "text": "hours,",
+      "words": [
+        {
+          "id": "caption-word-144-0",
+          "text": "hours,",
+          "start": 153.402,
+          "end": 154.102
+        }
+      ]
+    },
+    {
+      "id": "caption-group-145",
+      "frame": 10,
+      "start": 154.722,
+      "end": 154.902,
+      "text": "we must",
+      "words": [
+        {
+          "id": "caption-word-145-0",
+          "text": "we",
+          "start": 154.722,
+          "end": 154.762
+        },
+        {
+          "id": "caption-word-145-1",
+          "text": "must",
+          "start": 154.762,
+          "end": 154.902
+        }
+      ]
+    },
+    {
+      "id": "caption-group-146",
+      "frame": 10,
+      "start": 154.902,
+      "end": 155.422,
+      "text": "run the",
+      "words": [
+        {
+          "id": "caption-word-146-0",
+          "text": "run",
+          "start": 154.902,
+          "end": 155.182
+        },
+        {
+          "id": "caption-word-146-1",
+          "text": "the",
+          "start": 155.182,
+          "end": 155.422
+        }
+      ]
+    },
+    {
+      "id": "caption-group-147",
+      "frame": 10,
+      "start": 155.422,
+      "end": 156.822,
+      "text": "airline around Kansas",
+      "words": [
+        {
+          "id": "caption-word-147-0",
+          "text": "airline",
+          "start": 155.422,
+          "end": 155.682
+        },
+        {
+          "id": "caption-word-147-1",
+          "text": "around",
+          "start": 155.682,
+          "end": 156.342
+        },
+        {
+          "id": "caption-word-147-2",
+          "text": "Kansas",
+          "start": 156.342,
+          "end": 156.822
+        }
+      ]
+    },
+    {
+      "id": "caption-group-148",
+      "frame": 10,
+      "start": 156.822,
+      "end": 157.282,
+      "text": "City.",
+      "words": [
+        {
+          "id": "caption-word-148-0",
+          "text": "City.",
+          "start": 156.822,
+          "end": 157.162
+        }
+      ]
+    },
+    {
+      "id": "caption-group-149",
+      "frame": 11,
+      "start": 157.481,
+      "end": 158.081,
+      "text": "Success looks",
+      "words": [
+        {
+          "id": "caption-word-149-0",
+          "text": "Success",
+          "start": 157.481,
+          "end": 157.721
+        },
+        {
+          "id": "caption-word-149-1",
+          "text": "looks",
+          "start": 157.721,
+          "end": 158.081
+        }
+      ]
+    },
+    {
+      "id": "caption-group-150",
+      "frame": 11,
+      "start": 158.081,
+      "end": 158.701,
+      "text": "like this.",
+      "words": [
+        {
+          "id": "caption-word-150-0",
+          "text": "like",
+          "start": 158.081,
+          "end": 158.341
+        },
+        {
+          "id": "caption-word-150-1",
+          "text": "this.",
+          "start": 158.341,
+          "end": 158.581
+        }
+      ]
+    },
+    {
+      "id": "caption-group-151",
+      "frame": 11,
+      "start": 159.521,
+      "end": 160.041,
+      "text": "Zero safety",
+      "words": [
+        {
+          "id": "caption-word-151-0",
+          "text": "Zero",
+          "start": 159.521,
+          "end": 159.521
+        },
+        {
+          "id": "caption-word-151-1",
+          "text": "safety",
+          "start": 159.521,
+          "end": 160.041
+        }
+      ]
+    },
+    {
+      "id": "caption-group-152",
+      "frame": 11,
+      "start": 160.041,
+      "end": 161.741,
+      "text": "or legality violations.",
+      "words": [
+        {
+          "id": "caption-word-152-0",
+          "text": "or",
+          "start": 160.041,
+          "end": 160.401
+        },
+        {
+          "id": "caption-word-152-1",
+          "text": "legality",
+          "start": 160.401,
+          "end": 160.661
+        },
+        {
+          "id": "caption-word-152-2",
+          "text": "violations.",
+          "start": 160.661,
+          "end": 161.621
+        }
+      ]
+    },
+    {
+      "id": "caption-group-153",
+      "frame": 11,
+      "start": 162.521,
+      "end": 163.141,
+      "text": "Every child",
+      "words": [
+        {
+          "id": "caption-word-153-0",
+          "text": "Every",
+          "start": 162.521,
+          "end": 162.561
+        },
+        {
+          "id": "caption-word-153-1",
+          "text": "child",
+          "start": 162.561,
+          "end": 163.141
+        }
+      ]
+    },
+    {
+      "id": "caption-group-154",
+      "frame": 11,
+      "start": 163.141,
+      "end": 164.381,
+      "text": "and wheelchair passenger",
+      "words": [
+        {
+          "id": "caption-word-154-0",
+          "text": "and",
+          "start": 163.141,
+          "end": 163.361
+        },
+        {
+          "id": "caption-word-154-1",
+          "text": "wheelchair",
+          "start": 163.361,
+          "end": 163.561
+        },
+        {
+          "id": "caption-word-154-2",
+          "text": "passenger",
+          "start": 163.561,
+          "end": 164.381
+        }
+      ]
+    },
+    {
+      "id": "caption-group-155",
+      "frame": 11,
+      "start": 164.381,
+      "end": 165.521,
+      "text": "cared for.",
+      "words": [
+        {
+          "id": "caption-word-155-0",
+          "text": "cared",
+          "start": 164.381,
+          "end": 164.721
+        },
+        {
+          "id": "caption-word-155-1",
+          "text": "for.",
+          "start": 164.721,
+          "end": 165.401
+        }
+      ]
+    },
+    {
+      "id": "caption-group-156",
+      "frame": 11,
+      "start": 165.981,
+      "end": 166.541,
+      "text": "Tomorrow's first",
+      "words": [
+        {
+          "id": "caption-word-156-0",
+          "text": "Tomorrow's",
+          "start": 165.981,
+          "end": 166.321
+        },
+        {
+          "id": "caption-word-156-1",
+          "text": "first",
+          "start": 166.321,
+          "end": 166.541
+        }
+      ]
+    },
+    {
+      "id": "caption-group-157",
+      "frame": 11,
+      "start": 166.541,
+      "end": 167.641,
+      "text": "wave ready with",
+      "words": [
+        {
+          "id": "caption-word-157-0",
+          "text": "wave",
+          "start": 166.541,
+          "end": 166.841
+        },
+        {
+          "id": "caption-word-157-1",
+          "text": "ready",
+          "start": 166.841,
+          "end": 167.181
+        },
+        {
+          "id": "caption-word-157-2",
+          "text": "with",
+          "start": 167.181,
+          "end": 167.641
+        }
+      ]
+    },
+    {
+      "id": "caption-group-158",
+      "frame": 11,
+      "start": 167.641,
+      "end": 168.401,
+      "text": "planes and",
+      "words": [
+        {
+          "id": "caption-word-158-0",
+          "text": "planes",
+          "start": 167.641,
+          "end": 167.901
+        },
+        {
+          "id": "caption-word-158-1",
+          "text": "and",
+          "start": 167.901,
+          "end": 168.401
+        }
+      ]
+    },
+    {
+      "id": "caption-group-159",
+      "frame": 11,
+      "start": 168.401,
+      "end": 169.001,
+      "text": "legal crews",
+      "words": [
+        {
+          "id": "caption-word-159-0",
+          "text": "legal",
+          "start": 168.401,
+          "end": 168.601
+        },
+        {
+          "id": "caption-word-159-1",
+          "text": "crews",
+          "start": 168.601,
+          "end": 169.001
+        }
+      ]
+    },
+    {
+      "id": "caption-group-160",
+      "frame": 11,
+      "start": 169.001,
+      "end": 169.761,
+      "text": "in place.",
+      "words": [
+        {
+          "id": "caption-word-160-0",
+          "text": "in",
+          "start": 169.001,
+          "end": 169.341
+        },
+        {
+          "id": "caption-word-160-1",
+          "text": "place.",
+          "start": 169.341,
+          "end": 169.641
+        }
+      ]
+    },
+    {
+      "id": "caption-group-161",
+      "frame": 11,
+      "start": 170.661,
+      "end": 171.681,
+      "text": "Lower cost and",
+      "words": [
+        {
+          "id": "caption-word-161-0",
+          "text": "Lower",
+          "start": 170.661,
+          "end": 170.661
+        },
+        {
+          "id": "caption-word-161-1",
+          "text": "cost",
+          "start": 170.661,
+          "end": 171.001
+        },
+        {
+          "id": "caption-word-161-2",
+          "text": "and",
+          "start": 171.001,
+          "end": 171.681
+        }
+      ]
+    },
+    {
+      "id": "caption-group-162",
+      "frame": 11,
+      "start": 171.681,
+      "end": 172.701,
+      "text": "one clear message",
+      "words": [
+        {
+          "id": "caption-word-162-0",
+          "text": "one",
+          "start": 171.681,
+          "end": 171.901
+        },
+        {
+          "id": "caption-word-162-1",
+          "text": "clear",
+          "start": 171.901,
+          "end": 172.261
+        },
+        {
+          "id": "caption-word-162-2",
+          "text": "message",
+          "start": 172.261,
+          "end": 172.701
+        }
+      ]
+    },
+    {
+      "id": "caption-group-163",
+      "frame": 11,
+      "start": 172.701,
+      "end": 173.461,
+      "text": "to everyone.",
+      "words": [
+        {
+          "id": "caption-word-163-0",
+          "text": "to",
+          "start": 172.701,
+          "end": 172.961
+        },
+        {
+          "id": "caption-word-163-1",
+          "text": "everyone.",
+          "start": 172.961,
+          "end": 173.341
+        }
+      ]
+    },
+    {
+      "id": "caption-group-164",
+      "frame": 12,
+      "start": 173.673,
+      "end": 174.113,
+      "text": "So here",
+      "words": [
+        {
+          "id": "caption-word-164-0",
+          "text": "So",
+          "start": 173.673,
+          "end": 173.833
+        },
+        {
+          "id": "caption-word-164-1",
+          "text": "here",
+          "start": 173.833,
+          "end": 174.113
+        }
+      ]
+    },
+    {
+      "id": "caption-group-165",
+      "frame": 12,
+      "start": 174.113,
+      "end": 174.493,
+      "text": "is the",
+      "words": [
+        {
+          "id": "caption-word-165-0",
+          "text": "is",
+          "start": 174.113,
+          "end": 174.353
+        },
+        {
+          "id": "caption-word-165-1",
+          "text": "the",
+          "start": 174.353,
+          "end": 174.493
+        }
+      ]
+    },
+    {
+      "id": "caption-group-166",
+      "frame": 12,
+      "start": 174.493,
+      "end": 175.033,
+      "text": "first part",
+      "words": [
+        {
+          "id": "caption-word-166-0",
+          "text": "first",
+          "start": 174.493,
+          "end": 174.753
+        },
+        {
+          "id": "caption-word-166-1",
+          "text": "part",
+          "start": 174.753,
+          "end": 175.033
+        }
+      ]
+    },
+    {
+      "id": "caption-group-167",
+      "frame": 12,
+      "start": 175.033,
+      "end": 175.333,
+      "text": "of our",
+      "words": [
+        {
+          "id": "caption-word-167-0",
+          "text": "of",
+          "start": 175.033,
+          "end": 175.193
+        },
+        {
+          "id": "caption-word-167-1",
+          "text": "our",
+          "start": 175.193,
+          "end": 175.333
+        }
+      ]
+    },
+    {
+      "id": "caption-group-168",
+      "frame": 12,
+      "start": 175.333,
+      "end": 176.493,
+      "text": "agentic system,",
+      "words": [
+        {
+          "id": "caption-word-168-0",
+          "text": "agentic",
+          "start": 175.333,
+          "end": 175.973
+        },
+        {
+          "id": "caption-word-168-1",
+          "text": "system,",
+          "start": 175.973,
+          "end": 176.373
+        }
+      ]
+    },
+    {
+      "id": "caption-group-169",
+      "frame": 12,
+      "start": 176.933,
+      "end": 177.193,
+      "text": "Weather,",
+      "words": [
+        {
+          "id": "caption-word-169-0",
+          "text": "Weather,",
+          "start": 176.933,
+          "end": 177.193
+        }
+      ]
+    },
+    {
+      "id": "caption-group-170",
+      "frame": 12,
+      "start": 177.193,
+      "end": 178.093,
+      "text": "aircraft,",
+      "words": [
+        {
+          "id": "caption-word-170-0",
+          "text": "aircraft,",
+          "start": 177.193,
+          "end": 177.973
+        }
+      ]
+    },
+    {
+      "id": "caption-group-171",
+      "frame": 12,
+      "start": 178.393,
+      "end": 178.733,
+      "text": "crew,",
+      "words": [
+        {
+          "id": "caption-word-171-0",
+          "text": "crew,",
+          "start": 178.393,
+          "end": 178.613
+        }
+      ]
+    },
+    {
+      "id": "caption-group-172",
+      "frame": 12,
+      "start": 179.073,
+      "end": 179.513,
+      "text": "passenger,",
+      "words": [
+        {
+          "id": "caption-word-172-0",
+          "text": "passenger,",
+          "start": 179.073,
+          "end": 179.393
+        }
+      ]
+    },
+    {
+      "id": "caption-group-173",
+      "frame": 12,
+      "start": 179.733,
+      "end": 180.353,
+      "text": "hotel and",
+      "words": [
+        {
+          "id": "caption-word-173-0",
+          "text": "hotel",
+          "start": 179.733,
+          "end": 179.973
+        },
+        {
+          "id": "caption-word-173-1",
+          "text": "and",
+          "start": 179.973,
+          "end": 180.353
+        }
+      ]
+    },
+    {
+      "id": "caption-group-174",
+      "frame": 12,
+      "start": 180.353,
+      "end": 181.553,
+      "text": "communication agents,",
+      "words": [
+        {
+          "id": "caption-word-174-0",
+          "text": "communication",
+          "start": 180.353,
+          "end": 180.633
+        },
+        {
+          "id": "caption-word-174-1",
+          "text": "agents,",
+          "start": 180.633,
+          "end": 181.433
+        }
+      ]
+    },
+    {
+      "id": "caption-group-175",
+      "frame": 12,
+      "start": 181.933,
+      "end": 183.353,
+      "text": "all coordinated by",
+      "words": [
+        {
+          "id": "caption-word-175-0",
+          "text": "all",
+          "start": 181.933,
+          "end": 182.253
+        },
+        {
+          "id": "caption-word-175-1",
+          "text": "coordinated",
+          "start": 182.253,
+          "end": 182.793
+        },
+        {
+          "id": "caption-word-175-2",
+          "text": "by",
+          "start": 182.793,
+          "end": 183.353
+        }
+      ]
+    },
+    {
+      "id": "caption-group-176",
+      "frame": 12,
+      "start": 183.353,
+      "end": 184.593,
+      "text": "one orchestrator.",
+      "words": [
+        {
+          "id": "caption-word-176-0",
+          "text": "one",
+          "start": 183.353,
+          "end": 183.633
+        },
+        {
+          "id": "caption-word-176-1",
+          "text": "orchestrator.",
+          "start": 183.633,
+          "end": 184.473
+        }
+      ]
+    },
+    {
+      "id": "caption-group-177",
+      "frame": 12,
+      "start": 185.153,
+      "end": 186.673,
+      "text": "AI executes only",
+      "words": [
+        {
+          "id": "caption-word-177-0",
+          "text": "AI",
+          "start": 185.153,
+          "end": 185.353
+        },
+        {
+          "id": "caption-word-177-1",
+          "text": "executes",
+          "start": 185.353,
+          "end": 186.093
+        },
+        {
+          "id": "caption-word-177-2",
+          "text": "only",
+          "start": 186.093,
+          "end": 186.673
+        }
+      ]
+    },
+    {
+      "id": "caption-group-178",
+      "frame": 12,
+      "start": 186.673,
+      "end": 187.793,
+      "text": "low risk reversible",
+      "words": [
+        {
+          "id": "caption-word-178-0",
+          "text": "low",
+          "start": 186.673,
+          "end": 186.993
+        },
+        {
+          "id": "caption-word-178-1",
+          "text": "risk",
+          "start": 186.993,
+          "end": 187.533
+        },
+        {
+          "id": "caption-word-178-2",
+          "text": "reversible",
+          "start": 187.533,
+          "end": 187.793
+        }
+      ]
+    },
+    {
+      "id": "caption-group-179",
+      "frame": 12,
+      "start": 187.793,
+      "end": 188.793,
+      "text": "actions.",
+      "words": [
+        {
+          "id": "caption-word-179-0",
+          "text": "actions.",
+          "start": 187.793,
+          "end": 188.673
+        }
+      ]
+    },
+    {
+      "id": "caption-group-180",
+      "frame": 12,
+      "start": 189.413,
+      "end": 189.713,
+      "text": "It recommends",
+      "words": [
+        {
+          "id": "caption-word-180-0",
+          "text": "It",
+          "start": 189.413,
+          "end": 189.433
+        },
+        {
+          "id": "caption-word-180-1",
+          "text": "recommends",
+          "start": 189.433,
+          "end": 189.713
+        }
+      ]
+    },
+    {
+      "id": "caption-group-181",
+      "frame": 12,
+      "start": 189.713,
+      "end": 190.353,
+      "text": "the rest.",
+      "words": [
+        {
+          "id": "caption-word-181-0",
+          "text": "the",
+          "start": 189.713,
+          "end": 190.153
+        },
+        {
+          "id": "caption-word-181-1",
+          "text": "rest.",
+          "start": 190.153,
+          "end": 190.353
+        }
+      ]
+    },
+    {
+      "id": "caption-group-182",
+      "frame": 12,
+      "start": 190.353,
+      "end": 192.653,
+      "text": "Humans stay accountable for",
+      "words": [
+        {
+          "id": "caption-word-182-0",
+          "text": "Humans",
+          "start": 190.353,
+          "end": 191.433
+        },
+        {
+          "id": "caption-word-182-1",
+          "text": "stay",
+          "start": 191.433,
+          "end": 191.753
+        },
+        {
+          "id": "caption-word-182-2",
+          "text": "accountable",
+          "start": 191.753,
+          "end": 192.273
+        },
+        {
+          "id": "caption-word-182-3",
+          "text": "for",
+          "start": 192.273,
+          "end": 192.653
+        }
+      ]
+    },
+    {
+      "id": "caption-group-183",
+      "frame": 12,
+      "start": 192.653,
+      "end": 193.293,
+      "text": "safety,",
+      "words": [
+        {
+          "id": "caption-word-183-0",
+          "text": "safety,",
+          "start": 192.653,
+          "end": 193.173
+        }
+      ]
+    },
+    {
+      "id": "caption-group-184",
+      "frame": 12,
+      "start": 193.453,
+      "end": 194.213,
+      "text": "flight release,",
+      "words": [
+        {
+          "id": "caption-word-184-0",
+          "text": "flight",
+          "start": 193.453,
+          "end": 193.693
+        },
+        {
+          "id": "caption-word-184-1",
+          "text": "release,",
+          "start": 193.693,
+          "end": 194.093
+        }
+      ]
+    },
+    {
+      "id": "caption-group-185",
+      "frame": 12,
+      "start": 194.413,
+      "end": 195.353,
+      "text": "and diversions.",
+      "words": [
+        {
+          "id": "caption-word-185-0",
+          "text": "and",
+          "start": 194.413,
+          "end": 194.433
+        },
+        {
+          "id": "caption-word-185-1",
+          "text": "diversions.",
+          "start": 194.433,
+          "end": 195.233
+        }
+      ]
+    },
+    {
+      "id": "caption-group-186",
+      "frame": 13,
+      "start": 195.39,
+      "end": 195.83,
+      "text": "Start with",
+      "words": [
+        {
+          "id": "caption-word-186-0",
+          "text": "Start",
+          "start": 195.39,
+          "end": 195.63
+        },
+        {
+          "id": "caption-word-186-1",
+          "text": "with",
+          "start": 195.63,
+          "end": 195.83
+        }
+      ]
+    },
+    {
+      "id": "caption-group-187",
+      "frame": 13,
+      "start": 195.83,
+      "end": 196.39,
+      "text": "the data.",
+      "words": [
+        {
+          "id": "caption-word-187-0",
+          "text": "the",
+          "start": 195.83,
+          "end": 195.95
+        },
+        {
+          "id": "caption-word-187-1",
+          "text": "data.",
+          "start": 195.95,
+          "end": 196.27
+        }
+      ]
+    },
+    {
+      "id": "caption-group-188",
+      "frame": 13,
+      "start": 197.03,
+      "end": 197.95,
+      "text": "Protect people first.",
+      "words": [
+        {
+          "id": "caption-word-188-0",
+          "text": "Protect",
+          "start": 197.03,
+          "end": 197.03
+        },
+        {
+          "id": "caption-word-188-1",
+          "text": "people",
+          "start": 197.03,
+          "end": 197.39
+        },
+        {
+          "id": "caption-word-188-2",
+          "text": "first.",
+          "start": 197.39,
+          "end": 197.83
+        }
+      ]
+    },
+    {
+      "id": "caption-group-189",
+      "frame": 13,
+      "start": 198.65,
+      "end": 199.01,
+      "text": "Keep options",
+      "words": [
+        {
+          "id": "caption-word-189-0",
+          "text": "Keep",
+          "start": 198.65,
+          "end": 198.65
+        },
+        {
+          "id": "caption-word-189-1",
+          "text": "options",
+          "start": 198.65,
+          "end": 199.01
+        }
+      ]
+    },
+    {
+      "id": "caption-group-190",
+      "frame": 13,
+      "start": 199.01,
+      "end": 200.25,
+      "text": "open because every",
+      "words": [
+        {
+          "id": "caption-word-190-0",
+          "text": "open",
+          "start": 199.01,
+          "end": 199.45
+        },
+        {
+          "id": "caption-word-190-1",
+          "text": "because",
+          "start": 199.45,
+          "end": 199.97
+        },
+        {
+          "id": "caption-word-190-2",
+          "text": "every",
+          "start": 199.97,
+          "end": 200.25
+        }
+      ]
+    },
+    {
+      "id": "caption-group-191",
+      "frame": 13,
+      "start": 200.25,
+      "end": 201.71,
+      "text": "hour removes one.",
+      "words": [
+        {
+          "id": "caption-word-191-0",
+          "text": "hour",
+          "start": 200.25,
+          "end": 200.77
+        },
+        {
+          "id": "caption-word-191-1",
+          "text": "removes",
+          "start": 200.77,
+          "end": 201.21
+        },
+        {
+          "id": "caption-word-191-2",
+          "text": "one.",
+          "start": 201.21,
+          "end": 201.59
+        }
+      ]
+    }
+  ]
+}

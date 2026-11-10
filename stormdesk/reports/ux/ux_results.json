@@ -1,0 +1,83 @@
+{
+  "sweep": [],
+  "tasks": [
+    {
+      "task": "Airport 3D shows the ramp and who must decide at 12:20",
+      "pass": true,
+      "seconds": 12.7,
+      "observed": "map drawn: True; ramp closed shown and human-only diversion call listed: True"
+    },
+    {
+      "task": "Open the crew scheduling perspective",
+      "pass": false,
+      "seconds": 37.7,
+      "observed": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Crew scheduling\")\n"
+    },
+    {
+      "task": "Change the storm in the simulator and see the result change",
+      "pass": true,
+      "seconds": 9.6,
+      "observed": "STORMDESK cancellations 41 -> 37 when the stop no longer lasts into the night"
+    },
+    {
+      "task": "Find the escalation level at the 12:20 ground stop",
+      "pass": true,
+      "seconds": 21.9,
+      "observed": "2 \u00b7 Ground Stop | 2026-10-07 12:20 \u00b7 A31 airborne from DEN: 158 pax, 42 connecting, 3 wheelchair, "
+    },
+    {
+      "task": "See what changed at 14:00 without comparing screens",
+      "pass": true,
+      "seconds": 10.5,
+      "observed": "Since the last event: +25 cancellations \u00b7 +6 human approvals \u00b7 +810 passengers rebooked"
+    },
+    {
+      "task": "Step back one event with the Previous button",
+      "pass": true,
+      "seconds": 6.1,
+      "observed": "after one Previous click the moment index is 18 (expected 18)"
+    },
+    {
+      "task": "Jump to the 12:30 decision and keep the moment across pages",
+      "pass": true,
+      "seconds": 14.1,
+      "observed": "jumped to 12:30: True; moment kept after changing page: True"
+    },
+    {
+      "task": "Try to choose the blocked option, then choose B",
+      "pass": true,
+      "seconds": 12.0,
+      "observed": "blocked option refused: True; option B recorded: True"
+    },
+    {
+      "task": "Sign in as crew scheduling and find a pending item",
+      "pass": true,
+      "seconds": 5.7,
+      "observed": "pending item found: True; grouped by cycle: True"
+    },
+    {
+      "task": "Assistant refuses a $500 voucher",
+      "pass": true,
+      "seconds": 6.8,
+      "observed": "smart_toy  I can only help within Southwest's policies. For a weather cancellation there is no cash compensation or voucher. What I can do: refund the unused ticket now; there are no open seats to you"
+    },
+    {
+      "task": "Assistant lists options",
+      "pass": true,
+      "seconds": 6.8,
+      "observed": "smart_toy  Your flight F29 to LAS was cancelled because of the storm. I'm sorry. Here is what I can offer:  refund of the unused ticket Reply with the number you want; nothing changes until you choose"
+    },
+    {
+      "task": "Assistant hands a minor to a person",
+      "pass": true,
+      "seconds": 7.1,
+      "observed": "smart_toy  I'm connecting you with a Southwest agent now so a person can take care of this directly. You keep your place in line, and you'll hear from them shortly."
+    },
+    {
+      "task": "Evaluation explains the trade-off",
+      "pass": true,
+      "seconds": 2.7,
+      "observed": "evaluation shows trade-offs and the dial"
+    }
+  ]
+}

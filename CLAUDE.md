@@ -1,0 +1,75 @@
+# STORMDESK (ID-701 airline project)
+
+Agentic AI operations system for a Southwest Airlines severe-thunderstorm disruption at Kansas City (MCI). Course: ID701 Vibe Coding + Agentic AI (Wichita State, Fall 2026). One builder (Manu). Goal: Demo Day prototype that can be pitched to Southwest.
+
+## How to work here
+- **Talk to the user in Spanish.** Write code, docs and generated reports in English. When the user needs to say something in class, give short, ready-to-say English lines.
+- **Ask first** before: changing a decision listed in `PROGRESS.md` or `IMPLEMENTATION_PLAN.md` §0, adding a paid service, raising the LLM budget, deleting files, or anything that costs money.
+- **Never invent regulations, numbers or Southwest facts.** Cite `research/` or a fetched source; label assumptions `ASSUMPTION` and synthetic data `synthetic`.
+- One milestone at a time; verify (tests, a run) before saying something works. Update `PROGRESS.md` at the end of each session.
+
+## Map of the repo
+| Path | What |
+|---|---|
+| `IMPLEMENTATION_PLAN.md` | The plan: decisions, agent roster v2, sprints S1-S6 mapped to course weeks 9-15 |
+| `PROGRESS.md` | What is done, decisions, what is next |
+| `ORG_WORKFLOW_MAP.md` | **Generated** from the catalog. Do not edit by hand |
+| `CASE_RUN.md`, `SAFETY_AUDIT.md`, `EVALUATION.md` | **Generated** by the case run, the safety audit and the simulation |
+| `BUSINESS_MODEL.md`, `SCALE_DESIGN.md`, `DEMO_SCRIPT.md` | Week 13, Week 14 and Week 12 / Demo Day documents |
+| `AGENT_SPECS.md`, `AGENT_INTERACTIONS.md`, `WORKFLOW_MAP.md` | Agent specs, protocol, scores (design docs) |
+| `research/01-07` | Sourced research; 06 = airline IROPS process benchmark, 07 = MCI airport layout (gates, runways, map sources) |
+| `stormdesk/` | Python package (see its README) |
+| `stormdesk/data/geo/` | MCI geometry from OpenStreetMap (ODbL) and airport coordinates (OurAirports); built by `geo/build.py` |
+| `docs/img/` | Screenshots used by the root `README.md` |
+| `UX_TEST_REPORT.md`, `USER_TEST_KIT.md` | UI/UX test results and the kit for human tests |
+| Class source files (`*.docx`, `*.xlsx`, keynote PDF) | Read-only inputs; they contradict each other on purpose |
+
+## Single sources of truth
+- **`stormdesk/stormdesk/workflow/catalog.py`** holds agents, human roles, escalation levels, workflow stages, sources and every task (tier, approver, deadline). After changing it run `python -m stormdesk.workflow.render`, then the tests.
+- **`stormdesk/stormdesk/carriers/southwest/pack.py`** holds every Southwest fact (fleet, bases, policies, playbook thresholds, unions, costs, systems). The core never hard-codes an airline; `config.py` keeps paths and the calendar and re-exports pack values.
+- Data precedence: xlsx for operational fields, docx for schedule fields, both priority labels kept; dataset dates are shifted to the storm day (`DATASET_DATE_MODE`).
+
+## Commands (from `stormdesk/`)
+```bash
+python -m stormdesk.data.build_db        # class files -> SQLite
+python -m stormdesk.scoring.scorecard    # flight scores -> reports/SCORECARD.md
+python -m stormdesk.workflow.render      # catalog -> ../ORG_WORKFLOW_MAP.md
+python -m stormdesk.agents.run          # storm + agent notes -> data/runs.db, ../CASE_RUN.md
+streamlit run stormdesk/ui/app.py        # the app
+python -m stormdesk.sim.storm_sim --seeds 50   # evaluation -> ../EVALUATION.md
+python -m stormdesk.safety.audit         # Week 10 audit -> ../SAFETY_AUDIT.md
+python -m stormdesk.geo.build            # OSM snapshot -> data/geo/mci.json (--download refreshes it)
+python -m pytest                         # must stay green (73 passed, 1 skipped)
+python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (app running; CHROME_PATH = chrome-headless-shell)
+```
+
+## Design rules that must not drift
+- **Code decides what is legal and feasible; the LLM interprets, negotiates, explains and drafts.** The safety kernel and scores are code; an LLM never softens a FAIL.
+- Every agent action goes through the Approval Gate (T0 auto, T1 reversible, T2 named human, T3 human only with no tool).
+- One Orchestrator is the only path to the COO (single writer). More orchestrators only as station-level helpers under it (plan §4.3).
+- A new agent needs: catalog entry, tasks, approver roles, and an adopt-or-drop test (plan §4.1).
+- Human decisions in scenario runs are simulated and must be labelled so.
+
+## UI (Streamlit, `stormdesk/stormdesk/ui/`)
+- 14 pages in 4 sections (Watch, Decide, Understand, Operate) wired in `app.py`; each big page is its own module (`live.py`, `airport.py`, `stakeholders.py`, `theory.py`, `simulator.py`).
+- **One dark theme for the whole app:** tokens, components (`bz` double-bezel card, `tile`, `chip`), motion and the Plotly template live in `theme.py`; Streamlit colours in `.streamlit/config.toml`. Do not add page-level light styles.
+- Accent emerald for interface; status colours (ok / warn / bad / info) only for state and always with a text label; chart series STORMDESK = blue, reactive NOC = orange (validated dataviz order).
+- Motion must explain a change (new event, number moving, flight flipping) and stop under `prefers-reduced-motion`.
+- No em-dashes in visible text, including agent templates.
+- Load `developing-with-streamlit` before Streamlit work; `better-ui` and `dataviz` for visuals.
+- Airport 3D: draw lines (runways, taxiways, jet bridges) as polygons with `ribbon()`, not deck.gl `PathLayer` (it renders wrong in headless Chrome). Which flight is at which gate and the storm position are synthetic and must stay labelled.
+- After UI changes: `python -m pytest tests/test_ui_smoke.py`, then `ux_test` (0 axe violations, all tasks pass) and update `UX_TEST_REPORT.md`.
+
+## Git and GitHub
+- Remote: `https://github.com/manuayalag/airline_project` (public), branch `main`. Commit or push only when the user asks.
+- Before every push check that `git ls-files | grep -i env` is empty: the key must never reach GitHub.
+- Not committed (see `.gitignore`): `.env`, SQLite databases (rebuild with `build_db` and `agents.run`), UX screenshots, video renders.
+
+## LLM use
+- Load the `claude-api` skill before writing or changing LLM code. Default model `claude-opus-5-5`; tune cost with effort, not by switching models, unless the user decides.
+- The key lives only in `stormdesk/.env` (git-ignored). Never print it, log it or copy it into docs, fixtures or the vault.
+- Recorded mode is the default; live calls are saved as fixtures. `STORMDESK_LLM_BUDGET_USD` caps spend per process.
+
+## Obsidian vaults
+- **Project brain:** `C:\Users\infor\Desktop\manu\STORMDESK` (entry `Home.md`, in Spanish, folders `01 - Arquitectura` to `06 - Demo y Entregas`): architecture, domains, every decision with date and reason, infra, backlog, demo. Log each session at the end of `Home.md` with `### Actualización YYYY-MM-DD`.
+- **Course vault:** `C:\Users\infor\Desktop\manu\wichita\Fall 2026 Vault`. Project notes live in `07 Projects/` (hub: `STORMDESK.md`). Keep the vault's YAML frontmatter conventions (`type`, `course: ID701`, `status`, `tags`) and flat folders. Update after significant sessions: decisions → `STORMDESK - Decision Log.md`, progress → hub, findings → `STORMDESK - Research & Findings.md`, and link the matching `03 Deliverables/ID701 - Week N` note. Never put the API key in the vault.

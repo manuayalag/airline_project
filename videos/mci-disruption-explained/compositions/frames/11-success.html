@@ -1,0 +1,59 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+.f11-r{position:absolute;left:96px;width:1728px;height:118px;display:flex;align-items:center;padding:0 36px;gap:30px}
+.f11-ck{width:60px;height:60px;border-radius:50%;background:rgba(30,43,250,.08);border:2px solid #1e2bfa;flex:none}
+.f11-nm{font:700 38px/1.1 "Space Grotesk",sans-serif;color:#111;width:290px;flex:none}
+.f11-vl{font:700 66px/1 "Space Grotesk",sans-serif;color:#1e2bfa;width:260px;flex:none;letter-spacing:-.02em}
+.f11-ds{font:400 29px/1.35 "Inter",sans-serif;color:#6b6b6b}
+</style>
+<div id="root" data-composition-id="11-success" data-width="1920" data-height="1080">
+<div class="bg clip" id="f11-bg" data-start="0" data-duration="18.19" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f11-eb">Success</div><div class="pill" id="f11-tag">KPIs</div></div><div class="prog"><span style="width:84.62%"></span></div>
+<div class="ttl" id="f11-ttl">Success looks like</div>
+<div class="abs card f11-r" id="f11-r0" style="top:205px"><svg class="f11-ck" id="f11-c0" viewBox="0 0 60 60"><path id="f11-p0" d="M16 31 L26 41 L45 20" fill="none" stroke="#1e2bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="f11-nm">Safety</div><div class="f11-vl">0</div><div class="f11-ds">safety or legality violations</div></div><div class="abs card f11-r" id="f11-r1" style="top:340px"><svg class="f11-ck" id="f11-c1" viewBox="0 0 60 60"><path id="f11-p1" d="M16 31 L26 41 L45 20" fill="none" stroke="#1e2bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="f11-nm">Care</div><div class="f11-vl">100%</div><div class="f11-ds">minors and wheelchair passengers looked after</div></div><div class="abs card f11-r" id="f11-r2" style="top:475px"><svg class="f11-ck" id="f11-c2" viewBox="0 0 60 60"><path id="f11-p2" d="M16 31 L26 41 L45 20" fill="none" stroke="#1e2bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="f11-nm">Tomorrow</div><div class="f11-vl">Ready</div><div class="f11-ds">first wave: planes and legal crews in place</div></div><div class="abs card f11-r" id="f11-r3" style="top:610px"><svg class="f11-ck" id="f11-c3" viewBox="0 0 60 60"><path id="f11-p3" d="M16 31 L26 41 L45 20" fill="none" stroke="#1e2bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="f11-nm">Cost</div><div class="f11-vl">Lower</div><div class="f11-ds">than a reactive response</div></div><div class="abs card f11-r" id="f11-r4" style="top:745px"><svg class="f11-ck" id="f11-c4" viewBox="0 0 60 60"><path id="f11-p4" d="M16 31 L26 41 L45 20" fill="none" stroke="#1e2bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div class="f11-nm">Message</div><div class="f11-vl">One</div><div class="f11-ds">clear message, the same for everyone</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f11-eb",0.05,.5);FADE("#f11-tag",0.1,.5);IN("#f11-ttl",0.1,.7,18);
+IN("#f11-r0",2.0,.6,18);DRAW("#f11-p0",2.5,.5);
+IN("#f11-r1",5.0,.6,18);DRAW("#f11-p1",5.5,.5);
+IN("#f11-r2",8.5,.6,18);DRAW("#f11-p2",9.0,.5);
+IN("#f11-r3",13.2,.6,18);DRAW("#f11-p3",13.7,.5);
+IN("#f11-r4",14.2,.6,18);DRAW("#f11-p4",14.7,.5);
+
+window.__timelines["11-success"]=tl;
+</script>
+</template>

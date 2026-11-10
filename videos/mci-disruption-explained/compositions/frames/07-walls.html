@@ -1,0 +1,81 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+.f7-rc{position:absolute;left:1060px;width:764px;height:170px;padding:0 34px;display:flex;align-items:center;gap:34px}
+.f7-rc .num{font-size:92px;min-width:250px}
+.f7-rc .h3{font-size:34px;line-height:1.25}
+.f7-tk{position:absolute;left:44px;width:826px;height:60px;border-radius:10px;background:rgba(30,43,250,.07)}
+.f7-tk span{display:block;height:60px;border-radius:10px;width:0}
+</style>
+<div id="root" data-composition-id="07-walls" data-width="1920" data-height="1080">
+<div class="bg clip" id="f7-bg" data-start="0" data-duration="22.12" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f7-eb">The data</div><div class="pill" id="f7-tag">Constraints</div></div><div class="prog"><span style="width:53.85%"></span></div>
+<div class="ttl" id="f7-ttl">The walls appear fast</div>
+
+<div class="abs card" id="f7-hc" style="left:96px;top:200px;width:914px;height:570px">
+ <div class="lab" style="position:absolute;left:44px;top:34px">Hotel rooms near MCI</div>
+ <div class="sub" style="position:absolute;left:44px;top:104px;font-size:26px">Available</div>
+ <div class="num" id="f7-a" style="position:absolute;right:44px;top:92px;font-size:60px">0</div>
+ <div class="f7-tk" style="top:158px"><span id="f7-fa" style="background:#1e2bfa"></span></div>
+ <div class="sub" style="position:absolute;left:44px;top:262px;font-size:26px">Needed</div>
+ <div class="num" id="f7-b" style="position:absolute;right:44px;top:250px;font-size:60px;color:#111">0</div>
+ <div class="f7-tk" style="top:316px"><span id="f7-fb" style="background:rgba(17,17,17,.78)"></span></div>
+ <div id="f7-gap" style="position:absolute;left:44px;right:44px;top:420px;height:110px;border-radius:12px;background:rgba(220,38,38,.07);border-left:5px solid #dc2626;display:flex;align-items:center;padding:0 30px;gap:26px">
+  <div class="num red" style="font-size:64px;color:#dc2626">−1,128</div><div class="h3" style="font-size:28px;color:#6b6b6b;font-weight:400;font-family:Inter">rooms short</div></div>
+</div>
+<div class="abs card f7-rc" id="f7-r1" style="top:200px"><div class="num" id="f7-x1">0</div><div class="h3">passengers with no seat on a later flight</div></div>
+<div class="abs card f7-rc" id="f7-r2" style="top:400px"><div class="num" id="f7-x2">0</div><div class="h3">crews close to timing out</div></div>
+<div class="abs card f7-rc" id="f7-r3" style="top:600px"><div class="num" id="f7-x3">0</div><div class="h3">aircraft near maintenance deadlines</div></div>
+<div class="abs card" id="f7-rs" style="left:96px;top:798px;width:1728px;height:76px;display:flex;align-items:center;padding:0 34px;gap:22px">
+ <svg width="30" height="38" viewBox="0 0 30 38"><path d="M15 2 C6 2 2 9 2 14 C2 24 15 36 15 36 C15 36 28 24 28 14 C28 9 24 2 15 2 Z" fill="#dc2626"/><circle cx="15" cy="14" r="5" fill="#fdfae7"/></svg>
+ <div class="h3" style="font-size:32px">All 12 reserve crews sit at MCI</div></div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f7-eb",0.05,.5);FADE("#f7-tag",0.1,.5);IN("#f7-ttl",0.1,.7,18);
+
+IN("#f7-hc",0.5,.6);
+CNT("#f7-a",207,2.9,1.0);BAR("#f7-fa","15.5%",3.0,1.0);
+CNT("#f7-b",1335,5.0,1.5);BAR("#f7-fb","100%",5.1,1.4);
+IN("#f7-gap",6.5,.6,14);
+IN("#f7-r1",6.8,.6);CNT("#f7-x1",7096,7.1,1.6);
+IN("#f7-r2",11.0,.6);CNT("#f7-x2",13,11.3,.6);
+IN("#f7-r3",13.7,.6);CNT("#f7-x3",12,14.0,.6);
+IN("#f7-rs",17.2,.6,14);
+
+window.__timelines["07-walls"]=tl;
+</script>
+</template>

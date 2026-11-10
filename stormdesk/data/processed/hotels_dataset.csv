@@ -1,0 +1,8 @@
+hotel,total_rooms,rooms_sold,rooms_available,disruption_rate_usd,miles,shuttle,bus_capacity,last_checkin,use_preference
+Airport Hotel A,140,112,28,129,4.2,Yes,22,22:00,Mixed
+Airport Hotel B,220,195,25,119,3.1,Yes,42,22:00,Passenger preferred
+Airport Hotel C,95,74,21,139,5.0,Yes,23,24:00,Crew preferred
+Downtown Hotel D,180,145,35,149,22.0,Yes,24,24:00,Crew preferred
+Downtown Hotel E,130,101,29,159,21.5,Limited,24,23:00,Passenger preferred
+Overland Park Hotel F,160,119,41,109,27.0,Limited,54,23:00,Mixed
+Northland Hotel G,110,82,28,125,8.4,Yes,40,24:00,Passenger preferred

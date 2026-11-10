@@ -1,0 +1,13 @@
+reserve_id,resource_type,location,available_time,duty_hours,status,constraint
+R01,Pilot Pair,MCI,15:00,6,Available,None
+R02,Pilot Pair,MCI,15:00,8,Available,None
+R03,Pilot Pair,MCI,14:00,7,Available,Late-night restriction
+R04,Pilot Pair,MCI,07:00,6,Available,International capable
+R05,Pilot Pair,MCI,06:00,9,Available,International capable
+R06,FA Team (4),MCI,19:00,11,Assigned after trigger,DEN qualified routing
+R07,FA Team (4),MCI,06:00,11,Available,DEN qualified routing
+R08,FA Team (4),MCI,16:00,9,On Call,DEN qualified routing
+R09,FA Team (4),MCI,07:00,10,On Call,Late-night restriction
+R10,FA Team (4),MCI,17:00,7,Available,DEN qualified routing
+R11,FA Team (4),MCI,12:00,9,Assigned after trigger,DEN qualified routing
+R12,FA Team (4),MCI,06:00,11,Available,DEN qualified routing

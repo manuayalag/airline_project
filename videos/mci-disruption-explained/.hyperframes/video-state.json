@@ -1,0 +1,1082 @@
+{
+  "version": 1,
+  "historyId": "63f9ef40-6d7e-4a98-9233-e9201cbf6789",
+  "currentRevision": "494ba697-8cca-4387-adc3-110cb145f95c",
+  "pendingChanges": false,
+  "files": {
+    ".media/manifest.jsonl": {
+      "hash": "c1a7ae9c22be4ced8934965433d7bda77d423f399fc9a37aac637da6b7181302",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\c1\\c1a7ae9c22be4ced8934965433d7bda77d423f399fc9a37aac637da6b7181302"
+    },
+    "AGENTS.md": {
+      "hash": "1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\1d\\1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5"
+    },
+    "BRIEF.md": {
+      "hash": "8828ddc4308d779a4a8c1738503127aeba7cb274c559143d88702e394469126c",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\88\\8828ddc4308d779a4a8c1738503127aeba7cb274c559143d88702e394469126c"
+    },
+    "CLAUDE.md": {
+      "hash": "1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\1d\\1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5"
+    },
+    "SCRIPT.md": {
+      "hash": "a23ffba7874456b684dcbf306b94678118cc4c6227f8cdb49490288db2ad5e7c",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\a2\\a23ffba7874456b684dcbf306b94678118cc4c6227f8cdb49490288db2ad5e7c"
+    },
+    "STORYBOARD.md": {
+      "hash": "07e3493c7984c2d2cf589a4216e4c4507670952c8fc9690625c0dccb660175e5",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\07\\07e3493c7984c2d2cf589a4216e4c4507670952c8fc9690625c0dccb660175e5"
+    },
+    "assets/fonts/inter-latin-400-normal.woff2": {
+      "hash": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\89\\8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+    },
+    "assets/fonts/inter-latin-600-normal.woff2": {
+      "hash": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\f9\\f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a"
+    },
+    "assets/fonts/inter-latin-700-normal.woff2": {
+      "hash": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\6f\\6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491"
+    },
+    "assets/fonts/space-grotesk-latin-400-normal.woff2": {
+      "hash": "65fd17fcbd2e2f522940b5f67ead3d23329e02891aa5495e74d11a499c0b0673",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\65\\65fd17fcbd2e2f522940b5f67ead3d23329e02891aa5495e74d11a499c0b0673"
+    },
+    "assets/fonts/space-grotesk-latin-700-normal.woff2": {
+      "hash": "35f8aec56cfd5cbfdb03cc68733a54a0b05bb3617ffcd5fd332badc0b045ca55",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\35\\35f8aec56cfd5cbfdb03cc68733a54a0b05bb3617ffcd5fd332badc0b045ca55"
+    },
+    "assets/voice/01.wav": {
+      "hash": "03a0112fb339ee4fcb792a0b13f76aa05c91c245c0c77923ed35c470513bdd6e",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\03\\03a0112fb339ee4fcb792a0b13f76aa05c91c245c0c77923ed35c470513bdd6e"
+    },
+    "assets/voice/02.wav": {
+      "hash": "a35ec12ecd6e0ffce192de8212a30bf8b5ac97d399db06994c467f6f9c5d1bb3",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\a3\\a35ec12ecd6e0ffce192de8212a30bf8b5ac97d399db06994c467f6f9c5d1bb3"
+    },
+    "assets/voice/03.wav": {
+      "hash": "d0621f907f6c722edc956ad295d3389a5bab030c9728e261897685b9a9606f32",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\d0\\d0621f907f6c722edc956ad295d3389a5bab030c9728e261897685b9a9606f32"
+    },
+    "assets/voice/04.wav": {
+      "hash": "48b67cbfbbd9948ec2243680073836bef2457ed3fd8c6e79784f7758389801d5",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\48\\48b67cbfbbd9948ec2243680073836bef2457ed3fd8c6e79784f7758389801d5"
+    },
+    "assets/voice/05.wav": {
+      "hash": "8bae9160548bbfd50c366331bc48cbd9b6e41182f41aae77526152bddb0f2fd4",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\8b\\8bae9160548bbfd50c366331bc48cbd9b6e41182f41aae77526152bddb0f2fd4"
+    },
+    "assets/voice/06.wav": {
+      "hash": "13aac7f016f80a9c8246c0e7686718a0268cccd25d71c88bb665728dada65a56",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\13\\13aac7f016f80a9c8246c0e7686718a0268cccd25d71c88bb665728dada65a56"
+    },
+    "assets/voice/07.wav": {
+      "hash": "b20d075b8aadceedfb65b9a9fa310ca10de44b66f22147cbcdb08c5721462158",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\b2\\b20d075b8aadceedfb65b9a9fa310ca10de44b66f22147cbcdb08c5721462158"
+    },
+    "assets/voice/08.wav": {
+      "hash": "008874e962904b5967df4b1ec542738bb51a7f44761edd3815cfcb0706294969",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\00\\008874e962904b5967df4b1ec542738bb51a7f44761edd3815cfcb0706294969"
+    },
+    "assets/voice/09.wav": {
+      "hash": "1e8bcc9b110203ad80b1cf2747c0cf4cb905cc82b1f713b4d5b66523c98c6359",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\1e\\1e8bcc9b110203ad80b1cf2747c0cf4cb905cc82b1f713b4d5b66523c98c6359"
+    },
+    "assets/voice/11.wav": {
+      "hash": "1c052b12e1bf861e26c7053d5bff41ce31e88bd922949fd01d000b98995fa161",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\1c\\1c052b12e1bf861e26c7053d5bff41ce31e88bd922949fd01d000b98995fa161"
+    },
+    "assets/voice/12.wav": {
+      "hash": "c35f60de91775d1476fbc481d8b53b595a1d16c6928639e2d7018aa9636fbdd5",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\c3\\c35f60de91775d1476fbc481d8b53b595a1d16c6928639e2d7018aa9636fbdd5"
+    },
+    "assets/voice/13.wav": {
+      "hash": "6bb307b03384d42ed495f8740d39838df75b0a72adf1dda3dd10f1071de26e78",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\6b\\6bb307b03384d42ed495f8740d39838df75b0a72adf1dda3dd10f1071de26e78"
+    },
+    "audio_engine_meta.json": {
+      "hash": "f300e34c52ae620eba105d4ae84a55bdb7ee8cecee54549c04674d747aac0540",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\f3\\f300e34c52ae620eba105d4ae84a55bdb7ee8cecee54549c04674d747aac0540"
+    },
+    "audio_meta.json": {
+      "hash": "fb0027aa2eea281a2e80c20847a14000326a53280fe2a36dca3c0fb27b4c934f",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\fb\\fb0027aa2eea281a2e80c20847a14000326a53280fe2a36dca3c0fb27b4c934f"
+    },
+    "audio_request.json": {
+      "hash": "22ee857e096e40be39877336ce19ea8e30f4407b502e6aa6df572b49747778d3",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\22\\22ee857e096e40be39877336ce19ea8e30f4407b502e6aa6df572b49747778d3"
+    },
+    "caption-overrides.json": {
+      "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\37\\37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "caption_groups.json": {
+      "hash": "dbefdb217d54e8c677249cc5c3e2ac90e473d4987f8f0fa5c6e43a04e01d0116",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\db\\dbefdb217d54e8c677249cc5c3e2ac90e473d4987f8f0fa5c6e43a04e01d0116"
+    },
+    "capture/extracted/tokens.json": {
+      "hash": "cc167d18765ad987ea66d46948b583a5bf2d4c8a1b04ad5efa841cb99cc3722e",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\cc\\cc167d18765ad987ea66d46948b583a5bf2d4c8a1b04ad5efa841cb99cc3722e"
+    },
+    "capture/extracted/visible-text.txt": {
+      "hash": "daab3bd7bb4d6cea8d464fd8d7b881ccde40be4ada57c5b697c62bb6f7a60f43",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\da\\daab3bd7bb4d6cea8d464fd8d7b881ccde40be4ada57c5b697c62bb6f7a60f43"
+    },
+    "compositions/captions.html": {
+      "hash": "21896dbf1986d4422aa6a5d13ddd6c6260987bac4bd798d6ad630107d0145bc7",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\21\\21896dbf1986d4422aa6a5d13ddd6c6260987bac4bd798d6ad630107d0145bc7"
+    },
+    "compositions/frames/01-hook.html": {
+      "hash": "89c407e17ff08a302f59af24eb5ed0221f9e1c04ecc5ce44b74352e382190f17",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\89\\89c407e17ff08a302f59af24eb5ed0221f9e1c04ecc5ce44b74352e382190f17"
+    },
+    "compositions/frames/02-timeline.html": {
+      "hash": "3d68eba6900c8553ff2283238da09faea8d7c681093db3ba437e22c8a4341438",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\3d\\3d68eba6900c8553ff2283238da09faea8d7c681093db3ba437e22c8a4341438"
+    },
+    "compositions/frames/03-thesis.html": {
+      "hash": "d04d4bcada9d86395f2a9383fec07725a9fe8c5046f920d436306f01af4c3f7d",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\d0\\d04d4bcada9d86395f2a9383fec07725a9fe8c5046f920d436306f01af4c3f7d"
+    },
+    "compositions/frames/04-chains.html": {
+      "hash": "99ab93f517dfa591ce8ece21fc60d29deada615c23cac8067602a1edd362dddc",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\99\\99ab93f517dfa591ce8ece21fc60d29deada615c23cac8067602a1edd362dddc"
+    },
+    "compositions/frames/05-control.html": {
+      "hash": "952c510190eeb53d57cfe2ed76cb2fc6fdaa1f6d399425a1ac2a1ef4fec7c909",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\95\\952c510190eeb53d57cfe2ed76cb2fc6fdaa1f6d399425a1ac2a1ef4fec7c909"
+    },
+    "compositions/frames/06-numbers.html": {
+      "hash": "62a45a9da351c81d4b0f471668c1617255a7d40cbdab791cc2018c8cd73dd50e",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\62\\62a45a9da351c81d4b0f471668c1617255a7d40cbdab791cc2018c8cd73dd50e"
+    },
+    "compositions/frames/07-walls.html": {
+      "hash": "0e7165128c962f3f30d4b787543b958b79a8b8058404104b52ebda3564ce9d10",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\0e\\0e7165128c962f3f30d4b787543b958b79a8b8058404104b52ebda3564ce9d10"
+    },
+    "compositions/frames/08-conflict.html": {
+      "hash": "1436424406a1619cba260e10dba39d4168afecd41bc09d7f708e143bd769d795",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\14\\1436424406a1619cba260e10dba39d4168afecd41bc09d7f708e143bd769d795"
+    },
+    "compositions/frames/09-stakeholders.html": {
+      "hash": "8e336884aa3bc9b3251ffc1c8587e137edf1cc9987883c3b823cc2f943c352c5",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\8e\\8e336884aa3bc9b3251ffc1c8587e137edf1cc9987883c3b823cc2f943c352c5"
+    },
+    "compositions/frames/10-extreme.html": {
+      "hash": "c77857f551ce3f2cd4d5d060df745d31539083e0e1453f3dff5a705e38427bd5",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\c7\\c77857f551ce3f2cd4d5d060df745d31539083e0e1453f3dff5a705e38427bd5"
+    },
+    "compositions/frames/11-success.html": {
+      "hash": "37eb19f5af7bc995dc33dff0d23666db331ce5a7c1ebe42627b7244ba7a42ae8",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\37\\37eb19f5af7bc995dc33dff0d23666db331ce5a7c1ebe42627b7244ba7a42ae8"
+    },
+    "compositions/frames/12-agents.html": {
+      "hash": "91a15a50fdabc6e80d944a6defa8692bc30798895be1117009a99a51cf2cb53f",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\91\\91a15a50fdabc6e80d944a6defa8692bc30798895be1117009a99a51cf2cb53f"
+    },
+    "compositions/frames/13-close.html": {
+      "hash": "91718a26cb0ddd41aa4d9fa0866ebb8ea7d56e27cb7d58117796e2f2f505ddfb",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\91\\91718a26cb0ddd41aa4d9fa0866ebb8ea7d56e27cb7d58117796e2f2f505ddfb"
+    },
+    "cues.json": {
+      "hash": "bcadf6f1e4eae7ebb777ff50c9893c7a985d112ce0e10f8412510b66976700d7",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\bc\\bcadf6f1e4eae7ebb777ff50c9893c7a985d112ce0e10f8412510b66976700d7"
+    },
+    "frame.md": {
+      "hash": "62e9a445885f6057084493de385a8ce20c3b4a299ae36a553ef54884f06bad68",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\62\\62e9a445885f6057084493de385a8ce20c3b4a299ae36a553ef54884f06bad68"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "1562d2a0cd6ba38b63bf7eb9370b89258d92a03cd0d8bbfe995966bc8c30aed2",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\15\\1562d2a0cd6ba38b63bf7eb9370b89258d92a03cd0d8bbfe995966bc8c30aed2"
+    },
+    "meta.json": {
+      "hash": "5aebb711dc5bca3d7222e9cd80027ce9f3fb97eb642a830ec18b47397435f506",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\5a\\5aebb711dc5bca3d7222e9cd80027ce9f3fb97eb642a830ec18b47397435f506"
+    },
+    "package.json": {
+      "hash": "7066ec1a3af6f3b90f077f1162f44faa0c8eb1a0d8353e9fd48a184ac9784976",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\70\\7066ec1a3af6f3b90f077f1162f44faa0c8eb1a0d8353e9fd48a184ac9784976"
+    },
+    "assets/voice/10.wav": {
+      "hash": "a4b6344be95e71c593ba7a8faad97d56d977f7842d5aeb568f6ce194f96fa29c",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\a4\\a4b6344be95e71c593ba7a8faad97d56d977f7842d5aeb568f6ce194f96fa29c"
+    },
+    "render.log": {
+      "hash": "00a2c2e1e63598de60f0ae8763ca96dfcc3251e5fdea8fa64fb3d59d7ee002cf",
+      "content": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\00\\00a2c2e1e63598de60f0ae8763ca96dfcc3251e5fdea8fa64fb3d59d7ee002cf"
+    }
+  },
+  "revisions": {
+    "51ce4193-da3a-4152-8867-742d9a9f7395": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1792472445520,
+      "endedAt": 1792472445721,
+      "files": {
+        "compositions/frames/01-hook.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\82\\821307e7a4e36a8afbdab07fb7e6a0e6d32023a2260503bdb08be0e174cb6914",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\89\\89c407e17ff08a302f59af24eb5ed0221f9e1c04ecc5ce44b74352e382190f17"
+        },
+        "compositions/frames/02-timeline.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\cb\\cb959136e1af2e93c52a51b1794d2c6df9a797e5b59354c976ac73a052aa32e3",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\3d\\3d68eba6900c8553ff2283238da09faea8d7c681093db3ba437e22c8a4341438"
+        },
+        "compositions/frames/03-thesis.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\92\\92057bf921f64120d8058a91a06a27f5766a36792d97ffbcfb2d514adf0f6180",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\d0\\d04d4bcada9d86395f2a9383fec07725a9fe8c5046f920d436306f01af4c3f7d"
+        },
+        "compositions/frames/04-chains.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\04\\041194f77a8e6cbfdd5dea131035f05aca80dfae3f1df33f594fdd0540c9138d",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\99\\99ab93f517dfa591ce8ece21fc60d29deada615c23cac8067602a1edd362dddc"
+        },
+        "compositions/frames/05-control.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\f1\\f1d77d5b2beab63a59b4b4db17ad0974830bf0693f33c89e1b9af69e06d8c819",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\9e\\9e833bbfc3b8fd73f70c29b19da2ce63da484a6fe83de1481abe2403e863bd43"
+        },
+        "compositions/frames/06-numbers.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\cd\\cd063c86eb65f50d721769b66a1e8675ac45ea4924d4e3ce2dd75bd4dc570748",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\62\\62a45a9da351c81d4b0f471668c1617255a7d40cbdab791cc2018c8cd73dd50e"
+        },
+        "compositions/frames/07-walls.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\4f\\4f579a2b083b5d3fbe011b98b17698c44e2552dd2a72d4f31e0a80065603aeec",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\0e\\0e7165128c962f3f30d4b787543b958b79a8b8058404104b52ebda3564ce9d10"
+        },
+        "compositions/frames/08-conflict.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\d1\\d13500adfdf07a45c93bf12e3281fb30293b5c4a1d9e322c3446cfc728a08e53",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\14\\1436424406a1619cba260e10dba39d4168afecd41bc09d7f708e143bd769d795"
+        },
+        "compositions/frames/09-stakeholders.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\1b\\1b5353fcf85aa01fa7ba09e58b06ca51e4ae0aad6f720d4c610819e3a4b3ebe0",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\8e\\8e336884aa3bc9b3251ffc1c8587e137edf1cc9987883c3b823cc2f943c352c5"
+        },
+        "compositions/frames/10-extreme.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\da\\daf20775f0371a53909d8b39255db852af33b62956606d2e26913e8c4dee8623",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\c7\\c77857f551ce3f2cd4d5d060df745d31539083e0e1453f3dff5a705e38427bd5"
+        },
+        "compositions/frames/11-success.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\85\\858aeb348eddaa0e41493dc52b0eadae948a875773fe10d3ab347fa07d06abff",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\37\\37eb19f5af7bc995dc33dff0d23666db331ce5a7c1ebe42627b7244ba7a42ae8"
+        },
+        "compositions/frames/12-agents.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\9b\\9b60115451d28cd3536f6da06cd5ad381af06fc797a59dff5446997bea82a46e",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\3b\\3b2df77ca81241885ae5d6779312f698957b405c4cdcd1e16dbb8986bbbce761"
+        },
+        "compositions/frames/13-close.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\99\\99374a5a27fa08e516ffeadc2e3b95fe1ad1cec5888a428aa5ce0c5567dfed48",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\5d\\5d1a49e5916be353d4a74043a704532332834a17775e4a89b021b3861dd420e8"
+        }
+      }
+    },
+    "f654a2a2-2b52-4242-b5a3-723f40009275": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1792472505003,
+      "endedAt": 1792472505060,
+      "files": {
+        "compositions/frames/05-control.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\9e\\9e833bbfc3b8fd73f70c29b19da2ce63da484a6fe83de1481abe2403e863bd43",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\88\\88af5411003841d1407b9176936b5b8f4fee455d9081808c22099646dd3f9835"
+        },
+        "compositions/frames/12-agents.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\3b\\3b2df77ca81241885ae5d6779312f698957b405c4cdcd1e16dbb8986bbbce761",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\91\\91a15a50fdabc6e80d944a6defa8692bc30798895be1117009a99a51cf2cb53f"
+        },
+        "compositions/frames/13-close.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\5d\\5d1a49e5916be353d4a74043a704532332834a17775e4a89b021b3861dd420e8",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\91\\91718a26cb0ddd41aa4d9fa0866ebb8ea7d56e27cb7d58117796e2f2f505ddfb"
+        }
+      }
+    },
+    "2b59e998-1da7-4e40-8241-701f9126002e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1792472549207,
+      "endedAt": 1792472549244,
+      "files": {
+        "compositions/frames/05-control.html": {
+          "before": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\88\\88af5411003841d1407b9176936b5b8f4fee455d9081808c22099646dd3f9835",
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\95\\952c510190eeb53d57cfe2ed76cb2fc6fdaa1f6d399425a1ac2a1ef4fec7c909"
+        }
+      }
+    },
+    "494ba697-8cca-4387-adc3-110cb145f95c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1792472565297,
+      "endedAt": 1792472565299,
+      "files": {
+        "render.log": {
+          "before": null,
+          "after": "C:\\Users\\infor\\.cache\\hyperframes\\history\\63f9ef40-6d7e-4a98-9233-e9201cbf6789\\blobs\\00\\00a2c2e1e63598de60f0ae8763ca96dfcc3251e5fdea8fa64fb3d59d7ee002cf"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "2b59e998-1da7-4e40-8241-701f9126002e",
+      "id": "819cf53b-f502-4bec-ba9e-000ae9e454a7"
+    },
+    "revisions": {
+      "51ce4193-da3a-4152-8867-742d9a9f7395": [
+        {
+          "id": "c1936d43-c0b5-4d9c-a2dc-9ff4e7d500d5",
+          "scope": "project",
+          "report": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\checks\\c1936d43-c0b5-4d9c-a2dc-9ff4e7d500d5.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 3000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1792472456985,
+          "contentHash": "492323f9527dd87362891c1620d20d3f3e394e670765012fa0470ae151c636fe",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "f654a2a2-2b52-4242-b5a3-723f40009275": [
+        {
+          "id": "4253a9b3-52ae-4409-be2b-d43ca0528128",
+          "scope": "project",
+          "report": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\checks\\4253a9b3-52ae-4409-be2b-d43ca0528128.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 3000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1792472516400,
+          "contentHash": "492323f9527dd87362891c1620d20d3f3e394e670765012fa0470ae151c636fe",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "2b59e998-1da7-4e40-8241-701f9126002e": [
+        {
+          "id": "819cf53b-f502-4bec-ba9e-000ae9e454a7",
+          "scope": "project",
+          "report": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\checks\\819cf53b-f502-4bec-ba9e-000ae9e454a7.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 3000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1792472560022,
+          "contentHash": "492323f9527dd87362891c1620d20d3f3e394e670765012fa0470ae151c636fe",
+          "revision": "2b59e998-1da7-4e40-8241-701f9126002e",
+          "inputFingerprint": "7a11198e0a2c1c33532dcf38c065e1651d70ded4fbf60fcab355576f0ec7470a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "e7defef5-4705-44f0-a085-29aa1b7ea63e",
+        "scope": "project",
+        "report": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\checks\\e7defef5-4705-44f0-a085-29aa1b7ea63e.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 3000,
+            "contrast": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto"
+          }
+        },
+        "createdAt": 1792472428398,
+        "contentHash": "2fa572d3f58b998d181389b756aa7c0858a65cf976515c39c0df0c7c96971ea5",
+        "revision": null,
+        "inputFingerprint": "67583647f57488a0188ce3a13df0f0f6c5203e4b7de9e6cc9ef188126b22f0f1",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+      "id": "5dcb022c-01d6-464f-a507-d09c095fb109-15"
+    },
+    "revisions": {
+      "51ce4193-da3a-4152-8867-742d9a9f7395": [
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-0",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-00-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473351,
+          "contentHash": "ca2e5a7594ea615d166f7132e281392b89c40d9eb0241ab55a44f1f4d15f9068",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-1",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-01-at-26.3s.png",
+          "time": 26.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473351,
+          "contentHash": "fb07dd8a9bfc0ca27f9df66e8fb724e50839355a9f7b3b421b22514f9988ac6d",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-2",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-02-at-38.9s.png",
+          "time": 38.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473351,
+          "contentHash": "b0810b66828312da42bff9a7f275ce492d6b1063e125e64bd89fa9f022527a3e",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-3",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-03-at-54.8s.png",
+          "time": 54.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473351,
+          "contentHash": "441c67adcaea4eec6ff324aebb5b92bb3dcf3aa77ed612af7e879c8ba208738e",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-4",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-04-at-69.8s.png",
+          "time": 69.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473351,
+          "contentHash": "76b6dbceaaeecdf5d6d40796a6e82fcd5bfa836e4aa941f871a23edbadd486e1",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-5",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-05-at-82s.png",
+          "time": 82,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473352,
+          "contentHash": "4f69ddb5127092953b824c7538f33c7bdc081e9aa4801f03da5f529bad78bb5b",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-6",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-06-at-102.1s.png",
+          "time": 102.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473352,
+          "contentHash": "8e5a1eb69e4d1c9c1ddc337dcc20a1b9b0c67db325bdcdde8f853413a1408bbd",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-7",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-07-at-116.2s.png",
+          "time": 116.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473353,
+          "contentHash": "12ce861fcb626b033a80a07501049f7ec0855bcbaea06035cd2121c88b3142e4",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-8",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-08-at-134.2s.png",
+          "time": 134.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473354,
+          "contentHash": "7d3cabea2c93a53ae2e48cd78b071a72f9ffb4336578bbfe2ae4ca55099df587",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-9",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-09-at-156.3s.png",
+          "time": 156.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473359,
+          "contentHash": "26717595bfe29dfae8693efa4cd312ac5624bf266d0d35c3a5c482f8e78cab95",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-10",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-10-at-172.7s.png",
+          "time": 172.7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473360,
+          "contentHash": "ae1207c4916a0a33807d00fd4d90e6817aed475a2a443212b5c54ed053be9b75",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-11",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-11-at-194.5s.png",
+          "time": 194.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473361,
+          "contentHash": "7e11015d4df02e094cef35bdbae034e0cb4298af6e573151e862ed2a51e32c57",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-12",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-12-at-201.3s.png",
+          "time": 201.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473362,
+          "contentHash": "2bb1c98e2d1340a15366a0d3981e016cdf56de7d403eb6ffdcffe8d50a10bf18",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "466efbb3-034c-4be3-a418-f06576e2e102-13",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\e7f53130-a3d7-4013-a9df-5fd99b284db8\\frame-13-at-195.798s.png",
+          "time": 195.798,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472473363,
+          "contentHash": "a4a38d9955f0913618071c8eac7ae9a5dbc15c38ff0ee0c28fcd044aeee935d6",
+          "revision": "51ce4193-da3a-4152-8867-742d9a9f7395",
+          "inputFingerprint": "0fef7fedcc7fc99a7c8dace3ded5dd1f784f8367b101269cfc1dbe19c1a47ee1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "f654a2a2-2b52-4242-b5a3-723f40009275": [
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-0",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-00-at-5s.png",
+          "time": 5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526503,
+          "contentHash": "de2ade8233c70028984ea0af4c72e563aff5192e91daf7437a69b44bf2bc2329",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-1",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-01-at-8s.png",
+          "time": 8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526504,
+          "contentHash": "4e036be8f2f2aa80aeec33dde6b6913ab3daa81841d10adc7d9a8a9d24e9a2ff",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-2",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-02-at-13s.png",
+          "time": 13,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526505,
+          "contentHash": "f2cf24e906588b76f85127f5591a79de7236c48640d65c1810726e547520a832",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-3",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-03-at-52s.png",
+          "time": 52,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526506,
+          "contentHash": "94f61c2483d3a6f4644fbaabfcb763a0411371f16993875f02c6cb9c152e82d2",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-4",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-04-at-66s.png",
+          "time": 66,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526507,
+          "contentHash": "a703e53803f0dc8fe135e0813577f44af3120575d86012a7ca41d80ecf05c7f8",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-5",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-05-at-75s.png",
+          "time": 75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526509,
+          "contentHash": "2f9bee4e975fd49289c082cc94e1cc629d77726a3286d487142223e211195c76",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-6",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-06-at-92s.png",
+          "time": 92,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526510,
+          "contentHash": "3a1391d402d47b7a998715f19de4532b7e7351c24dab003118663cf68016a2b1",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-7",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-07-at-100s.png",
+          "time": 100,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526512,
+          "contentHash": "3ccb00fd8cfd966cbb08cc6d1dbcd1b4d17771382c59601c44c3b2f48a44537d",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-8",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-08-at-112s.png",
+          "time": 112,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526513,
+          "contentHash": "f927e44205cda87139eb8a850c65d70731f1af6fd18b409bb007207674dc0cfe",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-9",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-09-at-124s.png",
+          "time": 124,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526514,
+          "contentHash": "9ff2f05a11aadb7d4f946aada49b75e78bd4d8fd17d1a5fb72effd57483341a3",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-10",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-10-at-146s.png",
+          "time": 146,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526515,
+          "contentHash": "817eba63432a51993de7437458533249d1e4310bb715294b0f703f87c710ec35",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-11",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-11-at-150s.png",
+          "time": 150,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526517,
+          "contentHash": "d2d1866feb946cc0bc2a2ab29ef44a200c6259ecf0bd8a9d629235acca7a49ef",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-12",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-12-at-166s.png",
+          "time": 166,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526519,
+          "contentHash": "ece333452319509291d29d0bd73abf6fed25f628386a0d3ead3eb6c4203f909f",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-13",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-13-at-182s.png",
+          "time": 182,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526521,
+          "contentHash": "9ae2853cf2ead0f3d43d0cf21dfa7d7722a2c54a4ad47acfc02ed25e1fb68ead",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-14",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-14-at-190s.png",
+          "time": 190,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526523,
+          "contentHash": "99f256996b1908fa7df4b72d412dc341c176793e3cabec50f955249df3256405",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "5dcb022c-01d6-464f-a507-d09c095fb109-15",
+          "image": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\.hyperframes\\artifacts\\snapshots\\b4495373-f4cc-4f9c-b466-a78a55f94e65\\frame-15-at-195.798s.png",
+          "time": 195.798,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1792472526527,
+          "contentHash": "a4a38d9955f0913618071c8eac7ae9a5dbc15c38ff0ee0c28fcd044aeee935d6",
+          "revision": "f654a2a2-2b52-4242-b5a3-723f40009275",
+          "inputFingerprint": "bf75c758615ad5f4aa5b6ea9a558001e3a221a417771696860cb63e7fdd03437",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "85101afa-38cb-40d3-8609-286ae54bd7fc",
+      "completedAt": 1792473096085,
+      "output": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\renders\\video.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

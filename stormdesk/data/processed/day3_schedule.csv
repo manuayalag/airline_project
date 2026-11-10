@@ -1,0 +1,68 @@
+flight_id,dep_time,dest,aircraft_type,seats,date,first_wave,aircraft_id,crew_id,assumption
+F01-D3,05:45,MCO,737 MAX 8,175,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F02-D3,06:05,LGA,737-700,143,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F03-D3,06:20,DAL,737-700,143,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F04-D3,06:25,BWI,737-800,175,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F05-D3,06:30,PHX,737 MAX 8,175,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F06-D3,06:35,CUN,737-700,143,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F07-D3,06:45,MDW,737-700,143,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F08-D3,07:00,DEN,737 MAX 8,175,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F09-D3,07:10,HOU,737-700,143,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F10-D3,07:20,LAS,737 MAX 8,175,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F11-D3,07:35,STL,737-700,143,2026-10-08,True,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F12-D3,07:50,ATL,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F13-D3,08:05,AUS,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F14-D3,08:20,MDW,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F15-D3,08:35,DEN,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F16-D3,08:50,BNA,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F17-D3,09:05,TPA,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F18-D3,09:20,DAL,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F19-D3,09:35,LAS,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F20-D3,09:50,BWI,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F21-D3,10:05,PHX,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F22-D3,10:20,MDW,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F23-D3,10:35,DEN,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F24-D3,10:50,MSY,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F25-D3,11:05,MCO,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F26-D3,11:20,HOU,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F27-D3,11:35,LAX,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F28-D3,11:50,STL,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F29-D3,12:05,LAS,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F30-D3,12:20,MDW,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F31-D3,12:35,DEN,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F32-D3,12:50,DAL,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F33-D3,13:05,BWI,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F34-D3,13:20,SAN,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F35-D3,13:35,BNA,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F36-D3,13:50,PHX,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F37-D3,14:05,ATL,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F38-D3,14:20,MDW,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F39-D3,14:35,DEN,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F40-D3,14:50,HOU,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F41-D3,15:05,LAS,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F42-D3,15:20,DAL,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F43-D3,15:35,MCO,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F44-D3,15:50,MDW,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F45-D3,16:05,DEN,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F46-D3,16:20,AUS,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F47-D3,16:35,TPA,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F48-D3,16:50,STL,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F49-D3,17:05,BWI,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F50-D3,17:20,PHX,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F51-D3,17:35,MDW,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F52-D3,17:50,DEN,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F53-D3,18:05,DAL,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F54-D3,18:20,LAS,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F55-D3,18:35,BNA,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F56-D3,18:50,LAX,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F57-D3,19:05,MDW,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F58-D3,19:20,DEN,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F59-D3,19:35,HOU,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F60-D3,19:50,MCO,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F61-D3,20:05,BWI,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F62-D3,20:20,DAL,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F63-D3,20:35,LAS,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F64-D3,20:50,MDW,737-800,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F65-D3,21:10,DEN,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F66-D3,21:35,PHX,737-700,143,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery
+F67-D3,22:10,LAS,737 MAX 8,175,2026-10-08,False,,,same daily schedule repeats on Thursday; tails and crews assigned during recovery

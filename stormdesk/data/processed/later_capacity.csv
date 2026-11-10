@@ -1,0 +1,19 @@
+dest,scheduled_flights,later_flights,open_seats_later,next_later_departure,connection_alternative,recovery_capacity
+ATL,2,1,27,08:45,MDW connection,Moderate
+AUS,2,1,18,10:45,No practical same-day option,Tight
+BNA,3,2,16,17:45,BWI connection,Tight
+BWI,5,4,132,08:45,DEN connection,Good
+CUN,1,0,6,None today,DAL connection,Tight
+DAL,6,5,135,16:45,DAL connection,Good
+DEN,9,8,152,15:45,DAL connection,Good
+HOU,4,3,66,16:45,BWI connection,Moderate
+LAS,7,6,180,09:45,DEN connection,Good
+LAX,2,1,36,17:45,DEN connection,Moderate
+LGA,1,0,6,None today,DAL connection,Tight
+MCO,4,3,33,17:45,BWI connection,Moderate
+MDW,9,8,256,08:45,No practical same-day option,Good
+MSY,1,0,6,None today,DAL connection,Tight
+PHX,5,4,84,14:45,BWI connection,Good
+SAN,1,0,4,None today,MDW connection,Tight
+STL,3,2,54,10:45,No practical same-day option,Moderate
+TPA,2,1,28,16:45,MDW connection,Moderate

@@ -1,0 +1,111 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+.f10-st{font:700 38px/1.2 "Space Grotesk",sans-serif;color:#111;margin-top:12px}
+.f10-st b{color:#1e2bfa;font-weight:700}
+.f10-tag{position:absolute;padding:7px 18px;border-radius:100px;background:#fdfae7;border:2px solid #1e2bfa;color:#1e2bfa;font:700 22px "Space Grotesk",sans-serif;letter-spacing:.04em;white-space:nowrap}
+</style>
+<div id="root" data-composition-id="10-extreme" data-width="1920" data-height="1080">
+<div class="bg clip" id="f10-bg" data-start="0" data-duration="24.38" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f10-eb">Extreme cases</div><div class="pill" id="f10-tag">Worked example</div></div><div class="prog"><span style="width:76.92%"></span></div>
+<div class="ttl" id="f10-ttl">Extreme cases</div>
+
+<div class="abs card" id="f10-ac" style="left:96px;top:200px;width:524px;height:600px;padding:30px 34px">
+ <div class="lab">Airborne flight</div>
+ <div class="num" style="font-size:128px;margin:16px 0 14px">A31</div>
+ <div class="f10-st" id="f10-s1"><b>158</b> passengers</div>
+ <div class="f10-st" id="f10-s2"><b>42</b> connecting</div>
+ <div class="f10-st" id="f10-s3"><b>3</b> wheelchair</div>
+ <svg id="f10-fuel" style="position:absolute;left:34px;top:410px" width="460" height="160" viewBox="0 0 460 160">
+  <circle cx="78" cy="80" r="62" fill="none" stroke="rgba(30,43,250,.12)" stroke-width="16"/>
+  <circle id="f10-fr" cx="78" cy="80" r="62" fill="none" stroke="#1e2bfa" stroke-width="16" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0" transform="rotate(-90 78 80)"/>
+  <text id="f10-ft" x="78" y="90" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="30" fill="#111">55</text>
+  <text x="170" y="72" font-family="Space Grotesk" font-weight="700" font-size="40" fill="#111">minutes</text>
+  <text x="170" y="108" font-family="Inter" font-weight="400" font-size="26" fill="#6b6b6b">of fuel left</text>
+ </svg>
+</div>
+<div class="abs card" id="f10-mp" style="left:660px;top:200px;width:1164px;height:600px"></div>
+<svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+ <g id="f10-storm" opacity="0" fill="rgba(30,43,250,.13)" stroke="#1e2bfa" stroke-width="2.5" stroke-dasharray="9 7">
+  <circle cx="1215" cy="415" r="62"/><circle cx="1275" cy="395" r="48"/><circle cx="1260" cy="465" r="54"/>
+ </g>
+ <line id="f10-rt" x1="780" y1="340" x2="1240" y2="430" stroke="rgba(17,17,17,.3)" stroke-width="4" stroke-dasharray="10 10"/>
+ <path id="f10-dv1" d="M1056 392 L1600 520" stroke="#1e2bfa" stroke-width="5" stroke-dasharray="14 10" fill="none" pathLength="1" opacity="0"/>
+ <path id="f10-dv2" d="M1056 392 Q1060 560 1200 690" stroke="#1e2bfa" stroke-width="5" stroke-dasharray="14 10" fill="none" opacity="0"/>
+ <g id="f10-arc" fill="none" stroke="#1e2bfa" stroke-width="7" stroke-linecap="round">
+  <path id="f10-ar1" d="M780 340 Q760 560 1200 690" pathLength="1" stroke-dasharray="1"/>
+  <path id="f10-ar2" d="M1200 690 Q1480 700 1600 520" pathLength="1" stroke-dasharray="1"/>
+  <path id="f10-ar3" d="M780 340 Q1180 200 1600 520" pathLength="1" stroke-dasharray="1"/>
+ </g>
+ <g id="f10-den"><circle cx="780" cy="340" r="26" fill="#fdfae7" stroke="#1e2bfa" stroke-width="5"/><text x="780" y="400" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="30" fill="#111">DEN</text></g>
+ <g id="f10-mci"><circle id="f10-mcc" cx="1240" cy="430" r="26" fill="#1e2bfa"/><text x="1240" y="492" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="30" fill="#111">MCI</text></g>
+ <g id="f10-stl" opacity="0"><circle cx="1600" cy="520" r="20" fill="#fdfae7" stroke="#1e2bfa" stroke-width="5"/><text x="1600" y="572" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="28" fill="#111">STL</text></g>
+ <g id="f10-dal" opacity="0"><circle cx="1200" cy="690" r="30" fill="#fdfae7" stroke="#1e2bfa" stroke-width="5"/><text x="1200" y="750" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="30" fill="#111">DAL</text></g>
+ <g id="f10-pl" transform="translate(1056 392) rotate(11)"><polygon points="-22,-15 26,0 -22,15 -12,0" fill="#111"/></g>
+</svg>
+<div class="f10-tag" id="f10-t1" style="left:1500px;top:588px;opacity:0">CLOSEST</div>
+<div class="f10-tag" id="f10-t2" style="left:1235px;top:706px;opacity:0">BEST FOR THE NETWORK</div>
+<div class="abs" id="f10-dd" style="left:720px;top:224px;width:1044px;height:64px;border-radius:100px;background:rgba(220,38,38,.09);border:2px solid #dc2626;color:#dc2626;display:flex;align-items:center;justify-content:center;font:700 30px 'Space Grotesk',sans-serif;letter-spacing:.05em;opacity:0">DECIDE BEFORE THE FUEL RUNS OUT</div>
+<div class="f10-tag" id="f10-off" style="left:1122px;top:330px;opacity:0;border-color:#dc2626;color:#dc2626">OFFLINE · UP TO 36 H</div>
+<div class="f10-tag" id="f10-ar" style="left:1000px;top:770px;opacity:0;background:#1e2bfa;color:#fdfae7;font-size:26px;padding:9px 26px">RUN THE AIRLINE AROUND MCI</div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f10-eb",0.05,.5);FADE("#f10-tag",0.1,.5);IN("#f10-ttl",0.1,.7,18);
+
+IN("#f10-ac",2.3,.6);IN("#f10-mp",0.3,.6);
+IN("#f10-s1",4.5,.5,14);IN("#f10-s2",5.1,.5,14);IN("#f10-s3",5.6,.5,14);
+FADE("#f10-fuel",6.4,.5);
+tl.fromTo("#f10-pl",{opacity:0},{opacity:1,duration:.5},2.7);
+FADE("#f10-den",0.6,.5);FADE("#f10-mci",0.8,.5);
+tl.fromTo("#f10-dv1",{opacity:0,strokeDashoffset:1},{opacity:1,strokeDashoffset:0,duration:.9,ease:"power2.out"},9.2);
+FADE("#f10-stl",9.3,.5);IN("#f10-t1",9.6,.5,10);
+tl.fromTo("#f10-dv2",{opacity:0},{opacity:1,duration:.8},11.6);
+FADE("#f10-dal",11.7,.5);IN("#f10-t2",12.2,.5,10);
+IN("#f10-dd",13.8,.5,10);
+tl.fromTo("#f10-fr",{strokeDashoffset:0},{strokeDashoffset:.93,duration:2.8,ease:"none"},13.8);
+const fu={v:55};tl.to(fu,{v:3,duration:2.8,ease:"none",onUpdate:()=>{$("#f10-ft").textContent=Math.round(fu.v)}},13.8);
+tl.to("#f10-fr",{stroke:"#dc2626",duration:.6},15.4);
+tl.to("#f10-dv1",{opacity:.25,duration:.5},16.9);tl.to("#f10-dv2",{opacity:.25,duration:.5},16.9);
+tl.fromTo("#f10-storm",{opacity:0},{opacity:1,duration:.6},17.6);
+tl.to("#f10-mcc",{fill:"#111111",duration:.6},17.8);
+IN("#f10-off",18.0,.5,10);
+DRAW("#f10-ar1",19.5,.9);DRAW("#f10-ar2",20.1,.9);DRAW("#f10-ar3",20.6,1.0);
+IN("#f10-ar",21.0,.5,10);
+
+window.__timelines["10-extreme"]=tl;
+</script>
+</template>

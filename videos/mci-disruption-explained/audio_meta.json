@@ -1,0 +1,2263 @@
+{
+  "bgm": null,
+  "bgm_pending": false,
+  "voices": [
+    {
+      "frame": 1,
+      "path": "assets/voice/01.wav",
+      "duration_s": 10.837,
+      "words": [
+        {
+          "text": "Tuesday",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "text": "night,",
+          "start": 0.16,
+          "end": 0.66
+        },
+        {
+          "text": "a",
+          "start": 1.22,
+          "end": 1.3
+        },
+        {
+          "text": "storm",
+          "start": 1.3,
+          "end": 1.62
+        },
+        {
+          "text": "is",
+          "start": 1.62,
+          "end": 1.94
+        },
+        {
+          "text": "heading",
+          "start": 1.94,
+          "end": 2.18
+        },
+        {
+          "text": "for",
+          "start": 2.18,
+          "end": 2.42
+        },
+        {
+          "text": "Kansas",
+          "start": 2.42,
+          "end": 2.76
+        },
+        {
+          "text": "City.",
+          "start": 2.76,
+          "end": 3.18
+        },
+        {
+          "text": "Southwest",
+          "start": 4.0,
+          "end": 4.04
+        },
+        {
+          "text": "has",
+          "start": 4.04,
+          "end": 4.58
+        },
+        {
+          "text": "67",
+          "start": 4.58,
+          "end": 5.0
+        },
+        {
+          "text": "flights",
+          "start": 5.0,
+          "end": 5.7
+        },
+        {
+          "text": "and",
+          "start": 5.7,
+          "end": 6.04
+        },
+        {
+          "text": "9,000",
+          "start": 6.04,
+          "end": 6.84
+        },
+        {
+          "text": "passengers",
+          "start": 6.84,
+          "end": 7.24
+        },
+        {
+          "text": "in",
+          "start": 7.24,
+          "end": 7.74
+        },
+        {
+          "text": "its",
+          "start": 7.74,
+          "end": 7.88
+        },
+        {
+          "text": "path.",
+          "start": 7.88,
+          "end": 8.18
+        },
+        {
+          "text": "Here",
+          "start": 8.92,
+          "end": 9.02
+        },
+        {
+          "text": "is",
+          "start": 9.02,
+          "end": 9.18
+        },
+        {
+          "text": "everything",
+          "start": 9.18,
+          "end": 9.6
+        },
+        {
+          "text": "you",
+          "start": 9.6,
+          "end": 9.9
+        },
+        {
+          "text": "need",
+          "start": 9.9,
+          "end": 10.1
+        },
+        {
+          "text": "to",
+          "start": 10.1,
+          "end": 10.28
+        },
+        {
+          "text": "know.",
+          "start": 10.28,
+          "end": 10.5
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "path": "assets/voice/02.wav",
+      "duration_s": 16.512,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "text": "is",
+          "start": 0.16,
+          "end": 0.36
+        },
+        {
+          "text": "the",
+          "start": 0.36,
+          "end": 0.48
+        },
+        {
+          "text": "case.",
+          "start": 0.48,
+          "end": 0.76
+        },
+        {
+          "text": "Forecast",
+          "start": 1.66,
+          "end": 1.9
+        },
+        {
+          "text": "confidence",
+          "start": 1.9,
+          "end": 2.46
+        },
+        {
+          "text": "climbs",
+          "start": 2.46,
+          "end": 2.78
+        },
+        {
+          "text": "from",
+          "start": 2.78,
+          "end": 3.18
+        },
+        {
+          "text": "50%",
+          "start": 3.18,
+          "end": 3.56
+        },
+        {
+          "text": "to",
+          "start": 3.56,
+          "end": 3.76
+        },
+        {
+          "text": "90%.",
+          "start": 3.76,
+          "end": 4.66
+        },
+        {
+          "text": "At",
+          "start": 4.66,
+          "end": 5.14
+        },
+        {
+          "text": "11:15,",
+          "start": 5.14,
+          "end": 5.9
+        },
+        {
+          "text": "the",
+          "start": 6.12,
+          "end": 6.18
+        },
+        {
+          "text": "FAA",
+          "start": 6.18,
+          "end": 6.44
+        },
+        {
+          "text": "slows",
+          "start": 6.44,
+          "end": 7.1
+        },
+        {
+          "text": "arrivals.",
+          "start": 7.1,
+          "end": 7.6
+        },
+        {
+          "text": "At",
+          "start": 8.38,
+          "end": 8.5
+        },
+        {
+          "text": "12:20,",
+          "start": 8.5,
+          "end": 9.3
+        },
+        {
+          "text": "it",
+          "start": 9.42,
+          "end": 9.48
+        },
+        {
+          "text": "stops",
+          "start": 9.48,
+          "end": 9.74
+        },
+        {
+          "text": "them",
+          "start": 9.74,
+          "end": 10.04
+        },
+        {
+          "text": "completely.",
+          "start": 10.04,
+          "end": 10.48
+        },
+        {
+          "text": "By",
+          "start": 11.28,
+          "end": 11.4
+        },
+        {
+          "text": "6",
+          "start": 11.4,
+          "end": 11.66
+        },
+        {
+          "text": "PM,",
+          "start": 11.66,
+          "end": 12.18
+        },
+        {
+          "text": "the",
+          "start": 13.08,
+          "end": 13.34
+        },
+        {
+          "text": "airport",
+          "start": 13.34,
+          "end": 13.56
+        },
+        {
+          "text": "may",
+          "start": 13.56,
+          "end": 13.98
+        },
+        {
+          "text": "be",
+          "start": 13.98,
+          "end": 14.12
+        },
+        {
+          "text": "down",
+          "start": 14.12,
+          "end": 14.4
+        },
+        {
+          "text": "for",
+          "start": 14.4,
+          "end": 14.76
+        },
+        {
+          "text": "up",
+          "start": 14.76,
+          "end": 14.88
+        },
+        {
+          "text": "to",
+          "start": 14.88,
+          "end": 15.04
+        },
+        {
+          "text": "36",
+          "start": 15.04,
+          "end": 15.52
+        },
+        {
+          "text": "hours.",
+          "start": 15.52,
+          "end": 16.14
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "path": "assets/voice/03.wav",
+      "duration_s": 12.48,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "COO",
+          "start": 0.1,
+          "end": 0.54
+        },
+        {
+          "text": "says",
+          "start": 0.54,
+          "end": 0.96
+        },
+        {
+          "text": "it",
+          "start": 0.96,
+          "end": 1.16
+        },
+        {
+          "text": "best,",
+          "start": 1.16,
+          "end": 1.34
+        },
+        {
+          "text": "this",
+          "start": 2.12,
+          "end": 2.26
+        },
+        {
+          "text": "is",
+          "start": 2.26,
+          "end": 2.38
+        },
+        {
+          "text": "no",
+          "start": 2.38,
+          "end": 2.6
+        },
+        {
+          "text": "longer",
+          "start": 2.6,
+          "end": 3.02
+        },
+        {
+          "text": "a",
+          "start": 3.02,
+          "end": 3.16
+        },
+        {
+          "text": "weather",
+          "start": 3.16,
+          "end": 3.34
+        },
+        {
+          "text": "problem,",
+          "start": 3.34,
+          "end": 3.82
+        },
+        {
+          "text": "it",
+          "start": 4.38,
+          "end": 4.52
+        },
+        {
+          "text": "is",
+          "start": 4.52,
+          "end": 4.64
+        },
+        {
+          "text": "an",
+          "start": 4.64,
+          "end": 4.76
+        },
+        {
+          "text": "airline",
+          "start": 4.76,
+          "end": 5.04
+        },
+        {
+          "text": "system",
+          "start": 5.04,
+          "end": 5.6
+        },
+        {
+          "text": "problem.",
+          "start": 5.6,
+          "end": 6.3
+        },
+        {
+          "text": "Cancel",
+          "start": 6.74,
+          "end": 7.08
+        },
+        {
+          "text": "one",
+          "start": 7.08,
+          "end": 7.36
+        },
+        {
+          "text": "flight",
+          "start": 7.36,
+          "end": 7.76
+        },
+        {
+          "text": "and",
+          "start": 7.76,
+          "end": 8.14
+        },
+        {
+          "text": "you",
+          "start": 8.14,
+          "end": 8.24
+        },
+        {
+          "text": "strand",
+          "start": 8.24,
+          "end": 8.52
+        },
+        {
+          "text": "an",
+          "start": 8.52,
+          "end": 8.8
+        },
+        {
+          "text": "aircraft,",
+          "start": 8.8,
+          "end": 9.06
+        },
+        {
+          "text": "a",
+          "start": 9.68,
+          "end": 9.74
+        },
+        {
+          "text": "crew",
+          "start": 9.74,
+          "end": 10.0
+        },
+        {
+          "text": "and",
+          "start": 10.0,
+          "end": 11.12
+        },
+        {
+          "text": "passengers",
+          "start": 11.12,
+          "end": 11.12
+        },
+        {
+          "text": "three",
+          "start": 11.12,
+          "end": 11.38
+        },
+        {
+          "text": "cities",
+          "start": 11.38,
+          "end": 11.72
+        },
+        {
+          "text": "away.",
+          "start": 11.72,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "path": "assets/voice/04.wav",
+      "duration_s": 15.957,
+      "words": [
+        {
+          "text": "Why?",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "text": "Because",
+          "start": 0.5,
+          "end": 0.66
+        },
+        {
+          "text": "planes",
+          "start": 0.66,
+          "end": 1.0
+        },
+        {
+          "text": "fly",
+          "start": 1.0,
+          "end": 1.44
+        },
+        {
+          "text": "chains.",
+          "start": 1.44,
+          "end": 1.76
+        },
+        {
+          "text": "Aircraft",
+          "start": 3.12,
+          "end": 3.12
+        },
+        {
+          "text": "a",
+          "start": 3.12,
+          "end": 3.42
+        },
+        {
+          "text": "zero",
+          "start": 3.42,
+          "end": 3.78
+        },
+        {
+          "text": "one",
+          "start": 3.78,
+          "end": 4.06
+        },
+        {
+          "text": "goes",
+          "start": 4.06,
+          "end": 4.28
+        },
+        {
+          "text": "from",
+          "start": 4.28,
+          "end": 4.58
+        },
+        {
+          "text": "Kansas",
+          "start": 4.58,
+          "end": 5.02
+        },
+        {
+          "text": "City",
+          "start": 5.02,
+          "end": 5.42
+        },
+        {
+          "text": "to",
+          "start": 5.42,
+          "end": 5.66
+        },
+        {
+          "text": "Orlando,",
+          "start": 5.66,
+          "end": 5.98
+        },
+        {
+          "text": "then",
+          "start": 6.22,
+          "end": 6.6
+        },
+        {
+          "text": "Baltimore.",
+          "start": 6.6,
+          "end": 6.92
+        },
+        {
+          "text": "Crews",
+          "start": 8.0,
+          "end": 8.4
+        },
+        {
+          "text": "are",
+          "start": 8.4,
+          "end": 8.48
+        },
+        {
+          "text": "scheduled",
+          "start": 8.48,
+          "end": 8.84
+        },
+        {
+          "text": "separately",
+          "start": 8.84,
+          "end": 9.3
+        },
+        {
+          "text": "from",
+          "start": 9.3,
+          "end": 9.78
+        },
+        {
+          "text": "planes.",
+          "start": 9.78,
+          "end": 10.04
+        },
+        {
+          "text": "Passengers",
+          "start": 10.98,
+          "end": 11.44
+        },
+        {
+          "text": "connect",
+          "start": 11.44,
+          "end": 11.94
+        },
+        {
+          "text": "across",
+          "start": 11.94,
+          "end": 12.28
+        },
+        {
+          "text": "both.",
+          "start": 12.28,
+          "end": 12.8
+        },
+        {
+          "text": "Fix",
+          "start": 13.54,
+          "end": 13.58
+        },
+        {
+          "text": "one,",
+          "start": 13.58,
+          "end": 13.96
+        },
+        {
+          "text": "and",
+          "start": 14.18,
+          "end": 14.36
+        },
+        {
+          "text": "you",
+          "start": 14.36,
+          "end": 14.5
+        },
+        {
+          "text": "can",
+          "start": 14.5,
+          "end": 14.64
+        },
+        {
+          "text": "break",
+          "start": 14.64,
+          "end": 14.9
+        },
+        {
+          "text": "the",
+          "start": 14.9,
+          "end": 15.16
+        },
+        {
+          "text": "other",
+          "start": 15.16,
+          "end": 15.4
+        },
+        {
+          "text": "two.",
+          "start": 15.4,
+          "end": 15.62
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "path": "assets/voice/05.wav",
+      "duration_s": 14.677,
+      "words": [
+        {
+          "text": "and",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "text": "Southwest",
+          "start": 0.16,
+          "end": 0.48
+        },
+        {
+          "text": "controls",
+          "start": 0.48,
+          "end": 1.06
+        },
+        {
+          "text": "almost",
+          "start": 1.06,
+          "end": 1.82
+        },
+        {
+          "text": "none",
+          "start": 1.82,
+          "end": 2.14
+        },
+        {
+          "text": "of",
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "text": "it.",
+          "start": 2.36,
+          "end": 2.48
+        },
+        {
+          "text": "The",
+          "start": 3.1,
+          "end": 3.12
+        },
+        {
+          "text": "FAA",
+          "start": 3.12,
+          "end": 3.34
+        },
+        {
+          "text": "decides",
+          "start": 3.34,
+          "end": 4.14
+        },
+        {
+          "text": "who",
+          "start": 4.14,
+          "end": 4.58
+        },
+        {
+          "text": "may",
+          "start": 4.58,
+          "end": 4.74
+        },
+        {
+          "text": "land.",
+          "start": 4.74,
+          "end": 5.12
+        },
+        {
+          "text": "The",
+          "start": 5.82,
+          "end": 5.9
+        },
+        {
+          "text": "airport",
+          "start": 5.9,
+          "end": 6.16
+        },
+        {
+          "text": "closes",
+          "start": 6.16,
+          "end": 6.84
+        },
+        {
+          "text": "the",
+          "start": 6.84,
+          "end": 7.08
+        },
+        {
+          "text": "ramp",
+          "start": 7.08,
+          "end": 7.32
+        },
+        {
+          "text": "when",
+          "start": 7.32,
+          "end": 7.62
+        },
+        {
+          "text": "lightning",
+          "start": 7.62,
+          "end": 7.9
+        },
+        {
+          "text": "is",
+          "start": 7.9,
+          "end": 8.28
+        },
+        {
+          "text": "near.",
+          "start": 8.28,
+          "end": 8.54
+        },
+        {
+          "text": "When",
+          "start": 9.3,
+          "end": 9.38
+        },
+        {
+          "text": "that",
+          "start": 9.38,
+          "end": 9.52
+        },
+        {
+          "text": "happens,",
+          "start": 9.52,
+          "end": 9.96
+        },
+        {
+          "text": "nothing",
+          "start": 10.38,
+          "end": 10.7
+        },
+        {
+          "text": "moves,",
+          "start": 10.7,
+          "end": 11.08
+        },
+        {
+          "text": "even",
+          "start": 11.6,
+          "end": 11.94
+        },
+        {
+          "text": "with",
+          "start": 11.94,
+          "end": 12.14
+        },
+        {
+          "text": "legal",
+          "start": 12.14,
+          "end": 12.36
+        },
+        {
+          "text": "crews",
+          "start": 12.36,
+          "end": 12.9
+        },
+        {
+          "text": "and",
+          "start": 12.9,
+          "end": 13.24
+        },
+        {
+          "text": "boarded",
+          "start": 13.24,
+          "end": 13.6
+        },
+        {
+          "text": "passengers.",
+          "start": 13.6,
+          "end": 13.98
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "path": "assets/voice/06.wav",
+      "duration_s": 12.416,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "text": "the",
+          "start": 0.2,
+          "end": 0.42
+        },
+        {
+          "text": "numbers,",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "text": "9,017",
+          "start": 1.52,
+          "end": 2.58
+        },
+        {
+          "text": "passengers,",
+          "start": 2.58,
+          "end": 3.42
+        },
+        {
+          "text": "2,200",
+          "start": 4.24,
+          "end": 4.92
+        },
+        {
+          "text": "of",
+          "start": 4.92,
+          "end": 5.52
+        },
+        {
+          "text": "them",
+          "start": 5.52,
+          "end": 5.66
+        },
+        {
+          "text": "connecting,",
+          "start": 5.66,
+          "end": 6.02
+        },
+        {
+          "text": "69",
+          "start": 6.84,
+          "end": 7.26
+        },
+        {
+          "text": "unaccompanied",
+          "start": 7.26,
+          "end": 7.94
+        },
+        {
+          "text": "minors,",
+          "start": 7.94,
+          "end": 8.9
+        },
+        {
+          "text": "291",
+          "start": 8.9,
+          "end": 10.26
+        },
+        {
+          "text": "needing",
+          "start": 10.26,
+          "end": 11.04
+        },
+        {
+          "text": "wheelchair",
+          "start": 11.04,
+          "end": 11.44
+        },
+        {
+          "text": "service.",
+          "start": 11.44,
+          "end": 12.12
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "path": "assets/voice/07.wav",
+      "duration_s": 20.117,
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "walls",
+          "start": 0.08,
+          "end": 0.34
+        },
+        {
+          "text": "appear",
+          "start": 0.34,
+          "end": 0.72
+        },
+        {
+          "text": "fast.",
+          "start": 0.72,
+          "end": 1.22
+        },
+        {
+          "text": "Hotels,",
+          "start": 2.02,
+          "end": 2.32
+        },
+        {
+          "text": "207",
+          "start": 2.92,
+          "end": 3.44
+        },
+        {
+          "text": "rooms",
+          "start": 3.44,
+          "end": 4.1
+        },
+        {
+          "text": "available,",
+          "start": 4.1,
+          "end": 4.48
+        },
+        {
+          "text": "1,300",
+          "start": 5.12,
+          "end": 5.46
+        },
+        {
+          "text": "needed.",
+          "start": 5.46,
+          "end": 6.18
+        },
+        {
+          "text": "Over",
+          "start": 7.04,
+          "end": 7.04
+        },
+        {
+          "text": "7,000",
+          "start": 7.04,
+          "end": 7.92
+        },
+        {
+          "text": "passengers",
+          "start": 7.92,
+          "end": 8.34
+        },
+        {
+          "text": "have",
+          "start": 8.34,
+          "end": 8.92
+        },
+        {
+          "text": "no",
+          "start": 8.92,
+          "end": 9.12
+        },
+        {
+          "text": "seat",
+          "start": 9.12,
+          "end": 9.56
+        },
+        {
+          "text": "on",
+          "start": 9.56,
+          "end": 9.76
+        },
+        {
+          "text": "a",
+          "start": 9.76,
+          "end": 9.82
+        },
+        {
+          "text": "later",
+          "start": 9.82,
+          "end": 10.04
+        },
+        {
+          "text": "flight.",
+          "start": 10.04,
+          "end": 10.32
+        },
+        {
+          "text": "13",
+          "start": 11.28,
+          "end": 11.28
+        },
+        {
+          "text": "crews",
+          "start": 11.28,
+          "end": 11.78
+        },
+        {
+          "text": "are",
+          "start": 11.78,
+          "end": 12.14
+        },
+        {
+          "text": "close",
+          "start": 12.14,
+          "end": 12.38
+        },
+        {
+          "text": "to",
+          "start": 12.38,
+          "end": 12.64
+        },
+        {
+          "text": "timing",
+          "start": 12.64,
+          "end": 12.98
+        },
+        {
+          "text": "out.",
+          "start": 12.98,
+          "end": 13.28
+        },
+        {
+          "text": "12",
+          "start": 14.04,
+          "end": 14.18
+        },
+        {
+          "text": "aircraft",
+          "start": 14.18,
+          "end": 14.6
+        },
+        {
+          "text": "are",
+          "start": 14.6,
+          "end": 15.12
+        },
+        {
+          "text": "near",
+          "start": 15.12,
+          "end": 15.32
+        },
+        {
+          "text": "maintenance",
+          "start": 15.32,
+          "end": 15.78
+        },
+        {
+          "text": "deadlines.",
+          "start": 15.78,
+          "end": 16.16
+        },
+        {
+          "text": "Even",
+          "start": 17.38,
+          "end": 17.38
+        },
+        {
+          "text": "the",
+          "start": 17.38,
+          "end": 17.52
+        },
+        {
+          "text": "reserve",
+          "start": 17.52,
+          "end": 17.8
+        },
+        {
+          "text": "crews",
+          "start": 17.8,
+          "end": 18.18
+        },
+        {
+          "text": "are",
+          "start": 18.18,
+          "end": 18.52
+        },
+        {
+          "text": "sitting",
+          "start": 18.52,
+          "end": 18.82
+        },
+        {
+          "text": "in",
+          "start": 18.82,
+          "end": 19.08
+        },
+        {
+          "text": "Kansas",
+          "start": 19.08,
+          "end": 19.4
+        },
+        {
+          "text": "City.",
+          "start": 19.4,
+          "end": 19.82
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "path": "assets/voice/08.wav",
+      "duration_s": 14.165,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "text": "more",
+          "start": 0.18,
+          "end": 0.4
+        },
+        {
+          "text": "warning,",
+          "start": 0.4,
+          "end": 0.88
+        },
+        {
+          "text": "our",
+          "start": 1.34,
+          "end": 1.4
+        },
+        {
+          "text": "files",
+          "start": 1.4,
+          "end": 1.86
+        },
+        {
+          "text": "disagree.",
+          "start": 1.86,
+          "end": 2.28
+        },
+        {
+          "text": "37",
+          "start": 3.18,
+          "end": 3.48
+        },
+        {
+          "text": "aircraft",
+          "start": 3.48,
+          "end": 4.14
+        },
+        {
+          "text": "types",
+          "start": 4.14,
+          "end": 4.7
+        },
+        {
+          "text": "don't",
+          "start": 4.7,
+          "end": 5.12
+        },
+        {
+          "text": "match.",
+          "start": 5.12,
+          "end": 5.38
+        },
+        {
+          "text": "53",
+          "start": 6.34,
+          "end": 6.34
+        },
+        {
+          "text": "priorities",
+          "start": 6.34,
+          "end": 7.14
+        },
+        {
+          "text": "differ.",
+          "start": 7.14,
+          "end": 7.66
+        },
+        {
+          "text": "Three",
+          "start": 8.56,
+          "end": 8.56
+        },
+        {
+          "text": "different",
+          "start": 8.56,
+          "end": 8.84
+        },
+        {
+          "text": "passenger",
+          "start": 8.84,
+          "end": 9.28
+        },
+        {
+          "text": "totals.",
+          "start": 9.28,
+          "end": 9.84
+        },
+        {
+          "text": "Before",
+          "start": 10.64,
+          "end": 10.64
+        },
+        {
+          "text": "any",
+          "start": 10.64,
+          "end": 10.92
+        },
+        {
+          "text": "AI",
+          "start": 10.92,
+          "end": 11.36
+        },
+        {
+          "text": "can",
+          "start": 11.36,
+          "end": 11.78
+        },
+        {
+          "text": "help,",
+          "start": 11.78,
+          "end": 12.1
+        },
+        {
+          "text": "it",
+          "start": 12.36,
+          "end": 12.46
+        },
+        {
+          "text": "needs",
+          "start": 12.46,
+          "end": 12.62
+        },
+        {
+          "text": "one",
+          "start": 12.62,
+          "end": 12.94
+        },
+        {
+          "text": "source",
+          "start": 12.94,
+          "end": 13.32
+        },
+        {
+          "text": "of",
+          "start": 13.32,
+          "end": 13.54
+        },
+        {
+          "text": "truth.",
+          "start": 13.54,
+          "end": 13.74
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "path": "assets/voice/09.wav",
+      "duration_s": 17.941,
+      "words": [
+        {
+          "text": "who",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "is",
+          "start": 0.14,
+          "end": 0.26
+        },
+        {
+          "text": "involved.",
+          "start": 0.26,
+          "end": 0.62
+        },
+        {
+          "text": "Inside",
+          "start": 1.62,
+          "end": 1.62
+        },
+        {
+          "text": "Southwest,",
+          "start": 1.62,
+          "end": 2.46
+        },
+        {
+          "text": "the",
+          "start": 3.16,
+          "end": 3.26
+        },
+        {
+          "text": "COO,",
+          "start": 3.26,
+          "end": 3.52
+        },
+        {
+          "text": "network",
+          "start": 3.52,
+          "end": 3.88
+        },
+        {
+          "text": "control",
+          "start": 3.88,
+          "end": 4.42
+        },
+        {
+          "text": "dispatch",
+          "start": 4.42,
+          "end": 4.94
+        },
+        {
+          "text": "crew",
+          "start": 4.94,
+          "end": 5.52
+        },
+        {
+          "text": "scheduling",
+          "start": 5.52,
+          "end": 6.12
+        },
+        {
+          "text": "maintenance",
+          "start": 6.12,
+          "end": 6.46
+        },
+        {
+          "text": "and",
+          "start": 6.46,
+          "end": 6.94
+        },
+        {
+          "text": "station",
+          "start": 6.94,
+          "end": 7.24
+        },
+        {
+          "text": "operations.",
+          "start": 7.24,
+          "end": 7.8
+        },
+        {
+          "text": "Outside,",
+          "start": 8.84,
+          "end": 9.04
+        },
+        {
+          "text": "the",
+          "start": 9.78,
+          "end": 9.98
+        },
+        {
+          "text": "FAA,",
+          "start": 9.98,
+          "end": 10.3
+        },
+        {
+          "text": "the",
+          "start": 10.5,
+          "end": 10.52
+        },
+        {
+          "text": "airport,",
+          "start": 10.52,
+          "end": 10.8
+        },
+        {
+          "text": "the",
+          "start": 11.18,
+          "end": 11.24
+        },
+        {
+          "text": "weather",
+          "start": 11.24,
+          "end": 11.4
+        },
+        {
+          "text": "service,",
+          "start": 11.4,
+          "end": 11.92
+        },
+        {
+          "text": "customs,",
+          "start": 12.22,
+          "end": 12.4
+        },
+        {
+          "text": "hotels,",
+          "start": 12.92,
+          "end": 13.02
+        },
+        {
+          "text": "and",
+          "start": 13.54,
+          "end": 13.6
+        },
+        {
+          "text": "other",
+          "start": 13.6,
+          "end": 13.82
+        },
+        {
+          "text": "airlines.",
+          "start": 13.82,
+          "end": 14.28
+        },
+        {
+          "text": "Customers",
+          "start": 15.48,
+          "end": 15.48
+        },
+        {
+          "text": "are",
+          "start": 15.48,
+          "end": 15.86
+        },
+        {
+          "text": "who",
+          "start": 15.86,
+          "end": 16.02
+        },
+        {
+          "text": "we",
+          "start": 16.02,
+          "end": 16.14
+        },
+        {
+          "text": "serve,",
+          "start": 16.14,
+          "end": 16.48
+        },
+        {
+          "text": "not",
+          "start": 16.7,
+          "end": 16.86
+        },
+        {
+          "text": "stakeholders.",
+          "start": 16.86,
+          "end": 17.2
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "path": "assets/voice/10.wav",
+      "duration_s": 22.379,
+      "words": [
+        {
+          "text": "Extreme",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "text": "cases",
+          "start": 0.34,
+          "end": 0.82
+        },
+        {
+          "text": "test",
+          "start": 0.82,
+          "end": 1.14
+        },
+        {
+          "text": "everything.",
+          "start": 1.14,
+          "end": 1.66
+        },
+        {
+          "text": "Flight",
+          "start": 2.56,
+          "end": 2.76
+        },
+        {
+          "text": "a",
+          "start": 2.76,
+          "end": 3.0
+        },
+        {
+          "text": "31",
+          "start": 3.0,
+          "end": 3.38
+        },
+        {
+          "text": "is",
+          "start": 3.38,
+          "end": 3.88
+        },
+        {
+          "text": "airborne",
+          "start": 3.88,
+          "end": 4.22
+        },
+        {
+          "text": "with",
+          "start": 4.22,
+          "end": 4.72
+        },
+        {
+          "text": "158",
+          "start": 4.72,
+          "end": 5.38
+        },
+        {
+          "text": "passengers",
+          "start": 5.38,
+          "end": 6.02
+        },
+        {
+          "text": "and",
+          "start": 6.26,
+          "end": 6.6
+        },
+        {
+          "text": "55",
+          "start": 6.6,
+          "end": 6.98
+        },
+        {
+          "text": "minutes",
+          "start": 6.98,
+          "end": 7.5
+        },
+        {
+          "text": "of",
+          "start": 7.5,
+          "end": 7.68
+        },
+        {
+          "text": "fuel.",
+          "start": 7.68,
+          "end": 8.06
+        },
+        {
+          "text": "Divert",
+          "start": 8.74,
+          "end": 9.02
+        },
+        {
+          "text": "to",
+          "start": 9.02,
+          "end": 9.32
+        },
+        {
+          "text": "the",
+          "start": 9.32,
+          "end": 9.42
+        },
+        {
+          "text": "closest",
+          "start": 9.42,
+          "end": 9.8
+        },
+        {
+          "text": "airport,",
+          "start": 9.8,
+          "end": 10.22
+        },
+        {
+          "text": "or",
+          "start": 10.9,
+          "end": 11.02
+        },
+        {
+          "text": "the",
+          "start": 11.02,
+          "end": 11.4
+        },
+        {
+          "text": "one",
+          "start": 11.4,
+          "end": 11.58
+        },
+        {
+          "text": "that",
+          "start": 11.58,
+          "end": 11.76
+        },
+        {
+          "text": "best",
+          "start": 11.76,
+          "end": 12.04
+        },
+        {
+          "text": "protects",
+          "start": 12.04,
+          "end": 12.44
+        },
+        {
+          "text": "the",
+          "start": 12.44,
+          "end": 12.76
+        },
+        {
+          "text": "network.",
+          "start": 12.76,
+          "end": 13.08
+        },
+        {
+          "text": "Decide",
+          "start": 13.88,
+          "end": 14.3
+        },
+        {
+          "text": "before",
+          "start": 14.3,
+          "end": 14.56
+        },
+        {
+          "text": "the",
+          "start": 14.56,
+          "end": 14.8
+        },
+        {
+          "text": "fuel",
+          "start": 14.8,
+          "end": 15.02
+        },
+        {
+          "text": "runs",
+          "start": 15.02,
+          "end": 15.36
+        },
+        {
+          "text": "out.",
+          "start": 15.36,
+          "end": 15.72
+        },
+        {
+          "text": "And",
+          "start": 16.38,
+          "end": 16.42
+        },
+        {
+          "text": "if",
+          "start": 16.42,
+          "end": 16.52
+        },
+        {
+          "text": "the",
+          "start": 16.52,
+          "end": 16.66
+        },
+        {
+          "text": "airport",
+          "start": 16.66,
+          "end": 16.94
+        },
+        {
+          "text": "stays",
+          "start": 16.94,
+          "end": 17.44
+        },
+        {
+          "text": "down",
+          "start": 17.44,
+          "end": 17.82
+        },
+        {
+          "text": "36",
+          "start": 17.82,
+          "end": 18.3
+        },
+        {
+          "text": "hours,",
+          "start": 18.3,
+          "end": 19.0
+        },
+        {
+          "text": "we",
+          "start": 19.62,
+          "end": 19.66
+        },
+        {
+          "text": "must",
+          "start": 19.66,
+          "end": 19.8
+        },
+        {
+          "text": "run",
+          "start": 19.8,
+          "end": 20.08
+        },
+        {
+          "text": "the",
+          "start": 20.08,
+          "end": 20.32
+        },
+        {
+          "text": "airline",
+          "start": 20.32,
+          "end": 20.58
+        },
+        {
+          "text": "around",
+          "start": 20.58,
+          "end": 21.24
+        },
+        {
+          "text": "Kansas",
+          "start": 21.24,
+          "end": 21.72
+        },
+        {
+          "text": "City.",
+          "start": 21.72,
+          "end": 22.06
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "path": "assets/voice/11.wav",
+      "duration_s": 16.192,
+      "words": [
+        {
+          "text": "Success",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "looks",
+          "start": 0.24,
+          "end": 0.6
+        },
+        {
+          "text": "like",
+          "start": 0.6,
+          "end": 0.86
+        },
+        {
+          "text": "this.",
+          "start": 0.86,
+          "end": 1.1
+        },
+        {
+          "text": "Zero",
+          "start": 2.04,
+          "end": 2.04
+        },
+        {
+          "text": "safety",
+          "start": 2.04,
+          "end": 2.56
+        },
+        {
+          "text": "or",
+          "start": 2.56,
+          "end": 2.92
+        },
+        {
+          "text": "legality",
+          "start": 2.92,
+          "end": 3.18
+        },
+        {
+          "text": "violations.",
+          "start": 3.18,
+          "end": 4.14
+        },
+        {
+          "text": "Every",
+          "start": 5.04,
+          "end": 5.08
+        },
+        {
+          "text": "child",
+          "start": 5.08,
+          "end": 5.66
+        },
+        {
+          "text": "and",
+          "start": 5.66,
+          "end": 5.88
+        },
+        {
+          "text": "wheelchair",
+          "start": 5.88,
+          "end": 6.08
+        },
+        {
+          "text": "passenger",
+          "start": 6.08,
+          "end": 6.9
+        },
+        {
+          "text": "cared",
+          "start": 6.9,
+          "end": 7.24
+        },
+        {
+          "text": "for.",
+          "start": 7.24,
+          "end": 7.92
+        },
+        {
+          "text": "Tomorrow's",
+          "start": 8.5,
+          "end": 8.84
+        },
+        {
+          "text": "first",
+          "start": 8.84,
+          "end": 9.06
+        },
+        {
+          "text": "wave",
+          "start": 9.06,
+          "end": 9.36
+        },
+        {
+          "text": "ready",
+          "start": 9.36,
+          "end": 9.7
+        },
+        {
+          "text": "with",
+          "start": 9.7,
+          "end": 10.16
+        },
+        {
+          "text": "planes",
+          "start": 10.16,
+          "end": 10.42
+        },
+        {
+          "text": "and",
+          "start": 10.42,
+          "end": 10.92
+        },
+        {
+          "text": "legal",
+          "start": 10.92,
+          "end": 11.12
+        },
+        {
+          "text": "crews",
+          "start": 11.12,
+          "end": 11.52
+        },
+        {
+          "text": "in",
+          "start": 11.52,
+          "end": 11.86
+        },
+        {
+          "text": "place.",
+          "start": 11.86,
+          "end": 12.16
+        },
+        {
+          "text": "Lower",
+          "start": 13.18,
+          "end": 13.18
+        },
+        {
+          "text": "cost",
+          "start": 13.18,
+          "end": 13.52
+        },
+        {
+          "text": "and",
+          "start": 13.52,
+          "end": 14.2
+        },
+        {
+          "text": "one",
+          "start": 14.2,
+          "end": 14.42
+        },
+        {
+          "text": "clear",
+          "start": 14.42,
+          "end": 14.78
+        },
+        {
+          "text": "message",
+          "start": 14.78,
+          "end": 15.22
+        },
+        {
+          "text": "to",
+          "start": 15.22,
+          "end": 15.48
+        },
+        {
+          "text": "everyone.",
+          "start": 15.48,
+          "end": 15.86
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "path": "assets/voice/12.wav",
+      "duration_s": 21.717,
+      "words": [
+        {
+          "text": "So",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "text": "here",
+          "start": 0.16,
+          "end": 0.44
+        },
+        {
+          "text": "is",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "the",
+          "start": 0.68,
+          "end": 0.82
+        },
+        {
+          "text": "first",
+          "start": 0.82,
+          "end": 1.08
+        },
+        {
+          "text": "part",
+          "start": 1.08,
+          "end": 1.36
+        },
+        {
+          "text": "of",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "text": "our",
+          "start": 1.52,
+          "end": 1.66
+        },
+        {
+          "text": "agentic",
+          "start": 1.66,
+          "end": 2.3
+        },
+        {
+          "text": "system,",
+          "start": 2.3,
+          "end": 2.7
+        },
+        {
+          "text": "Weather,",
+          "start": 3.26,
+          "end": 3.52
+        },
+        {
+          "text": "aircraft,",
+          "start": 3.52,
+          "end": 4.3
+        },
+        {
+          "text": "crew,",
+          "start": 4.72,
+          "end": 4.94
+        },
+        {
+          "text": "passenger,",
+          "start": 5.4,
+          "end": 5.72
+        },
+        {
+          "text": "hotel",
+          "start": 6.06,
+          "end": 6.3
+        },
+        {
+          "text": "and",
+          "start": 6.3,
+          "end": 6.68
+        },
+        {
+          "text": "communication",
+          "start": 6.68,
+          "end": 6.96
+        },
+        {
+          "text": "agents,",
+          "start": 6.96,
+          "end": 7.76
+        },
+        {
+          "text": "all",
+          "start": 8.26,
+          "end": 8.58
+        },
+        {
+          "text": "coordinated",
+          "start": 8.58,
+          "end": 9.12
+        },
+        {
+          "text": "by",
+          "start": 9.12,
+          "end": 9.68
+        },
+        {
+          "text": "one",
+          "start": 9.68,
+          "end": 9.96
+        },
+        {
+          "text": "orchestrator.",
+          "start": 9.96,
+          "end": 10.8
+        },
+        {
+          "text": "AI",
+          "start": 11.48,
+          "end": 11.68
+        },
+        {
+          "text": "executes",
+          "start": 11.68,
+          "end": 12.42
+        },
+        {
+          "text": "only",
+          "start": 12.42,
+          "end": 13.0
+        },
+        {
+          "text": "low",
+          "start": 13.0,
+          "end": 13.32
+        },
+        {
+          "text": "risk",
+          "start": 13.32,
+          "end": 13.86
+        },
+        {
+          "text": "reversible",
+          "start": 13.86,
+          "end": 14.12
+        },
+        {
+          "text": "actions.",
+          "start": 14.12,
+          "end": 15.0
+        },
+        {
+          "text": "It",
+          "start": 15.74,
+          "end": 15.76
+        },
+        {
+          "text": "recommends",
+          "start": 15.76,
+          "end": 16.04
+        },
+        {
+          "text": "the",
+          "start": 16.04,
+          "end": 16.48
+        },
+        {
+          "text": "rest.",
+          "start": 16.48,
+          "end": 16.68
+        },
+        {
+          "text": "Humans",
+          "start": 16.68,
+          "end": 17.76
+        },
+        {
+          "text": "stay",
+          "start": 17.76,
+          "end": 18.08
+        },
+        {
+          "text": "accountable",
+          "start": 18.08,
+          "end": 18.6
+        },
+        {
+          "text": "for",
+          "start": 18.6,
+          "end": 18.98
+        },
+        {
+          "text": "safety,",
+          "start": 18.98,
+          "end": 19.5
+        },
+        {
+          "text": "flight",
+          "start": 19.78,
+          "end": 20.02
+        },
+        {
+          "text": "release,",
+          "start": 20.02,
+          "end": 20.42
+        },
+        {
+          "text": "and",
+          "start": 20.74,
+          "end": 20.76
+        },
+        {
+          "text": "diversions.",
+          "start": 20.76,
+          "end": 21.56
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "path": "assets/voice/13.wav",
+      "duration_s": 6.464,
+      "words": [
+        {
+          "text": "Start",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "with",
+          "start": 0.24,
+          "end": 0.44
+        },
+        {
+          "text": "the",
+          "start": 0.44,
+          "end": 0.56
+        },
+        {
+          "text": "data.",
+          "start": 0.56,
+          "end": 0.88
+        },
+        {
+          "text": "Protect",
+          "start": 1.64,
+          "end": 1.64
+        },
+        {
+          "text": "people",
+          "start": 1.64,
+          "end": 2.0
+        },
+        {
+          "text": "first.",
+          "start": 2.0,
+          "end": 2.44
+        },
+        {
+          "text": "Keep",
+          "start": 3.26,
+          "end": 3.26
+        },
+        {
+          "text": "options",
+          "start": 3.26,
+          "end": 3.62
+        },
+        {
+          "text": "open",
+          "start": 3.62,
+          "end": 4.06
+        },
+        {
+          "text": "because",
+          "start": 4.06,
+          "end": 4.58
+        },
+        {
+          "text": "every",
+          "start": 4.58,
+          "end": 4.86
+        },
+        {
+          "text": "hour",
+          "start": 4.86,
+          "end": 5.38
+        },
+        {
+          "text": "removes",
+          "start": 5.38,
+          "end": 5.82
+        },
+        {
+          "text": "one.",
+          "start": 5.82,
+          "end": 6.2
+        }
+      ]
+    }
+  ],
+  "sfx": []
+}

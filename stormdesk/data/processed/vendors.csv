@@ -1,0 +1,9 @@
+vendor_id,name,service,touchpoint,human_role,synthetic
+V-CAT,Caterer,catering,contract POC call / email,Approve schedule,True
+V-FUEL,Fuel consortium,fuel,radio call,Confirm fueling plan,True
+V-DEICE,Deice vendor,deicing,radio call,Confirmation,True
+V-LUG,Luggage handlers,baggage,"call, radio",Confirm luggage process changes,True
+V-CLEAN,Cleaning contractor,cleaning,contract POC call / DM / email,Verify reports and schedules,True
+V-CONC,Concession vendors,concessions,"email, phone",Restock,True
+V-BUS,Bus / van company,ground_transport,"call, text, web",Confirm booking,True
+V-HOTELS,Hotel group (A-V),lodging,"call, text, email, web",Confirm room block,True

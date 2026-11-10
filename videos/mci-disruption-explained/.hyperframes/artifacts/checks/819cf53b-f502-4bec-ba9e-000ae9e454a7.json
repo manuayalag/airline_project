@@ -1,0 +1,428 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 311 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\infor\\Desktop\\manu\\wichita\\courses\\ID-701\\airline_project\\videos\\mci-disruption-explained\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 15
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 10,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 27.649,
+        "selector": "#f2-ttl",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 84.94,
+          "top": 110.57,
+          "right": 739.87,
+          "bottom": 185.52,
+          "width": 654.93,
+          "height": 74.95
+        },
+        "containerSelector": "#f3-q",
+        "text": "The storm, hour by hour",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/02-timeline.html",
+        "bbox": {
+          "x": 84.94,
+          "y": 110.57,
+          "width": 654.93,
+          "height": 74.95
+        },
+        "firstSeen": 27.649,
+        "lastSeen": 27.649,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.649
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 56.071,
+        "selector": "#f4-eb",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 96,
+          "top": 60,
+          "right": 318.95,
+          "bottom": 88,
+          "width": 222.95,
+          "height": 28
+        },
+        "containerSelector": "#f5-eb",
+        "text": "HOW AIRLINES RUN",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/04-chains.html",
+        "bbox": {
+          "x": 96,
+          "y": 60,
+          "width": 222.95,
+          "height": 28
+        },
+        "firstSeen": 56.071,
+        "lastSeen": 56.071,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          56.071
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 56.071,
+        "selector": "#f4-tag",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1705.86,
+          "top": 61.5,
+          "right": 1802,
+          "bottom": 86.5,
+          "width": 96.14,
+          "height": 25
+        },
+        "containerSelector": "#f5-tag",
+        "text": "Rotations",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/04-chains.html",
+        "bbox": {
+          "x": 1705.86,
+          "y": 61.5,
+          "width": 96.14,
+          "height": 25
+        },
+        "firstSeen": 56.071,
+        "lastSeen": 56.071,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          56.071
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 56.071,
+        "selector": "#f4-ttl",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 96,
+          "top": 116,
+          "right": 724.78,
+          "bottom": 190,
+          "width": 628.78,
+          "height": 74
+        },
+        "containerSelector": "#f5-ttl",
+        "text": "One flight, three chains",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/04-chains.html",
+        "bbox": {
+          "x": 96,
+          "y": 116,
+          "width": 628.78,
+          "height": 74
+        },
+        "firstSeen": 56.071,
+        "lastSeen": 56.071,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          56.071
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 83.188,
+        "selector": "#f6-eb",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 96,
+          "top": 60,
+          "right": 207.77,
+          "bottom": 88,
+          "width": 111.77,
+          "height": 28
+        },
+        "containerSelector": "#f7-eb",
+        "text": "THE DATA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-numbers.html",
+        "bbox": {
+          "x": 96,
+          "y": 60,
+          "width": 111.77,
+          "height": 28
+        },
+        "firstSeen": 83.188,
+        "lastSeen": 83.188,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          83.188
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 83.188,
+        "selector": "#f6-tag",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1735.45,
+          "top": 61.5,
+          "right": 1802,
+          "bottom": 86.5,
+          "width": 66.55,
+          "height": 25
+        },
+        "containerSelector": "#f7-tag",
+        "text": "People",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-numbers.html",
+        "bbox": {
+          "x": 1735.45,
+          "y": 61.5,
+          "width": 66.55,
+          "height": 25
+        },
+        "firstSeen": 83.188,
+        "lastSeen": 83.188,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          83.188
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 83.188,
+        "selector": "#f6-ttl",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 96,
+          "top": 116,
+          "right": 528.11,
+          "bottom": 190,
+          "width": 432.11,
+          "height": 74
+        },
+        "containerSelector": "#f7-ttl",
+        "text": "Who is on board",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-numbers.html",
+        "bbox": {
+          "x": 96,
+          "y": 116,
+          "width": 432.11,
+          "height": 74
+        },
+        "firstSeen": 83.188,
+        "lastSeen": 83.188,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          83.188
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 103.296,
+        "selector": "#f7-ttl",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 86.5,
+          "top": 111.34,
+          "right": 668.07,
+          "bottom": 186.15,
+          "width": 581.57,
+          "height": 74.81
+        },
+        "containerSelector": "#f8-ttl",
+        "text": "The walls appear fast",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/07-walls.html",
+        "bbox": {
+          "x": 86.5,
+          "y": 111.34,
+          "width": 581.57,
+          "height": 74.81
+        },
+        "firstSeen": 103.296,
+        "lastSeen": 103.296,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          103.296
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 135.352,
+        "selector": "#f9-eb",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 96,
+          "top": 60,
+          "right": 276.72,
+          "bottom": 88,
+          "width": 180.72,
+          "height": 28
+        },
+        "containerSelector": "#f10-eb",
+        "text": "STAKEHOLDERS",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/09-stakeholders.html",
+        "bbox": {
+          "x": 96,
+          "y": 60,
+          "width": 180.72,
+          "height": 28
+        },
+        "firstSeen": 135.352,
+        "lastSeen": 135.352,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          135.352
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 135.352,
+        "selector": "#f9-ttl",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 96,
+          "top": 116,
+          "right": 510.88,
+          "bottom": 190,
+          "width": 414.88,
+          "height": 74
+        },
+        "containerSelector": "#f10-ttl",
+        "text": "Who is involved",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/09-stakeholders.html",
+        "bbox": {
+          "x": 96,
+          "y": 116,
+          "width": 414.88,
+          "height": 74
+        },
+        "firstSeen": 135.352,
+        "lastSeen": 135.352,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          135.352
+        ]
+      }
+    ],
+    "duration": 201.854,
+    "samples": [
+      11.214,
+      33.642,
+      56.071,
+      78.499,
+      100.927,
+      123.355,
+      145.783,
+      168.212,
+      190.64
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 10,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      11.214,
+      56.071,
+      100.927,
+      145.783,
+      190.64
+    ],
+    "checked": 97,
+    "passed": 97
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

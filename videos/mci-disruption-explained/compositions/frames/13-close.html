@@ -1,0 +1,67 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+.f13-L{position:absolute;left:140px;font:700 108px/1.05 "Space Grotesk",sans-serif;letter-spacing:-.03em;color:#111;white-space:nowrap}
+</style>
+<div id="root" data-composition-id="13-close" data-width="1920" data-height="1080">
+<div class="bg clip" id="f13-bg" data-start="0" data-duration="8.46" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f13-eb">The takeaway</div><div class="pill" id="f13-tag">Tomorrow</div></div><div class="prog"><span style="width:100.0%"></span></div>
+
+
+<svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+ <g stroke="rgba(30,43,250,.12)" fill="none" stroke-width="2"><circle cx="1500" cy="520" r="300"/><circle cx="1500" cy="520" r="420"/><circle cx="1500" cy="520" r="540"/></g>
+</svg>
+<div class="f13-L" id="f13-l1" style="top:200px">Data first.</div>
+<div class="f13-L" id="f13-l2" style="top:360px">People first.</div>
+<div class="f13-L" id="f13-l3" style="top:520px">Keep options open.</div>
+<div class="abs" id="f13-ac" style="left:140px;top:700px;height:8px;width:0;border-radius:4px;background:#1e2bfa"></div>
+<div class="abs card" id="f13-op" style="left:1260px;top:250px;width:560px;height:420px"><div class="lab" style="position:absolute;left:36px;top:30px">Options</div>
+ <svg class="abs" style="left:-1260px;top:-250px" width="1920" height="1080" viewBox="0 0 1920 1080"><circle id="f13-d0" cx="1345" cy="370" r="52" fill="#1e2bfa"/><circle id="f13-d1" cx="1525" cy="370" r="52" fill="#1e2bfa"/><circle id="f13-d2" cx="1705" cy="370" r="52" fill="#1e2bfa"/><circle id="f13-d3" cx="1345" cy="510" r="52" fill="#1e2bfa"/><circle id="f13-d4" cx="1525" cy="510" r="52" fill="#1e2bfa"/><circle id="f13-d5" cx="1705" cy="510" r="52" fill="#1e2bfa"/></svg>
+ <div id="f13-hr" style="position:absolute;left:36px;bottom:26px;font:700 32px 'Space Grotesk',sans-serif;color:#dc2626;opacity:0">−1 every hour</div></div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f13-eb",0.05,.5);FADE("#f13-tag",0.1,.5);
+
+IN("#f13-l1",0.3,.7,24);IN("#f13-l2",1.5,.7,24);IN("#f13-l3",3.1,.7,24);
+tl.fromTo("#f13-ac",{width:0},{width:300,duration:.8,ease:"power2.out"},3.6);
+IN("#f13-op",0.8,.7);
+IN("#f13-hr",4.5,.5,10);
+[0,1,2].forEach((k,i)=>{tl.to("#f13-d"+k,{opacity:.12,duration:.5},4.8+i*.5)});
+
+window.__timelines["13-close"]=tl;
+</script>
+</template>

@@ -1,0 +1,21 @@
+event_id,time,kind,summary,payload,source
+E01,2026-10-06T08:00,forecast,Severe storms possible tomorrow 11:00-19:00,"{""confidence"": 0.5, ""window"": ""11:00-19:00"", ""hazards"": ""heavy rain, lightning, gusts >50 mph, flooding, hail, possible tornado""}",keynote
+E02,2026-10-06T18:00,forecast,Confidence rises; 60-70 mph winds; closure possible,"{""confidence"": 0.7, ""window"": ""11:00-19:00"", ""winds_mph"": ""60-70""}",keynote
+E03,2026-10-07T07:00,forecast,Storm developing faster; multiple waves possible,"{""confidence"": 0.9, ""window"": ""11:00-19:00"", ""waves"": ""multiple""}",keynote
+E04,2026-10-07T07:00,atc,ATC discussing traffic-management initiatives later today,{},keynote
+E05,2026-10-07T09:00,weather,Cells about 170 miles west,"{""cell_distance_mi"": 170, ""departure_completion_pct"": 96}",keynote
+E06,2026-10-07T09:00,atc,Arrival rates could begin decreasing around 10:00,"{""aar_expected_drop_at"": ""10:00""}",keynote
+E07,2026-10-07T10:00,weather,Thunderstorms about 25 miles west; lightning near airport,"{""cell_distance_mi"": 25, ""lightning_near_airport"": true}",keynote
+E08,2026-10-07T10:00,atc,Significant arrival restrictions; average inbound delay 38 min,"{""avg_inbound_delay_min"": 38, ""aar"": 28}",keynote (aar synthetic)
+E09,2026-10-07T10:00,rumor,Social media: 'the airport is closing' (it is not),"{""verified_status"": ""open""}",keynote
+E10,2026-10-07T10:40,lightning,Lightning within 3 miles: ramp closed,"{""radius_mi"": 3, ""ramp_open"": false}",synthetic
+E11,2026-10-07T11:05,lightning,No strikes within 5 miles for 15 min: ramp reopened,"{""ramp_open"": true}",synthetic
+E12,2026-10-07T11:15,gdp,FAA Ground Delay Program for MCI,"{""avg_delay_min"": 47, ""potential_delay_min"": ""90-120"", ""aar"": 20}",keynote (aar synthetic)
+E13,2026-10-07T12:05,lightning,Lightning within 3 miles: ramp closed,"{""radius_mi"": 3, ""ramp_open"": false}",synthetic
+E14,2026-10-07T12:20,ground_stop,GDP converted to Ground Stop: no departures toward MCI,"{""probability_of_extension"": ""Medium"", ""aar"": 0}",keynote (POE synthetic)
+E15,2026-10-07T12:20,airborne,"A31 airborne from DEN: 158 pax, 42 connecting, 3 wheelchair, crew 4:20 duty left, 55 min hold/diversion fuel","{""aircraft_id"": ""A31"", ""origin"": ""DEN"", ""pax"": 158, ""connecting"": 42, ""wheelchair"": 3, ""crew_duty_left_h"": 4.33, ""fuel_min"": 55}",keynote
+E16,2026-10-07T12:30,directive,COO: we have an airline system problem; team has 30 minutes,{},keynote
+E17,2026-10-07T14:00,ground_stop,Ground Stop extended,"{""probability_of_extension"": ""High""}",synthetic
+E18,2026-10-07T15:10,lightning,Gap between waves: ramp reopened for 25 min,"{""ramp_open"": true}",synthetic
+E19,2026-10-07T15:35,lightning,Second wave: ramp closed,"{""ramp_open"": false}",synthetic
+E20,2026-10-07T18:00,closure_risk,"Slow-moving complex: 12-24 h more, worst case 24-36 h; hotels nearly exhausted","{""extra_hours"": ""12-24"", ""worst_case_hours"": ""24-36""}",keynote

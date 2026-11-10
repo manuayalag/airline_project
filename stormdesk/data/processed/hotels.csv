@@ -1,0 +1,21 @@
+hotel_id,name,tier,radius_mi,miles,total_rooms,rooms_sold,rooms_available,rate_usd,contracted_rate_usd,shuttle,bus_capacity,last_checkin,use_preference,synthetic
+H-A,Airport Hotel A,Luxury,10,4.2,140,112,28,129.0,255.0,Yes,22,22:00,Mixed,False
+H-B,Airport Hotel B,Luxury,10,3.1,220,195,25,119.0,255.0,Yes,42,22:00,Passenger preferred,False
+H-C,Airport Hotel C,Moderate,10,5.0,95,74,21,139.0,185.0,Yes,23,24:00,Crew preferred,False
+H-D,Downtown Hotel D,Moderate,10,22.0,180,145,35,149.0,185.0,Yes,24,24:00,Crew preferred,False
+H-E,Downtown Hotel E,Moderate,10,21.5,130,101,29,159.0,185.0,Limited,24,23:00,Passenger preferred,False
+H-F,Overland Park Hotel F,Moderate,10,27.0,160,119,41,109.0,185.0,Limited,54,23:00,Mixed,False
+H-G,Northland Hotel G,Moderate,10,8.4,110,82,28,125.0,185.0,Yes,40,24:00,Passenger preferred,False
+H-H,Airport Hotel H,Economy,10,8.4,122,113,9,128.0,128.0,Limited,30,24:00,Passenger preferred,True
+H-I,Airport Hotel I,Economy,10,9.1,116,107,9,128.0,128.0,Yes,30,23:00,Passenger preferred,True
+H-J,Airport Hotel J,Economy,10,8.7,128,118,10,128.0,128.0,Limited,24,23:00,Passenger preferred,True
+H-K,Airport Hotel K,Economy,10,5.5,121,115,6,128.0,128.0,Limited,24,24:00,Passenger preferred,True
+H-L,Airport Hotel L,Economy,10,9.6,122,110,12,128.0,128.0,Limited,14,24:00,Crew preferred,True
+H-M,Metro Hotel M,Luxury,15,13.3,207,191,16,275.0,275.0,Limited,20,23:00,Mixed,True
+H-N,Metro Hotel N,Luxury,15,13.8,151,137,14,275.0,275.0,Limited,30,23:00,Crew preferred,True
+H-P,Metro Hotel P,Moderate,15,13.8,151,141,10,165.0,165.0,Limited,30,23:00,Crew preferred,True
+H-Q,Metro Hotel Q,Moderate,15,13.7,124,108,16,165.0,165.0,Limited,24,24:00,Mixed,True
+H-S,Metro Hotel S,Economy,15,14.7,91,82,9,110.0,110.0,Limited,30,23:00,Mixed,True
+H-T,Metro Hotel T,Economy,15,13.7,75,69,6,110.0,110.0,Limited,24,23:00,Mixed,True
+H-U,Metro Hotel U,Economy,15,11.0,71,64,7,110.0,110.0,Limited,20,24:00,Passenger preferred,True
+H-V,Metro Hotel V,Economy,15,14.9,84,76,8,110.0,110.0,Limited,20,24:00,Passenger preferred,True

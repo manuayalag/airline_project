@@ -1,0 +1,125 @@
+{
+ "airports": {
+  "ATL": {
+   "name": "Hartsfield Jackson Atlanta International Airport",
+   "lat": 33.6367,
+   "lon": -84.4281
+  },
+  "AUS": {
+   "name": "Austin Bergstrom International Airport",
+   "lat": 30.1975,
+   "lon": -97.662
+  },
+  "BNA": {
+   "name": "Nashville International Airport",
+   "lat": 36.1245,
+   "lon": -86.6782
+  },
+  "BWI": {
+   "name": "Baltimore/Washington International Thurgood Marshall Airport",
+   "lat": 39.1754,
+   "lon": -76.6683
+  },
+  "DAL": {
+   "name": "Dallas Love Field",
+   "lat": 32.8448,
+   "lon": -96.8477
+  },
+  "DEN": {
+   "name": "Denver International Airport",
+   "lat": 39.86,
+   "lon": -104.6738
+  },
+  "DSM": {
+   "name": "Des Moines International Airport",
+   "lat": 41.534,
+   "lon": -93.6567
+  },
+  "HOU": {
+   "name": "William P. Hobby Airport",
+   "lat": 29.6453,
+   "lon": -95.2768
+  },
+  "ICT": {
+   "name": "Wichita Dwight D. Eisenhower National Airport",
+   "lat": 37.6503,
+   "lon": -97.4286
+  },
+  "LAS": {
+   "name": "Harry Reid International Airport",
+   "lat": 36.0834,
+   "lon": -115.1518
+  },
+  "LAX": {
+   "name": "Los Angeles International Airport",
+   "lat": 33.9425,
+   "lon": -118.408
+  },
+  "LGA": {
+   "name": "LaGuardia Airport",
+   "lat": 40.7772,
+   "lon": -73.8726
+  },
+  "MCI": {
+   "name": "Kansas City International Airport",
+   "lat": 39.3017,
+   "lon": -94.7139
+  },
+  "MCO": {
+   "name": "Orlando International Airport",
+   "lat": 28.4294,
+   "lon": -81.309
+  },
+  "MDW": {
+   "name": "Chicago Midway International Airport",
+   "lat": 41.786,
+   "lon": -87.7524
+  },
+  "MSY": {
+   "name": "Louis Armstrong New Orleans International Airport",
+   "lat": 29.9934,
+   "lon": -90.2647
+  },
+  "OAK": {
+   "name": "Oakland San Francisco Bay Airport",
+   "lat": 37.7201,
+   "lon": -122.2212
+  },
+  "OMA": {
+   "name": "Eppley Airfield",
+   "lat": 41.3032,
+   "lon": -95.8941
+  },
+  "PHX": {
+   "name": "Phoenix Sky Harbor International Airport",
+   "lat": 33.4353,
+   "lon": -112.0059
+  },
+  "SAN": {
+   "name": "San Diego International Airport",
+   "lat": 32.7336,
+   "lon": -117.19
+  },
+  "STL": {
+   "name": "St. Louis Lambert International Airport",
+   "lat": 38.7487,
+   "lon": -90.37
+  },
+  "TPA": {
+   "name": "Tampa International Airport",
+   "lat": 27.9755,
+   "lon": -82.5332
+  },
+  "TUL": {
+   "name": "Tulsa International Airport",
+   "lat": 36.1971,
+   "lon": -95.8862
+  },
+  "CUN": {
+   "name": "Canc\u00fan International Airport",
+   "lat": 21.0408,
+   "lon": -86.8735
+  }
+ },
+ "attribution": "Airport coordinates: OurAirports (public domain)"
+}

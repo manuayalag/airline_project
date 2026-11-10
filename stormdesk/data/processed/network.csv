@@ -1,0 +1,41 @@
+airport,region,tier_raw,tier
+MDW,Central / Midwest,,Tier 1
+STL,Central / Midwest,Tier 1,Tier 1
+MSP,Central / Midwest,,unlisted
+MKE,Central / Midwest,,unlisted
+IND,Central / Midwest,,unlisted
+CMH,Central / Midwest,,unlisted
+BNA,Central / Midwest,,unlisted
+DAL,Texas/Sout Central,Tier 1,Tier 1
+HOU,Texas/Sout Central,Tier 1,Tier 1
+AUS,Texas/Sout Central,,unlisted
+SAT,Texas/Sout Central,,unlisted
+DEN,Mountain / Southwest,Tier 1,Tier 1
+PHX,Mountain / Southwest,Tier 1,Tier 1
+ABQ,Mountain / Southwest,,unlisted
+SLC,Mountain / Southwest,,unlisted
+LAS,Mountain / Southwest,Tier 1,Tier 1
+LAX,West Coast,Tier 2,Tier 2
+SAN,West Coast,,unlisted
+SFO,West Coast,,unlisted
+OAK,West Coast,,unlisted
+SMF,West Coast,,unlisted
+SEA,West Coast,Tier 2,Tier 2
+LGA,East/Northeast,Tier 2,Tier 2
+BOS,East/Northeast,,Tier 2
+BWI,East/Northeast,Tier 1,Tier 1
+DCA,East/Northeast,,unlisted
+ORF,East/Northeast,,unlisted
+ATL,Southeast,,unlisted
+MCO,Southeast,,unlisted
+TPA,Southeast,,unlisted
+FLL,Southeast,,unlisted
+MIA,Southeast,Tier 2,Tier 2
+JAX,Southeast,,unlisted
+SAV,Southeast,,unlisted
+MSY,Southeast,,unlisted
+CUN,Mexico / Caribbean,Tier 3,Tier 3
+SJD,Mexico / Caribbean,Tier 3,Tier 3
+PVR,Mexico / Caribbean,Tier 3,Tier 3
+MBJ,Mexico / Caribbean,Tier 3,Tier 3
+PUJ,Mexico / Caribbean,Tier 3,Tier 3

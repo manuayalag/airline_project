@@ -1,0 +1,71 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+.f9-pn{position:absolute;top:200px;width:814px;height:530px}
+.f9-ph{position:absolute;left:30px;top:26px}
+.f9-ch{position:absolute;width:372px;height:112px;padding:18px 24px;background:#fdfae7;border:1.5px solid rgba(30,43,250,.25);border-radius:12px}
+.f9-ch b{display:block;font:700 30px/1.1 "Space Grotesk",sans-serif;color:#111}
+.f9-ch i{display:block;font:400 22px/1.3 "Inter",sans-serif;font-style:normal;color:#6b6b6b;margin-top:8px}
+</style>
+<div id="root" data-composition-id="09-stakeholders" data-width="1920" data-height="1080">
+<div class="bg clip" id="f9-bg" data-start="0" data-duration="19.94" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f9-eb">Stakeholders</div><div class="pill" id="f9-tag">Who is involved</div></div><div class="prog"><span style="width:69.23%"></span></div>
+<div class="ttl" id="f9-ttl">Who is involved</div>
+<div class="abs card f9-pn" id="f9-pi" style="left:96px"><div class="f9-ph lab">Inside Southwest</div></div><div class="abs f9-ch" id="f9-pic0" style="left:120px;top:286px"><b>COO</b><i>decision owner</i></div><div class="abs f9-ch" id="f9-pic1" style="left:506px;top:286px"><b>Network control</b><i>the whole picture</i></div><div class="abs f9-ch" id="f9-pic2" style="left:120px;top:428px"><b>Dispatch</b><i>flight release</i></div><div class="abs f9-ch" id="f9-pic3" style="left:506px;top:428px"><b>Crew scheduling</b><i>legality &amp; reserves</i></div><div class="abs f9-ch" id="f9-pic4" style="left:120px;top:570px"><b>Maintenance</b><i>aircraft status</i></div><div class="abs f9-ch" id="f9-pic5" style="left:506px;top:570px"><b>Station ops</b><i>ramp, gates, agents</i></div><div class="abs card f9-pn" id="f9-po" style="left:1010px"><div class="f9-ph lab">Outside Southwest</div></div><div class="abs f9-ch" id="f9-poc0" style="left:1034px;top:286px"><b>FAA</b><i>air traffic control</i></div><div class="abs f9-ch" id="f9-poc1" style="left:1420px;top:286px"><b>Airport</b><i>ramp &amp; runways</i></div><div class="abs f9-ch" id="f9-poc2" style="left:1034px;top:428px"><b>Weather service</b><i>forecasts</i></div><div class="abs f9-ch" id="f9-poc3" style="left:1420px;top:428px"><b>Customs</b><i>international arrivals</i></div><div class="abs f9-ch" id="f9-poc4" style="left:1034px;top:570px"><b>Hotels</b><i>rooms &amp; shuttles</i></div><div class="abs f9-ch" id="f9-poc5" style="left:1420px;top:570px"><b>Other airlines</b><i>same gates &amp; slots</i></div>
+<div class="abs" id="f9-nt" style="left:560px;top:775px;width:800px;height:74px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;display:flex;align-items:center;justify-content:center;font:700 30px 'Space Grotesk',sans-serif;letter-spacing:.03em">Customers are served, not stakeholders</div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f9-eb",0.05,.5);FADE("#f9-tag",0.1,.5);IN("#f9-ttl",0.1,.7,18);
+IN('#f9-pi',1.4,.6);
+POP("#f9-pic0",3.1999999999999997,.45);
+POP("#f9-pic1",3.4,.45);
+POP("#f9-pic2",4.300000000000001,.45);
+POP("#f9-pic3",4.800000000000001,.45);
+POP("#f9-pic4",6.0,.45);
+POP("#f9-pic5",6.800000000000001,.45);
+IN('#f9-po',8.6,.6);
+POP("#f9-poc0",9.9,.45);
+POP("#f9-poc1",10.4,.45);
+POP("#f9-poc2",11.1,.45);
+POP("#f9-poc3",12.1,.45);
+POP("#f9-poc4",12.8,.45);
+POP("#f9-poc5",13.5,.45);
+IN("#f9-nt",15.4,.6,14);
+
+window.__timelines["09-stakeholders"]=tl;
+</script>
+</template>

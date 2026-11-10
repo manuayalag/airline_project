@@ -1,0 +1,257 @@
+category,entity,field,sources,chosen,rule,severity
+aircraft,A01,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F01,booked,docx=168; xlsx=133,133,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F01,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F02,dep_time,docx=06:05; xlsx=06:00,06:05,schedule fields -> docx,warning
+aircraft,A02,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F02,booked,docx=163; xlsx=120,120,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F02,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F03,dep_time,docx=06:20; xlsx=06:15,06:20,schedule fields -> docx,warning
+passengers,F03,booked,docx=132; xlsx=107,107,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F04,dep_time,docx=06:25; xlsx=06:30,06:25,schedule fields -> docx,warning
+passengers,F04,booked,docx=171; xlsx=150,150,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F04,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F05,dep_time,docx=06:30; xlsx=06:45,06:30,schedule fields -> docx,warning
+passengers,F05,booked,docx=166; xlsx=130,130,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F05,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F06,dep_time,docx=06:35; xlsx=07:00,06:35,schedule fields -> docx,warning
+aircraft,A06,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F06,booked,docx=169; xlsx=125,125,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F06,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F07,dep_time,docx=06:45; xlsx=07:15,06:45,schedule fields -> docx,warning
+passengers,F07,booked,docx=125; xlsx=138,138,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F07,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F08,dep_time,docx=07:00; xlsx=07:30,07:00,schedule fields -> docx,warning
+aircraft,A08,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F08,booked,docx=162; xlsx=132,132,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F08,priority,docx=P1; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F09,dep_time,docx=07:10; xlsx=07:45,07:10,schedule fields -> docx,warning
+passengers,F09,booked,docx=129; xlsx=104,104,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F09,priority,docx=P2; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F10,dep_time,docx=07:20; xlsx=08:00,07:20,schedule fields -> docx,warning
+passengers,F10,booked,docx=170; xlsx=143,143,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F10,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F11,dep_time,docx=07:35; xlsx=08:15,07:35,schedule fields -> docx,warning
+passengers,F11,booked,docx=101; xlsx=134,134,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F12,dep_time,docx=07:50; xlsx=08:30,07:50,schedule fields -> docx,warning
+passengers,F12,booked,docx=151; xlsx=141,141,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F12,priority,docx=P2; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F13,dep_time,docx=08:05; xlsx=08:45,08:05,schedule fields -> docx,warning
+passengers,F13,booked,docx=126; xlsx=127,127,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F13,priority,docx=P3; xlsx=P1,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F14,dep_time,docx=08:20; xlsx=09:00,08:20,schedule fields -> docx,warning
+aircraft,A14,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F14,booked,docx=159; xlsx=129,129,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F14,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F15,dep_time,docx=08:35; xlsx=09:15,08:35,schedule fields -> docx,warning
+aircraft,A15,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F15,booked,docx=167; xlsx=121,121,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F15,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F16,dep_time,docx=08:50; xlsx=09:30,08:50,schedule fields -> docx,warning
+aircraft,A16,type,docx=737-700; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F16,booked,docx=130; xlsx=147,147,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F17,dep_time,docx=09:05; xlsx=09:45,09:05,schedule fields -> docx,warning
+aircraft,A17,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F17,booked,docx=164; xlsx=140,140,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F18,dep_time,docx=09:20; xlsx=10:00,09:20,schedule fields -> docx,warning
+passengers,F18,booked,docx=128; xlsx=112,112,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F18,priority,docx=P3; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F19,dep_time,docx=09:35; xlsx=10:15,09:35,schedule fields -> docx,warning
+passengers,F19,booked,docx=171; xlsx=142,142,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F19,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F20,dep_time,docx=09:50; xlsx=10:30,09:50,schedule fields -> docx,warning
+passengers,F20,booked,docx=165; xlsx=155,155,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F20,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F21,dep_time,docx=10:05; xlsx=10:45,10:05,schedule fields -> docx,warning
+aircraft,A21,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F21,booked,docx=157; xlsx=107,107,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F21,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F22,dep_time,docx=10:20; xlsx=11:00,10:20,schedule fields -> docx,warning
+passengers,F22,booked,docx=119; xlsx=105,105,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F22,priority,docx=P3; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F23,dep_time,docx=10:35; xlsx=11:15,10:35,schedule fields -> docx,warning
+aircraft,A23,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F23,booked,docx=154; xlsx=158,158,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F23,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F24,dep_time,docx=10:50; xlsx=11:30,10:50,schedule fields -> docx,warning
+aircraft,A24,type,docx=737-700; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F24,booked,docx=122; xlsx=126,126,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F25,dep_time,docx=11:05; xlsx=11:45,11:05,schedule fields -> docx,warning
+passengers,F25,booked,docx=168; xlsx=151,151,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F25,priority,docx=P2; xlsx=P1,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F26,dep_time,docx=11:20; xlsx=12:00,11:20,schedule fields -> docx,warning
+passengers,F26,booked,docx=127; xlsx=141,141,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F26,priority,docx=P3; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F27,dep_time,docx=11:35; xlsx=12:15,11:35,schedule fields -> docx,warning
+aircraft,A27,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F27,booked,docx=160; xlsx=104,104,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F27,priority,docx=P2; xlsx=P1,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F28,dep_time,docx=11:50; xlsx=12:30,11:50,schedule fields -> docx,warning
+aircraft,A28,type,docx=737-700; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F28,booked,docx=96; xlsx=162,162,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F28,priority,docx=P4; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F29,dep_time,docx=12:05; xlsx=12:45,12:05,schedule fields -> docx,warning
+passengers,F29,booked,docx=173; xlsx=155,155,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F30,dep_time,docx=12:20; xlsx=13:00,12:20,schedule fields -> docx,warning
+aircraft,A30,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F30,booked,docx=153; xlsx=132,132,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F31,dep_time,docx=12:35; xlsx=13:15,12:35,schedule fields -> docx,warning
+aircraft,A31,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F31,booked,docx=158; xlsx=123,123,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F31,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F32,dep_time,docx=12:50; xlsx=13:30,12:50,schedule fields -> docx,warning
+aircraft,A32,type,docx=737-700; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F32,booked,docx=124; xlsx=164,164,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F32,priority,docx=P3; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F33,dep_time,docx=13:05; xlsx=13:45,13:05,schedule fields -> docx,warning
+aircraft,A33,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F33,booked,docx=164; xlsx=138,138,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F33,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F34,dep_time,docx=13:20; xlsx=14:00,13:20,schedule fields -> docx,warning
+aircraft,A34,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F34,booked,docx=157; xlsx=118,118,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F34,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F35,dep_time,docx=13:35; xlsx=14:15,13:35,schedule fields -> docx,warning
+passengers,F35,booked,docx=120; xlsx=130,130,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F35,priority,docx=P3; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F36,dep_time,docx=13:50; xlsx=14:30,13:50,schedule fields -> docx,warning
+aircraft,A36,type,docx=737 MAX 8; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F36,booked,docx=165; xlsx=151,151,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F36,priority,docx=P1; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F37,dep_time,docx=14:05; xlsx=14:45,14:05,schedule fields -> docx,warning
+aircraft,A37,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F37,booked,docx=149; xlsx=130,130,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F37,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F38,dep_time,docx=14:20; xlsx=15:00,14:20,schedule fields -> docx,warning
+passengers,F38,booked,docx=126; xlsx=102,102,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F39,dep_time,docx=14:35; xlsx=15:15,14:35,schedule fields -> docx,warning
+aircraft,A39,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F39,booked,docx=170; xlsx=121,121,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F39,priority,docx=P1; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F40,dep_time,docx=14:50; xlsx=15:30,14:50,schedule fields -> docx,warning
+aircraft,A40,type,docx=737-700; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F40,booked,docx=121; xlsx=152,152,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F41,dep_time,docx=15:05; xlsx=15:45,15:05,schedule fields -> docx,warning
+aircraft,A41,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F41,booked,docx=166; xlsx=144,144,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F41,priority,docx=P2; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F42,dep_time,docx=15:20; xlsx=16:00,15:20,schedule fields -> docx,warning
+passengers,F42,booked,docx=131; xlsx=128,128,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F42,priority,docx=P3; xlsx=P1,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F43,dep_time,docx=15:35; xlsx=16:15,15:35,schedule fields -> docx,warning
+passengers,F43,booked,docx=169; xlsx=153,153,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F43,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F44,dep_time,docx=15:50; xlsx=16:30,15:50,schedule fields -> docx,warning
+passengers,F44,booked,docx=155; xlsx=139,139,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F44,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F45,dep_time,docx=16:05; xlsx=16:45,16:05,schedule fields -> docx,warning
+aircraft,A45,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F45,booked,docx=161; xlsx=108,108,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F45,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F46,dep_time,docx=16:20; xlsx=17:00,16:20,schedule fields -> docx,warning
+passengers,F46,booked,docx=118; xlsx=141,141,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F46,priority,docx=P3; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F47,dep_time,docx=16:35; xlsx=17:15,16:35,schedule fields -> docx,warning
+aircraft,A47,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F47,booked,docx=165; xlsx=140,140,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F48,dep_time,docx=16:50; xlsx=17:30,16:50,schedule fields -> docx,warning
+aircraft,A48,type,docx=737-700; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F48,booked,docx=91; xlsx=169,169,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F48,priority,docx=P4; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F49,dep_time,docx=17:05; xlsx=17:45,17:05,schedule fields -> docx,warning
+aircraft,A49,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F49,booked,docx=160; xlsx=133,133,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F49,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F50,dep_time,docx=17:20; xlsx=18:00,17:20,schedule fields -> docx,warning
+passengers,F50,booked,docx=169; xlsx=171,171,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F50,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F51,dep_time,docx=17:35; xlsx=18:15,17:35,schedule fields -> docx,warning
+passengers,F51,booked,docx=123; xlsx=113,113,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F51,priority,docx=P3; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F52,dep_time,docx=17:50; xlsx=18:30,17:50,schedule fields -> docx,warning
+aircraft,A52,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F52,booked,docx=157; xlsx=142,142,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F52,priority,docx=P1; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F53,dep_time,docx=18:05; xlsx=18:45,18:05,schedule fields -> docx,warning
+passengers,F53,booked,docx=128; xlsx=120,120,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F53,priority,docx=P3; xlsx=P1,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F54,dep_time,docx=18:20; xlsx=19:00,18:20,schedule fields -> docx,warning
+aircraft,A54,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F54,booked,docx=172; xlsx=139,139,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F54,priority,docx=P2; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F55,dep_time,docx=18:35; xlsx=19:15,18:35,schedule fields -> docx,warning
+passengers,F55,booked,docx=116; xlsx=110,110,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F56,dep_time,docx=18:50; xlsx=19:30,18:50,schedule fields -> docx,warning
+passengers,F56,booked,docx=163; xlsx=172,172,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F56,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F57,dep_time,docx=19:05; xlsx=19:45,19:05,schedule fields -> docx,warning
+aircraft,A57,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F57,booked,docx=151; xlsx=139,139,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F57,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F58,dep_time,docx=19:20; xlsx=20:00,19:20,schedule fields -> docx,warning
+passengers,F58,booked,docx=168; xlsx=173,173,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F58,priority,docx=P1; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F59,dep_time,docx=19:35; xlsx=20:15,19:35,schedule fields -> docx,warning
+passengers,F59,booked,docx=124; xlsx=136,136,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F59,priority,docx=P3; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F60,dep_time,docx=19:50; xlsx=20:30,19:50,schedule fields -> docx,warning
+aircraft,A60,type,docx=737 MAX 8; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F60,booked,docx=171; xlsx=126,126,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F61,dep_time,docx=20:05; xlsx=20:45,20:05,schedule fields -> docx,warning
+aircraft,A61,type,docx=737-800; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F61,booked,docx=156; xlsx=122,122,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F61,priority,docx=P1; xlsx=P2,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F62,dep_time,docx=20:20; xlsx=21:00,20:20,schedule fields -> docx,warning
+passengers,F62,booked,docx=121; xlsx=114,114,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F62,priority,docx=P3; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F63,dep_time,docx=20:35; xlsx=21:15,20:35,schedule fields -> docx,warning
+aircraft,A63,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F63,booked,docx=169; xlsx=127,127,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F63,priority,docx=P2; xlsx=P3,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F64,dep_time,docx=20:50; xlsx=21:30,20:50,schedule fields -> docx,warning
+aircraft,A64,type,docx=737-700; xlsx=737-800,737-800,operational fields -> xlsx,material
+passengers,F64,booked,docx=115; xlsx=141,141,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F64,priority,docx=P3; xlsx=P4,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+schedule,F65,dep_time,docx=21:10; xlsx=21:45,21:10,schedule fields -> docx,warning
+aircraft,A65,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F65,booked,docx=150; xlsx=153,153,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F66,dep_time,docx=21:35; xlsx=22:00,21:35,schedule fields -> docx,warning
+aircraft,A66,type,docx=737 MAX 8; xlsx=737-700,737-700,operational fields -> xlsx,material
+passengers,F66,booked,docx=161; xlsx=138,138,passenger attributes -> xlsx (docx kept as booked_docx),warning
+schedule,F67,dep_time,docx=22:10; xlsx=22:15,22:10,schedule fields -> docx,warning
+aircraft,A67,type,docx=737-800; xlsx=737 MAX 8,737 MAX 8,operational fields -> xlsx,material
+passengers,F67,booked,docx=158; xlsx=126,126,passenger attributes -> xlsx (docx kept as booked_docx),warning
+priority,F67,priority,docx=(blank); xlsx=P1,both kept; replaced by computed Flight Protection Priority Score,"priority -> keep both, use computed score",material
+capacity,F07,booked_vs_seats,booked=138; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F17,booked_vs_seats,booked=140; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F26,booked_vs_seats,booked=141; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F33,booked_vs_seats,booked=138; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F46,booked_vs_seats,booked=141; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F47,booked_vs_seats,booked=140; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F54,booked_vs_seats,booked=139; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F57,booked_vs_seats,booked=139; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+capacity,F66,booked_vs_seats,booked=138; seats_2026_retrofit=137; seats_legacy=143,use 143 (legacy config),seat count configurable (research/04 §2),info
+dates,aircraft,mx_deadline_date_basis,dataset_date=2026-10-06; storm_day=2026-10-07; mode=shift_to_storm_day; shift_days=1,dataset dates read relative to the storm day,config.DATASET_DATE_MODE,material
+aircraft,ALL,current_location,xlsx=67 of 67 at MCI; keynote=11 aircraft overnight at MCI,location_xlsx read as 'at MCI at its scheduled departure'; synthetic rotations place aircraft over the day,interpretation,material
+regulation,crews,min_rest_h,dataset_values_below_10h=35; far_117_25=10 h minimum,"enforce 10 h (pilots, 117.25) and 10 h (FAs, 121.467)",regulation overrides dataset,material
+reality,crews,base,dataset_MCI_based_crews=13; reality=MCI is not a Southwest crew base (research/04 §3),keep dataset (simulation world),simulation keeps dataset; noted for realism,info
+capacity,later_capacity,open_seats,sum_per_flight=1921; sum_by_destination=1239,use destination-level table (no double counting),shared seats counted once,material
+hotels,Airport Hotel A,rate,inventory_disruption_rate=129; transport_file_contracted_rate=255,129,inventory tab is the disruption-specific rate,info
+hotels,Airport Hotel B,rate,inventory_disruption_rate=119; transport_file_contracted_rate=255,119,inventory tab is the disruption-specific rate,info
+hotels,Airport Hotel C,rate,inventory_disruption_rate=139; transport_file_contracted_rate=185,139,inventory tab is the disruption-specific rate,info
+hotels,Downtown Hotel D,rate,inventory_disruption_rate=149; transport_file_contracted_rate=185,149,inventory tab is the disruption-specific rate,info
+hotels,Downtown Hotel E,rate,inventory_disruption_rate=159; transport_file_contracted_rate=185,159,inventory tab is the disruption-specific rate,info
+hotels,Overland Park Hotel F,rate,inventory_disruption_rate=109; transport_file_contracted_rate=185,109,inventory tab is the disruption-specific rate,info
+hotels,Northland Hotel G,rate,inventory_disruption_rate=125; transport_file_contracted_rate=185,125,inventory tab is the disruption-specific rate,info
+network,MDM,airport_code,tiers_file=MDM,MDW,typo fix,info
+network,BOX,airport_code,tiers_file=BOX,BOS,typo fix,info
+dates,schedule,date,"docx=Date: Tuesday, October 6, 2026
+Operating window: 5:45 AM–10:10 PM CDT
+Scheduled departures: 67
+Aircraft: Boeing 737-700, 737-800 and 737 MAX 8
+Priority: P1 = highest operational priority; P4 = easiest candidate for cancellation/consolidation.; xlsx_readme=Simulation date October 6, 2026; keynote_storm_day=Day 2 = Wednesday Oct 7, 2026",2026-10-07,apply the daily schedule to the storm day,material
+passengers,ALL,departing_pax_total,docx_booked=9888; xlsx_booked=9017; keynote_day2_0700=7400; keynote_day2_1000=8215,xlsx for attributes; all shown,kept per source,material
+policy,F06,um_on_international,um=2; dest=CUN,keep in data; Compliance flags it,Southwest CoC: no UMs on international itineraries (research/04 §4),material
+schedule,MCI,arrivals_day2,synthetic_rotations=85; inbound_feeding_departures=56; returns_from_xlsx_legs=29; keynote_expected_arrivals=67,keep rotations implied by the files,xlsx next legs send more aircraft back to MCI than the keynote count,material
+scenario,A31,keynote_vs_files,keynote_pax=158; docx_pax_F31=158; xlsx_pax_F31=123; keynote_crew_duty_left=4:20; xlsx_pilot_left_h=6.0; xlsx_fa_left_h=3.3,keynote values used for the airborne inbound leg ARR-31 (timeline event); files kept for F31,the keynote scenario overrides for the A31 event,material
+schedule,MCI,implied_extra_departures,aircraft_returning_then_leaving_again=25; class_schedule_departures=67,rotations stop at the return to MCI,the 67-departure schedule is the source of truth for MCI departures,warning

@@ -1,0 +1,80 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+.f3-L{position:absolute;left:96px;font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:-.025em;white-space:nowrap}
+.f3-d{position:absolute;top:590px;width:330px;height:230px;padding:26px 30px}
+</style>
+<div id="root" data-composition-id="03-thesis" data-width="1920" data-height="1080">
+<div class="bg clip" id="f3-bg" data-start="0" data-duration="14.48" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f3-eb">The thesis</div><div class="pill" id="f3-tag">Reframe</div></div><div class="prog"><span style="width:23.08%"></span></div>
+
+
+<div class="abs lab" id="f3-q" style="left:96px;top:132px">The COO's framing</div>
+<div class="f3-L" id="f3-l1" style="top:195px;font-size:100px;line-height:1.05;color:#111">A weather problem.</div>
+<div class="abs" id="f3-st" style="left:96px;top:259px;height:9px;width:0;border-radius:5px;background:#dc2626"></div>
+<div class="f3-L" id="f3-l2" style="top:335px;font-size:108px;line-height:1.05;color:#111">An airline system problem.</div>
+<div class="abs" id="f3-ac" style="left:96px;top:468px;height:8px;width:0;border-radius:4px;background:#1e2bfa"></div>
+<svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+ <g stroke="#1e2bfa" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path id="f3-a1" d="M470 705 L545 705 M525 685 L548 705 L525 725" pathLength="1" stroke-dasharray="1"/>
+  <path id="f3-a2" d="M890 705 L945 705 M925 685 L948 705 L925 725" pathLength="1" stroke-dasharray="1"/>
+  <path id="f3-a3" d="M1290 705 L1345 705 M1325 685 L1348 705 L1325 725" pathLength="1" stroke-dasharray="1"/>
+ </g>
+</svg>
+<div class="abs card f3-d" id="f3-o" style="left:96px;width:374px"><div class="lab red">One flight cancelled</div>
+ <svg width="140" height="110" viewBox="0 0 140 110" style="margin-top:16px"><path d="M10 70 L70 60 L108 8 L124 8 L102 62 L130 58 L136 70 L100 80 L112 104 L98 104 L70 82 L10 86 Z" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round"/><path id="f3-x1" d="M28 20 L120 100" stroke="#dc2626" stroke-width="9" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/></svg></div>
+<div class="abs card f3-d" id="f3-d1" style="left:550px;width:340px"><div class="lab">Aircraft</div><div class="h3" style="margin-top:16px;font-size:44px">stranded</div><div class="sub" style="margin-top:10px">out of position</div></div>
+<div class="abs card f3-d" id="f3-d2" style="left:950px;width:340px"><div class="lab">Crew</div><div class="h3" style="margin-top:16px;font-size:44px">displaced</div><div class="sub" style="margin-top:10px">hours running out</div></div>
+<div class="abs card f3-d" id="f3-d3" style="left:1350px;width:380px"><div class="lab">Passengers</div><div class="h3" style="margin-top:16px;font-size:44px">misconnected</div><div class="sub" style="margin-top:10px">3 cities away</div></div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f3-eb",0.05,.5);FADE("#f3-tag",0.1,.5);
+
+IN("#f3-q",0.1,.5,10);
+IN("#f3-l1",2.1,.7,24);
+tl.fromTo("#f3-st",{width:0},{width:930,duration:.6,ease:"power2.inOut"},3.2);
+tl.to("#f3-l1",{color:"#9a9a9a",duration:.5},3.4);
+IN("#f3-l2",4.3,.8,24);
+tl.fromTo("#f3-ac",{width:0},{width:300,duration:.7,ease:"power2.out"},5.5);
+IN("#f3-o",6.6,.6);DRAW("#f3-x1",7.1,.5);
+DRAW("#f3-a1",7.9,.6);IN("#f3-d1",8.4,.6);
+DRAW("#f3-a2",9.1,.6);IN("#f3-d2",9.5,.6);
+DRAW("#f3-a3",10.4,.6);IN("#f3-d3",10.9,.6);
+
+window.__timelines["03-thesis"]=tl;
+</script>
+</template>

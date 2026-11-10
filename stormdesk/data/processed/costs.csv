@@ -1,0 +1,11 @@
+item,value,source
+block_minute_usd,100.76,A4A 2024 (research/05 §4)
+passenger_time_usd_per_h,47.0,A4A (research/05 §4)
+meal_voucher_usd,15.0,ASSUMPTION
+consent_order_voucher_usd,75.0,DOT consent order (research/04 §4) [UNVERIFIED current]
+crew_hotel_usd,110.0,ASSUMPTION
+van16_per_h_usd,400.0,Transportation file
+van8_per_h_usd,325.0,Transportation file
+uberxl_trip_usd,70.0,Transportation file
+base_fare_usd,79.0,ASSUMPTION
+fare_per_mile_usd,0.11,ASSUMPTION

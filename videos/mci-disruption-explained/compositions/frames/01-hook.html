@@ -1,0 +1,81 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+#f1-h1{left:96px;top:205px;font:700 132px/1.0 "Space Grotesk",sans-serif;letter-spacing:-.03em;color:#111}
+.f1-c{padding:28px 32px;height:215px;top:560px}
+</style>
+<div id="root" data-composition-id="01-hook" data-width="1920" data-height="1080">
+<div class="bg clip" id="f1-bg" data-start="0" data-duration="12.84" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f1-eb">Tuesday night</div><div class="pill" id="f1-tag">Southwest · MCI</div></div><div class="prog"><span style="width:7.69%"></span></div>
+
+
+<div class="abs" id="f1-h1">Storm<br>incoming.</div>
+<div class="abs card f1-c" id="f1-c1" style="left:96px;width:380px"><div class="lab">Flights</div><div class="num" id="f1-n1" style="font-size:124px;margin-top:22px">0</div></div>
+<div class="abs card f1-c" id="f1-c2" style="left:516px;width:470px"><div class="lab">Passengers</div><div class="num" id="f1-n2" style="font-size:124px;margin-top:22px">0</div></div>
+<div class="abs" id="f1-cta" style="left:96px;top:812px;padding:15px 34px;border-radius:100px;background:#1e2bfa;color:#fdfae7;font:700 28px 'Space Grotesk',sans-serif">Everything you need to know</div>
+<svg class="abs" id="f1-radar" style="left:1060px;top:140px" width="720" height="720" viewBox="0 0 720 720">
+ <g id="f1-rings" stroke="rgba(30,43,250,.25)" fill="none" stroke-width="1.5">
+  <circle cx="360" cy="360" r="110"/><circle cx="360" cy="360" r="200"/><circle cx="360" cy="360" r="290"/><circle cx="360" cy="360" r="350"/>
+ </g>
+ <g stroke="rgba(30,43,250,.18)" stroke-width="1.5"><line x1="10" y1="360" x2="710" y2="360"/><line x1="360" y1="10" x2="360" y2="710"/></g>
+ <g id="f1-storm" fill="rgba(30,43,250,.13)" stroke="#1e2bfa" stroke-width="2.5" stroke-dasharray="9 7">
+  <circle cx="70" cy="250" r="70"/><circle cx="150" cy="205" r="62"/><circle cx="135" cy="320" r="76"/><circle cx="55" cy="345" r="58"/><circle cx="195" cy="285" r="55"/>
+ </g>
+ <circle id="f1-pulse" cx="360" cy="360" r="14" fill="none" stroke="#1e2bfa" stroke-width="3"/>
+ <circle id="f1-dot" cx="360" cy="360" r="15" fill="#1e2bfa"/>
+ <text id="f1-lbl" x="388" y="350" font-family="Space Grotesk" font-weight="700" font-size="34" fill="#111">MCI</text>
+ <text id="f1-lbl2" x="388" y="386" font-family="Inter" font-weight="600" font-size="22" fill="#6b6b6b">Kansas City</text>
+</svg>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f1-eb",0.05,.5);FADE("#f1-tag",0.1,.5);
+
+tl.fromTo("#f1-rings circle",{opacity:0,scale:.6,svgOrigin:"360 360"},{opacity:1,scale:1,svgOrigin:"360 360",duration:.9,stagger:.12,ease:"power2.out"},0.15);
+IN("#f1-h1",0.3,.8,30);
+POP("#f1-dot",1.2,.5);
+FADE("#f1-lbl",2.2,.4);FADE("#f1-lbl2",2.6,.4);
+tl.fromTo("#f1-storm",{opacity:0,x:-60},{opacity:1,x:0,duration:.8,ease:"power2.out"},1.0);
+tl.fromTo("#f1-storm",{x:0,y:0},{x:215,y:32,duration:8,ease:"sine.inOut",immediateRender:false},1.8);
+tl.set("#f1-pulse",{opacity:0},0);
+[1.3,3.0,4.7,6.4,8.1].forEach(t=>{tl.fromTo("#f1-pulse",{scale:1,opacity:.75,svgOrigin:"360 360"},{scale:9,opacity:0,svgOrigin:"360 360",duration:1.6,ease:"power1.out",immediateRender:false},t)});
+IN("#f1-c1",4.0,.6);CNT("#f1-n1",67,4.5,1.0);
+IN("#f1-c2",5.5,.6);CNT("#f1-n2",9000,5.9,1.6);
+POP("#f1-cta",8.9,.6);
+
+window.__timelines["01-hook"]=tl;
+</script>
+</template>

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js" integrity="sha384-sG0Hv1tP1lZCk9KQmrIbY/XNwi+OY84GQqhMscbnsoBFqAz8KNCil1kvfL3Hbbk2" crossorigin="anonymous"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #000;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #fdfae7;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="201.854"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="el-01-hook"
+        class="scene"
+        data-composition-id="01-hook"
+        data-composition-src="compositions/frames/01-hook.html"
+        data-start="0"
+        data-duration="11.337"
+        data-track-index="0"
+      ></div>
+      <audio
+        id="el-01-hook-voice"
+        src="assets/voice/01.wav"
+        data-start="0"
+        data-duration="10.837"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-02-timeline"
+        class="scene"
+        data-composition-id="02-timeline"
+        data-composition-src="compositions/frames/02-timeline.html"
+        data-start="10.837"
+        data-duration="17.112"
+        data-track-index="1"
+      ></div>
+      <audio
+        id="el-02-timeline-voice"
+        src="assets/voice/02.wav"
+        data-start="10.837"
+        data-duration="16.512"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-03-thesis"
+        class="scene"
+        data-composition-id="03-thesis"
+        data-composition-src="compositions/frames/03-thesis.html"
+        data-start="27.349"
+        data-duration="12.98"
+        data-track-index="0"
+      ></div>
+      <audio
+        id="el-03-thesis-voice"
+        src="assets/voice/03.wav"
+        data-start="27.349"
+        data-duration="12.48"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-04-chains"
+        class="scene"
+        data-composition-id="04-chains"
+        data-composition-src="compositions/frames/04-chains.html"
+        data-start="39.829"
+        data-duration="16.457"
+        data-track-index="1"
+      ></div>
+      <audio
+        id="el-04-chains-voice"
+        src="assets/voice/04.wav"
+        data-start="39.829"
+        data-duration="15.957"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-05-control"
+        class="scene"
+        data-composition-id="05-control"
+        data-composition-src="compositions/frames/05-control.html"
+        data-start="55.786"
+        data-duration="15.177"
+        data-track-index="0"
+      ></div>
+      <audio
+        id="el-05-control-voice"
+        src="assets/voice/05.wav"
+        data-start="55.786"
+        data-duration="14.677"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-06-numbers"
+        class="scene"
+        data-composition-id="06-numbers"
+        data-composition-src="compositions/frames/06-numbers.html"
+        data-start="70.463"
+        data-duration="12.916"
+        data-track-index="1"
+      ></div>
+      <audio
+        id="el-06-numbers-voice"
+        src="assets/voice/06.wav"
+        data-start="70.463"
+        data-duration="12.416"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-07-walls"
+        class="scene"
+        data-composition-id="07-walls"
+        data-composition-src="compositions/frames/07-walls.html"
+        data-start="82.87899999999999"
+        data-duration="20.717"
+        data-track-index="0"
+      ></div>
+      <audio
+        id="el-07-walls-voice"
+        src="assets/voice/07.wav"
+        data-start="82.87899999999999"
+        data-duration="20.117"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-08-conflict"
+        class="scene"
+        data-composition-id="08-conflict"
+        data-composition-src="compositions/frames/08-conflict.html"
+        data-start="102.996"
+        data-duration="14.665"
+        data-track-index="1"
+      ></div>
+      <audio
+        id="el-08-conflict-voice"
+        src="assets/voice/08.wav"
+        data-start="102.996"
+        data-duration="14.165"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-09-stakeholders"
+        class="scene"
+        data-composition-id="09-stakeholders"
+        data-composition-src="compositions/frames/09-stakeholders.html"
+        data-start="117.161"
+        data-duration="18.441"
+        data-track-index="0"
+      ></div>
+      <audio
+        id="el-09-stakeholders-voice"
+        src="assets/voice/09.wav"
+        data-start="117.161"
+        data-duration="17.941"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-10-extreme"
+        class="scene"
+        data-composition-id="10-extreme"
+        data-composition-src="compositions/frames/10-extreme.html"
+        data-start="135.102"
+        data-duration="22.879"
+        data-track-index="1"
+      ></div>
+      <audio
+        id="el-10-extreme-voice"
+        src="assets/voice/10.wav"
+        data-start="135.102"
+        data-duration="22.379"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-11-success"
+        class="scene"
+        data-composition-id="11-success"
+        data-composition-src="compositions/frames/11-success.html"
+        data-start="157.481"
+        data-duration="16.792"
+        data-track-index="0"
+      ></div>
+      <audio
+        id="el-11-success-voice"
+        src="assets/voice/11.wav"
+        data-start="157.481"
+        data-duration="16.192"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-12-agents"
+        class="scene"
+        data-composition-id="12-agents"
+        data-composition-src="compositions/frames/12-agents.html"
+        data-start="173.673"
+        data-duration="22.217"
+        data-track-index="1"
+      ></div>
+      <audio
+        id="el-12-agents-voice"
+        src="assets/voice/12.wav"
+        data-start="173.673"
+        data-duration="21.717"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <div
+        id="el-13-close"
+        class="scene"
+        data-composition-id="13-close"
+        data-composition-src="compositions/frames/13-close.html"
+        data-start="195.39"
+        data-duration="6.464"
+        data-track-index="0"
+      ></div>
+      <audio
+        id="el-13-close-voice"
+        src="assets/voice/13.wav"
+        data-start="195.39"
+        data-duration="6.464"
+        data-track-index="10"
+        data-volume="1"
+      ></audio>
+
+      <!-- captions -->
+      <div
+        id="el-captions"
+        data-track-kind="captions"
+        class="scene"
+        data-composition-id="captions"
+        data-composition-src="compositions/captions.html"
+        data-start="0"
+        data-duration="201.854"
+        data-track-index="2"
+      ></div>
+
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+      // ── frame transitions (injected by transitions.mjs) ──
+      (function () { var tl = window.__timelines["main"];
+        tl.to("#el-01-hook", { opacity: 0, duration: 0.5, ease: "power2.inOut" }, 10.837);
+        tl.fromTo("#el-02-timeline", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut" }, 10.837);
+        tl.addLabel("hf:transition:01-hook:02-timeline:crossfade", 10.837);
+        tl.to("#el-02-timeline", { filter: "blur(10px)", scale: 1.03, opacity: 0, duration: 0.6, ease: "power2.inOut" }, 27.349);
+        tl.fromTo("#el-03-thesis", { filter: "blur(10px)", scale: 0.97, opacity: 0 }, { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.6, ease: "power2.inOut" }, 27.349);
+        tl.addLabel("hf:transition:02-timeline:03-thesis:blur-crossfade", 27.349);
+        tl.to("#el-03-thesis", { x: -1920, duration: 0.5, ease: "power3.inOut" }, 39.829);
+        tl.fromTo("#el-04-chains", { x: 1920, opacity: 1 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.inOut" }, 39.829);
+        tl.addLabel("hf:transition:03-thesis:04-chains:push-slide", 39.829);
+        tl.to("#el-04-chains", { opacity: 0, duration: 0.5, ease: "power2.inOut" }, 55.786);
+        tl.fromTo("#el-05-control", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut" }, 55.786);
+        tl.addLabel("hf:transition:04-chains:05-control:crossfade", 55.786);
+        tl.to("#el-05-control", { x: -1920, duration: 0.5, ease: "power3.inOut" }, 70.463);
+        tl.fromTo("#el-06-numbers", { x: 1920, opacity: 1 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.inOut" }, 70.463);
+        tl.addLabel("hf:transition:05-control:06-numbers:push-slide", 70.463);
+        tl.to("#el-06-numbers", { opacity: 0, duration: 0.5, ease: "power2.inOut" }, 82.879);
+        tl.fromTo("#el-07-walls", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut" }, 82.879);
+        tl.addLabel("hf:transition:06-numbers:07-walls:crossfade", 82.879);
+        tl.to("#el-07-walls", { filter: "blur(10px)", scale: 1.03, opacity: 0, duration: 0.6, ease: "power2.inOut" }, 102.996);
+        tl.fromTo("#el-08-conflict", { filter: "blur(10px)", scale: 0.97, opacity: 0 }, { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.6, ease: "power2.inOut" }, 102.996);
+        tl.addLabel("hf:transition:07-walls:08-conflict:blur-crossfade", 102.996);
+        tl.to("#el-08-conflict", { x: -1920, duration: 0.5, ease: "power3.inOut" }, 117.161);
+        tl.fromTo("#el-09-stakeholders", { x: 1920, opacity: 1 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.inOut" }, 117.161);
+        tl.addLabel("hf:transition:08-conflict:09-stakeholders:push-slide", 117.161);
+        tl.to("#el-09-stakeholders", { opacity: 0, duration: 0.5, ease: "power2.inOut" }, 135.102);
+        tl.fromTo("#el-10-extreme", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut" }, 135.102);
+        tl.addLabel("hf:transition:09-stakeholders:10-extreme:crossfade", 135.102);
+        tl.to("#el-10-extreme", { x: -1920, duration: 0.5, ease: "power3.inOut" }, 157.481);
+        tl.fromTo("#el-11-success", { x: 1920, opacity: 1 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.inOut" }, 157.481);
+        tl.addLabel("hf:transition:10-extreme:11-success:push-slide", 157.481);
+        tl.to("#el-11-success", { filter: "blur(10px)", scale: 1.03, opacity: 0, duration: 0.6, ease: "power2.inOut" }, 173.673);
+        tl.fromTo("#el-12-agents", { filter: "blur(10px)", scale: 0.97, opacity: 0 }, { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.6, ease: "power2.inOut" }, 173.673);
+        tl.addLabel("hf:transition:11-success:12-agents:blur-crossfade", 173.673);
+        tl.to("#el-12-agents", { opacity: 0, duration: 0.5, ease: "power2.inOut" }, 195.39);
+        tl.fromTo("#el-13-close", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut" }, 195.39);
+        tl.addLabel("hf:transition:12-agents:13-close:crossfade", 195.39);
+        tl.to({}, { duration: 201.854 }, 0); // full-span anchor — main.duration() == composition total (Studio master duration)
+      })();
+    </script>
+  </body>
+</html>

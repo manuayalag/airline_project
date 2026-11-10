@@ -1,0 +1,68 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif;color:#111;container-type:size}
+#root *{box-sizing:border-box}
+.bg{position:absolute;inset:0;background:#fdfae7}
+.hdr{position:absolute;left:96px;right:96px;top:52px;height:44px;display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font:700 22px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.pill{padding:9px 22px;border-radius:100px;background:rgba(30,43,250,.08);color:#1e2bfa;font:700 19px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%}
+.prog span{display:block;height:3px;background:#1e2bfa}
+.ttl{position:absolute;left:96px;top:122px;font:700 58px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#111;white-space:nowrap}
+.card{background:rgba(30,43,250,.04);border:1.5px solid rgba(30,43,250,.2);border-radius:14px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#1e2bfa;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lab{font:700 20px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1e2bfa}
+.sub{font:400 26px/1.4 "Inter",sans-serif;color:#6b6b6b}
+.h3{font:700 34px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.01em;color:#111}
+.red{color:#dc2626}
+.abs{position:absolute}
+svg{overflow:visible}
+
+.f4-ln{position:absolute;left:96px;width:1728px;height:170px}
+.f4-lb{position:absolute;left:30px;top:50px}
+.f4-nd{position:absolute;width:210px;height:72px;border-radius:12px;background:#fdfae7;border:2px solid #1e2bfa;font:700 34px/68px "Space Grotesk",sans-serif;text-align:center;color:#111}
+</style>
+<div id="root" data-composition-id="04-chains" data-width="1920" data-height="1080">
+<div class="bg clip" id="f4-bg" data-start="0" data-duration="17.96" data-track-index="0"></div>
+<div class="hdr"><div class="eyebrow" id="f4-eb">How airlines run</div><div class="pill" id="f4-tag">Rotations</div></div><div class="prog"><span style="width:30.77%"></span></div>
+<div class="ttl" id="f4-ttl">One flight, three chains</div>
+
+<div class="card f4-ln" id="f4-ln0" style="top:210px"><div class="f4-lb"><div class="lab">Aircraft</div><div class="sub" style="font-size:24px;margin-top:6px">A01</div></div></div><div class="card f4-ln" id="f4-ln1" style="top:410px"><div class="f4-lb"><div class="lab">Crew</div><div class="sub" style="font-size:24px;margin-top:6px">C01</div></div></div><div class="card f4-ln" id="f4-ln2" style="top:610px"><div class="f4-lb"><div class="lab">Passengers</div><div class="sub" style="font-size:24px;margin-top:6px">connecting</div></div></div>
+<svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+ <line id="f4-vc" x1="1000" y1="295" x2="1000" y2="695" stroke="#1e2bfa" stroke-width="3" stroke-dasharray="1 12" stroke-linecap="round" opacity="0"/>
+ <g stroke="#1e2bfa" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path id="f4-r0a" d="M668 295 L890 295 M868 281 L890 295 L868 309" pathLength="1" stroke-dasharray="1"/><path id="f4-r0b" d="M1108 295 L1330 295 M1308 281 L1330 295 L1308 309" pathLength="1" stroke-dasharray="1"/><path id="f4-r1a" d="M668 495 L890 495 M868 481 L890 495 L868 509" pathLength="1" stroke-dasharray="1"/><path id="f4-r1b" d="M1108 495 L1330 495 M1308 481 L1330 495 L1308 509" pathLength="1" stroke-dasharray="1"/><path id="f4-r2a" d="M668 695 L890 695 M868 681 L890 695 L868 709" pathLength="1" stroke-dasharray="1"/><path id="f4-r2b" d="M1108 695 L1330 695 M1308 681 L1330 695 L1308 709" pathLength="1" stroke-dasharray="1"/></g>
+ <g id="f4-xx" stroke="#dc2626" stroke-width="9" stroke-linecap="round"><path id="f4-xa" d="M752 270 L806 320" pathLength="1" stroke-dasharray="1"/><path id="f4-xb" d="M806 270 L752 320" pathLength="1" stroke-dasharray="1"/></g>
+</svg>
+<div class="f4-nd" id="f4-a0" style="left:455px;top:259px;">MCI</div><div class="f4-nd" id="f4-a1" style="left:895px;top:259px;">MCO</div><div class="f4-nd" id="f4-a2" style="left:1335px;top:259px;">BWI</div><div class="f4-nd" id="f4-c0" style="left:455px;top:459px;">MCI</div><div class="f4-nd" id="f4-c1" style="left:895px;top:459px;">MCO</div><div class="f4-nd" id="f4-c2" style="left:1335px;top:459px;border-style:dashed;">BASE</div><div class="f4-nd" id="f4-p0" style="left:455px;top:659px;">MCI</div><div class="f4-nd" id="f4-p1" style="left:895px;top:659px;">MCO</div><div class="f4-nd" id="f4-p2" style="left:1335px;top:659px;border-style:dashed;">ONWARD</div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function IN(s,t,d,y){tl.fromTo(s,{opacity:0,y:(y===undefined?26:y)},{opacity:1,y:0,duration:d||.7,ease:"power3.out"},t)}
+function POP(s,t,d){tl.fromTo(s,{opacity:0,scale:.82},{opacity:1,scale:1,duration:d||.55,ease:"back.out(1.6)"},t)}
+function FADE(s,t,d){tl.fromTo(s,{opacity:0},{opacity:1,duration:d||.5,ease:"power1.out"},t)}
+function CNT(s,to,t,d,f){const st={v:0},el=$(s);el.textContent=f?f(0):"0";tl.to(st,{v:to,duration:d,ease:"power2.out",onUpdate:()=>{el.textContent=f?f(st.v):Math.round(st.v).toLocaleString("en-US")}},t)}
+function DRAW(s,t,d){tl.fromTo(s,{strokeDashoffset:1},{strokeDashoffset:0,duration:d||1,ease:"power2.inOut"},t)}
+function BAR(s,w,t,d){tl.fromTo(s,{width:"0%"},{width:w,duration:d||1,ease:"power2.out"},t)}
+
+FADE("#f4-eb",0.05,.5);FADE("#f4-tag",0.1,.5);IN("#f4-ttl",0.1,.7,18);
+
+[0,1,2].forEach((i,k)=>{IN("#f4-ln"+i,0.2+k*.12,.6,16)});
+POP("#f4-a0",4.5,.5);DRAW("#f4-r0a",5.0,.6);POP("#f4-a1",5.6,.5);DRAW("#f4-r0b",6.0,.6);POP("#f4-a2",6.5,.5);
+POP("#f4-c0",8.1,.5);DRAW("#f4-r1a",8.4,.6);POP("#f4-c1",8.9,.5);DRAW("#f4-r1b",9.3,.6);POP("#f4-c2",9.8,.5);
+POP("#f4-p0",11.0,.5);POP("#f4-p1",11.4,.5);DRAW("#f4-r2a",11.2,.5);DRAW("#f4-r2b",11.9,.5);POP("#f4-p2",12.2,.5);
+tl.fromTo("#f4-vc",{opacity:0},{opacity:1,duration:.6},11.8);
+DRAW("#f4-xa",13.4,.35);DRAW("#f4-xb",13.7,.35);
+["a1","a2","c1","p1"].forEach((id,k)=>{tl.to("#f4-"+id,{borderColor:"#dc2626",color:"#dc2626",duration:.4},14.0+k*.25)});
+
+window.__timelines["04-chains"]=tl;
+</script>
+</template>
