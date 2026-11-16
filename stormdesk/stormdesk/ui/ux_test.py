@@ -22,7 +22,7 @@ from playwright.sync_api import Page, sync_playwright
 
 from stormdesk import config
 
-PAGES = {"live": "", "airport": "airport", "stakeholders": "stakeholders", "decision": "decision", "inbox": "inbox",
+PAGES = {"live": "", "airport": "airport", "mci": "mci", "stakeholders": "stakeholders", "decision": "decision", "inbox": "inbox",
          "theory": "theory", "simulator": "simulator", "insights": "insights", "evaluation": "evaluation", "control": "control",
          "agents": "agents", "assistant": "assistant", "audit": "audit", "run": "run"}
 VIEWPORTS = {"desktop": (1440, 900), "laptop": (1280, 720), "tablet": (834, 1112), "phone": (390, 844)}
@@ -235,6 +235,14 @@ def tasks(page: Page, port: int) -> list[dict]:
         after = until(lambda: (lambda a: a if a != before else None)(num())) or before
         return after != before, f"STORMDESK cancellations {before} -> {after} when the stop no longer lasts into the night"
 
+    def t_mci_live():
+        page.goto(f"http://localhost:{port}/mci", wait_until="domcontentloaded"); wait_idle(page)
+        canvas = bool(until(lambda: page.locator('[data-testid="stDeckGlJsonChart"] canvas').count() > 0))
+        body = page.locator('[data-testid="stMain"]').inner_text()
+        ok = canvas and "Aircraft within 30 NM" in body and "FAA status at MCI" in body and "Weather" in body
+        return ok, f"live map drawn: {canvas}; counters, FAA and weather shown: {ok}"
+
+    task("MCI Live shows real aircraft, FAA status and weather", t_mci_live)
     task("Airport 3D shows the ramp and who must decide at 12:20", t_airport_map)
     task("Open the crew scheduling perspective", t_stakeholder)
     task("Change the storm in the simulator and see the result change", t_simulator)

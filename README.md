@@ -31,6 +31,24 @@ simulated, and every screen says so.
 | **Simulator** | **How it thinks** |
 | ![Simulator](docs/img/simulator.png) | ![How it thinks](docs/img/how_it_thinks.png) |
 
+## Live MCI (real data)
+Next to the synthetic storm, **MCI Live (real data)** shows the real airport now: aircraft around Kansas City in 3D at
+their real altitude (ADS-B from adsb.lol and the OpenSky Network), airline arrivals and departures counted from those
+tracks on the real runways, people on board estimated from the aircraft type, FAA status for MCI and Southwest
+stations, METAR/TAF, NWS alerts and NEXRAD radar, FlightAware schedules when a key is set, and Claude explaining what
+changed (Sonnet 5.5), answering questions over the live data and watching official sites for regulator news (Opus 5.5
+with web search limited to FAA, DOT, NTSB, TSA, NWS, the airport and Southwest). A separate recorder writes everything
+to `data/live.db`, so any recorded period can be replayed.
+
+```bash
+cd stormdesk
+python -m stormdesk.live.poller          # the recorder (keep it running); --once for a smoke test
+python -m stormdesk.live.report          # coverage report of what was recorded
+```
+On Windows, `LIVE.bat` starts the recorder and the app. Optional keys in `stormdesk/.env`: `OPENSKY_CLIENT_ID` /
+`OPENSKY_CLIENT_SECRET` (free account, 30 s updates instead of 4 min), `AEROAPI_KEY` (FlightAware schedules,
+`AEROAPI_MAX_PAGES_PER_DAY` caps spend), `ANTHROPIC_API_KEY` (Claude). Plan and sources: `LIVE_DATA_PLAN.md`.
+
 ## Run it
 Python 3.11+ (developed on 3.13).
 
@@ -84,5 +102,8 @@ late cancellations -35%, minors and wheelchair users without a seat 127 to 0, cr
 - Airport geometry © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/), via the
   Overpass API (`stormdesk/data/geo/`). Basemap tiles © CARTO.
 - Airport coordinates: [OurAirports](https://ourairports.com/data/) (public domain).
+- Live data: [adsb.lol](https://adsb.lol) (ODbL), [OpenSky Network](https://opensky-network.org), FAA NAS Status,
+  NOAA aviationweather.gov and the National Weather Service, NEXRAD radar via the Iowa Environmental Mesonet,
+  FlightAware AeroAPI (when configured; personal or academic use). 3D aircraft model from visgl/deck.gl-data (MIT).
 - Southwest's MCI gates: Kansas City Star, 11 October 2023. Sources for every Southwest fact are in `research/`.
 - Not affiliated with or endorsed by Southwest Airlines or the Kansas City Aviation Department.

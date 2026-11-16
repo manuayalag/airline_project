@@ -200,6 +200,11 @@ def airport_page():
     tick(rv, playing, secs, "play_map")
 
 
+def mci_live_page():
+    from stormdesk.ui import live_mci
+    live_mci.render()
+
+
 def stakeholders_page():
     from stormdesk.ui import stakeholders
     rv, ev = sidebar()
@@ -607,7 +612,8 @@ def assistant_page():
 
 pg = st.navigation({
     "Watch": [st.Page(live_demo, title="Live Demo", icon=":material/play_circle:", default=True),
-              st.Page(airport_page, title="Airport 3D", icon=":material/flight_takeoff:", url_path="airport")],
+              st.Page(airport_page, title="Airport 3D", icon=":material/flight_takeoff:", url_path="airport"),
+              st.Page(mci_live_page, title="MCI Live (real data)", icon=":material/radar:", url_path="mci")],
     "Decide": [st.Page(stakeholders_page, title="Stakeholders", icon=":material/groups:", url_path="stakeholders"),
                st.Page(decision_room, title="Decision Room", icon=":material/balance:", url_path="decision"),
                st.Page(approval_inbox, title="Approval Inbox", icon=":material/inbox:", url_path="inbox")],
