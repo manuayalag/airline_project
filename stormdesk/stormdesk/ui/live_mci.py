@@ -94,7 +94,31 @@ VIEWS = {"Area, 30 NM": dict(zoom=8.6, pitch=50, bearing=0), "Approach, 10 NM": 
          "Airport": dict(zoom=13.6, pitch=55, bearing=-18)}
 
 
-def deck(rows, trails, view: str, radar: bool) -> pdk.Deck:
+def agent_layers() -> list:
+    """The agents that really work on live data: a code detector and two Claude agents. Positions are schematic."""
+    lon, lat = feeds.MCI["lon"], feeds.MCI["lat"]
+    nodes = [
+        {"key": "det", "name": "Event detector (code)", "p": [lon - 0.03, lat + 0.016, 500], "color": [142, 160, 186, 255]},
+        {"key": "ana", "name": "Live analyst (Claude Sonnet 5.5)", "p": [lon, lat + 0.02, 800], "color": [52, 211, 153, 255]},
+        {"key": "reg", "name": "Regulatory watch (Claude Haiku 5.5)", "p": [lon + 0.03, lat + 0.016, 500], "color": [52, 211, 153, 255]},
+    ]
+    by = {n["key"]: n for n in nodes}
+    arcs = [{"a": by["det"]["p"], "b": by["ana"]["p"], "name": "Detected events go to the analyst"},
+            {"a": by["reg"]["p"], "b": by["ana"]["p"], "name": "Regulatory findings go to the analyst's context"}]
+    stems = [{"a": [n["p"][0], n["p"][1], 0], "b": n["p"]} for n in nodes]
+    return [
+        pdk.Layer("LineLayer", stems, id="live_stems", get_source_position="a", get_target_position="b",
+                  get_color=[169, 182, 201, 120], get_width=2),
+        pdk.Layer("ArcLayer", arcs, id="live_arcs", get_source_position="a", get_target_position="b", get_height=0.25,
+                  get_source_color=[142, 160, 186, 220], get_target_color=[52, 211, 153, 255], get_width=3, pickable=True),
+        pdk.Layer("ScatterplotLayer", nodes, id="live_nodes", get_position="p", get_fill_color="color", get_radius=260,
+                  radius_min_pixels=8, pickable=True),
+        pdk.Layer("TextLayer", nodes, id="live_labels", get_position="p", get_text="name", get_size=13,
+                  get_color=[234, 240, 248, 255], get_pixel_offset=[0, -22], outline_width=2, outline_color=[7, 11, 20, 255]),
+    ]
+
+
+def deck(rows, trails, view: str, radar: bool, agents: bool = False) -> pdk.Deck:
     layers = base_layers()
     if radar:
         w, s, e, n = feeds.RADAR_BOUNDS
@@ -105,6 +129,8 @@ def deck(rows, trails, view: str, radar: bool) -> pdk.Deck:
     layers.append(pdk.Layer("ScatterplotLayer", rings, id="rings", get_position="position", get_radius="r", stroked=True,
                             filled=False, get_line_color=[169, 182, 201, 70], line_width_min_pixels=1))
     layers += aircraft_layers(rows, trails)
+    if agents:
+        layers += agent_layers()
     v = VIEWS[view]
     return pdk.Deck(layers=layers, map_provider="carto", map_style=pdk.map_styles.CARTO_DARK, tooltip=airport.TOOLTIP,
                     initial_view_state=pdk.ViewState(longitude=feeds.MCI["lon"], latitude=feeds.MCI["lat"], **v))
@@ -233,8 +259,9 @@ def bridge(c, at: str) -> None:
             "human rise", f"--c:{BAD};margin:8px 0"))
 
 
-def render() -> None:
-    st.title("MCI live")
+def render(embedded: bool = False) -> None:
+    if not embedded:
+        st.title("MCI live")
     with store.connect() as c:
         recorded = store.times(c)
     if not recorded:
@@ -268,8 +295,11 @@ def render() -> None:
                         tile(s.get("est_people_airborne", 0), "People in the air nearby (estimate)", 6)], 7))
             left, right = st.columns([1.75, 1])
             with left:
-                st.pydeck_chart(deck(rows, store.trails(c, t), view, radar), height=620,
+                st.pydeck_chart(deck(rows, store.trails(c, t), view, radar, agents=embedded), height=620,
                                 alt="3D map of aircraft around Kansas City International")
+                if embedded:
+                    html("<div class='foot'>Live agents: only these three work on real data (a code detector and two Claude "
+                         "agents). The 12 storm agents run on the replay, so they are not drawn here. Positions are schematic.</div>")
                 html(f"<div class='foot'>{analyst.local(t)}. Blue arriving, green departing, amber on the ground, grey "
                      "overflight; gold ring = Southwest. Altitudes are real. People on board are estimates (seats by type x "
                      f"{picture.LOAD_FACTOR:.0%} load factor). Data: adsb.lol (ODbL), OpenSky Network, FAA NAS Status, NOAA "

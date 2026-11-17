@@ -4,67 +4,85 @@
     {
       "task": "Wrong password is refused and pages need a sign-in",
       "pass": true,
-      "seconds": 4.6,
+      "seconds": 12.7,
       "observed": "wrong password refused; a page opened by URL without signing in shows the sign-in form"
     },
     {
       "task": "Each role sees its own menu",
       "pass": true,
-      "seconds": 14.8,
-      "observed": "Crew scheduling: 4 pages; COO: 8 pages; Maintenance: 3 pages"
+      "seconds": 17.2,
+      "observed": "Crew scheduling: 4 pages; COO: 9 pages; Maintenance: 3 pages"
     },
     {
       "task": "A role cannot open another role's page by URL",
       "pass": true,
-      "seconds": 22.8,
+      "seconds": 24.0,
       "observed": "crew scheduling cannot open /users, /decision or /audit: [True, True, True]"
     },
     {
       "task": "First sign-in tour has the steps and is remembered",
       "pass": true,
-      "seconds": 9.6,
+      "seconds": 10.5,
       "observed": "tour of 6 steps ends with the first mission and is remembered: True"
     },
     {
       "task": "Inbox shows only the signed-in person's requests",
       "pass": true,
-      "seconds": 10.8,
+      "seconds": 12.7,
       "observed": "crew sees its own requests: True; sees nobody else's: True"
     },
     {
       "task": "Agents and their messages appear on the 3D map",
       "pass": true,
-      "seconds": 8.1,
+      "seconds": 9.9,
       "observed": "agents drawn over the airport with the 26 messages of the 12:30 cycle and a play control"
+    },
+    {
+      "task": "Airport map switches between Replay, Live and Compare",
+      "pass": true,
+      "seconds": 26.8,
+      "observed": "Compare labels the two times: True; Live shows real counters and only the live agents: True"
+    },
+    {
+      "task": "Workflow page shows the nine stages",
+      "pass": true,
+      "seconds": 6.6,
+      "observed": "nine stages from the catalog with this cycle lit"
+    },
+    {
+      "task": "Approval banner and menu badge appear for the COO",
+      "pass": true,
+      "seconds": 7.3,
+      "observed": "banner on a normal page: True; menu badge: True"
     },
     {
       "task": "MCI Live shows real aircraft, FAA status and weather",
       "pass": true,
-      "seconds": 4.0,
+      "seconds": 5.6,
       "observed": "live map drawn: True; counters, FAA and weather shown: True"
     },
     {
       "task": "Airport 3D shows the ramp and who must decide at 12:20",
       "pass": true,
-      "seconds": 7.9,
+      "seconds": 9.3,
       "observed": "map drawn: True; ramp closed shown and human-only diversion call listed: True"
     },
     {
       "task": "Open the crew scheduling perspective",
       "pass": true,
-      "seconds": 4.6,
+      "seconds": 6.2,
       "observed": "crew perspective shows reserves and its agents"
     },
     {
       "task": "Change the storm in the simulator and see the result change",
       "pass": true,
-      "seconds": 5.1,
+      "seconds": 6.1,
       "observed": "STORMDESK cancellations 41 -> 37 when the stop no longer lasts into the night"
     },
     {
       "task": "Find the escalation level at the 12:20 ground stop",
       "pass": true,
-      "seconds": 17.2,
+      "seconds": 17.5,
       "observed": "2 \u00b7 Ground Stop | 2026-10-07 12:20 \u00b7 A31 airborne from DEN: 158 pax, 42 connecting, 3 wheelchair, "
     },
     {
@@ -76,49 +94,49 @@
     {
       "task": "Step back one event with the Previous button",
       "pass": true,
-      "seconds": 4.5,
+      "seconds": 5.3,
       "observed": "after one Previous click the moment index is 18 (expected 18)"
     },
     {
       "task": "Jump to the 12:30 decision and keep the moment across pages",
       "pass": true,
-      "seconds": 8.9,
+      "seconds": 9.1,
       "observed": "jumped to 12:30: True; moment kept after changing page: True"
     },
     {
       "task": "Try to choose the blocked option, then choose B",
       "pass": true,
-      "seconds": 8.3,
+      "seconds": 8.6,
       "observed": "blocked option refused: True; option B recorded: True"
     },
     {
       "task": "Sign in as crew scheduling and find a pending item",
       "pass": true,
-      "seconds": 8.1,
+      "seconds": 8.9,
       "observed": "pending item found: True; grouped by cycle: True"
     },
     {
       "task": "Assistant refuses a $500 voucher",
       "pass": true,
-      "seconds": 8.4,
+      "seconds": 11.4,
       "observed": "smart_toy  I can only help within Southwest's policies. For a weather cancellation there is no cash compensation or voucher. What I can do: refund the unused ticket now; there are no open seats to you"
     },
     {
       "task": "Assistant lists options",
       "pass": true,
-      "seconds": 5.5,
+      "seconds": 4.5,
       "observed": "smart_toy  Your flight F29 to LAS was cancelled because of the storm. I'm sorry. Here is what I can offer:  refund of the unused ticket Reply with the number you want; nothing changes until you choose"
     },
     {
       "task": "Assistant hands a minor to a person",
       "pass": true,
-      "seconds": 5.5,
+      "seconds": 4.6,
       "observed": "smart_toy  I'm connecting you with a Southwest agent now so a person can take care of this directly. You keep your place in line, and you'll hear from them shortly."
     },
     {
       "task": "Evaluation explains the trade-off",
       "pass": true,
-      "seconds": 2.4,
+      "seconds": 2.5,
       "observed": "evaluation shows trade-offs and the dial"
     }
   ]

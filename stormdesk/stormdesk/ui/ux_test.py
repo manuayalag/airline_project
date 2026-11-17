@@ -25,7 +25,7 @@ from stormdesk import config
 
 PAGES = {"live": "", "airport": "airport", "mci": "mci", "mine": "mine", "decision": "decision", "inbox": "inbox",
          "theory": "theory", "simulator": "simulator", "insights": "insights", "evaluation": "evaluation", "control": "control",
-         "agents": "agents", "assistant": "assistant", "audit": "audit", "run": "run", "users": "users", "guide": "guide"}
+         "workflow": "workflow", "agents": "agents", "assistant": "assistant", "audit": "audit", "run": "run", "users": "users", "guide": "guide"}
 VIEWPORTS = {"desktop": (1440, 900), "laptop": (1280, 720), "tablet": (834, 1112), "phone": (390, 844)}
 MOMENTS = {"first": 0, "decision": 15, "last": 19}       # slider index: Day 1 08:00, Day 2 12:30, Day 2 18:00
 AXE = "https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js"
@@ -313,7 +313,7 @@ def tasks(page: Page, port: int) -> list[dict]:
             ctx, pg = new_user_page(quick)
             skip_tour(pg)
             items = nav_titles(pg)
-            out.append((quick, must_have in items and not any(m in items for m in must_not), items))
+            out.append((quick, any(i.startswith(must_have) for i in items) and not any(m in items for m in must_not), items))
             ctx.close()
         return all(o[1] for o in out), "; ".join(f"{q}: {len(i)} pages" for q, _, i in out)
 
@@ -372,12 +372,50 @@ def tasks(page: Page, port: int) -> list[dict]:
         canvas = page.locator('[data-testid="stDeckGlJsonChart"] canvas').count() > 0
         return has_play and canvas and "26 of 26" in body, "agents drawn over the airport with the 26 messages of the 12:30 cycle and a play control"
 
+    def pick_mode(name):
+        page.get_by_role("radio", name=name).first.click() if page.get_by_role("radio", name=name).count() else page.get_by_text(name, exact=True).first.click()
+        wait_idle(page)
+
+    def t_map_modes():
+        page.goto(f"http://localhost:{port}/airport", wait_until="domcontentloaded")
+        wait_idle(page)
+        jump(page, "Day 2 12:30 · COO decision")
+        pick_mode("Compare")
+        body = page.locator('[data-testid="stMain"]').inner_text()
+        compare = "Two different times on one map" in body
+        pick_mode("Live (now)")
+        body = until(lambda: (lambda b: b if "Live agents" in b else None)(page.locator('[data-testid="stMain"]').inner_text())) or ""
+        live = "Live agents" in body and "Aircraft within 30 NM" in body
+        pick_mode("Replay (storm)")
+        return compare and live, f"Compare labels the two times: {compare}; Live shows real counters and only the live agents: {live}"
+
+    def t_workflow():
+        page.goto(f"http://localhost:{port}/workflow", wait_until="domcontentloaded")
+        wait_idle(page)
+        jump(page, "Day 2 12:30 · COO decision")
+        body = page.locator('[data-testid="stMain"]').inner_text()
+        ok = all(s in body for s in ("1 · Detect", "6 · Decide", "9 · Monitor")) and "RAN" in body
+        return ok, "nine stages from the catalog with this cycle lit"
+
+    def t_approval_banner():
+        ctx, pg = new_user_page("COO")
+        skip_tour(pg)
+        jump(pg, "Day 2 18:00 · Closure risk")
+        body = pg.locator('[data-testid="stMain"]').inner_text()
+        side = pg.locator('[data-testid="stSidebar"]').inner_text()
+        ok = "waiting for you" in body and "new)" in side
+        ctx.close()
+        return ok, f"banner on a normal page: {'waiting for you' in body}; menu badge: {'new)' in side}"
+
     task("Wrong password is refused and pages need a sign-in", t_login_wrong_password)
     task("Each role sees its own menu", t_role_menus)
     task("A role cannot open another role's page by URL", t_forbidden_url)
     task("First sign-in tour has the steps and is remembered", t_tour)
     task("Inbox shows only the signed-in person's requests", t_scoped_inbox)
     task("Agents and their messages appear on the 3D map", t_agents_on_map)
+    task("Airport map switches between Replay, Live and Compare", t_map_modes)
+    task("Workflow page shows the nine stages", t_workflow)
+    task("Approval banner and menu badge appear for the COO", t_approval_banner)
     task("MCI Live shows real aircraft, FAA status and weather", t_mci_live)
     task("Airport 3D shows the ramp and who must decide at 12:20", t_airport_map)
     task("Open the crew scheduling perspective", t_stakeholder)

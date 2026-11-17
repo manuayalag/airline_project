@@ -19,7 +19,7 @@ import streamlit.components.v1 as components
 from stormdesk import config
 from stormdesk.core import store
 from stormdesk.auth import access, store as auth_store
-from stormdesk.ui import auth_ui, graph, onboarding, theme
+from stormdesk.ui import auth_ui, graph, notify, onboarding, theme, workflow_page
 from stormdesk.ui.data import LEVELS, ROLE_TITLES, label, load_run
 
 st.set_page_config(page_title="STORMDESK", page_icon=":material/thunderstorm:", layout="wide")
@@ -154,12 +154,14 @@ def level_bar(level_key: str):
 # ------------------------------------------------------------------------------------------------ pages
 def player(rv, key: str = "play"):
     """Play / speed / restart row shared by the replay pages. Returns (playing, seconds)."""
+    if st.session_state.pop(key + "_stop", False):      # a widget's value can only be set before it is drawn
+        st.session_state[key] = False
     c1, c2, c3 = st.columns([1.1, 1.3, 1], vertical_alignment="bottom")
     playing = c1.toggle("Play the storm", key=key, help="Advances one event every few seconds. Switch off to pause.")
     secs = c2.select_slider("Seconds per event", options=[3, 5, 8, 12], value=5, key=key + "_secs")
     if c3.button("Restart", icon=":material/replay:", width="stretch", key=key + "_restart"):
         st.session_state["_moment"] = 0
-        st.session_state[key] = False
+        st.session_state[key + "_stop"] = True
         st.rerun()
     return playing, secs
 
@@ -170,7 +172,7 @@ def tick(rv, playing: bool, secs: int, key: str = "play") -> None:
     if not playing:
         return
     if st.session_state["_moment"] >= len(rv.events) - 1:
-        st.session_state[key] = False
+        st.session_state[key + "_stop"] = True
         st.rerun()
     time.sleep(secs)
     st.session_state["_moment"] += 1
@@ -625,14 +627,34 @@ def assistant_page():
                       "tools_used": [n for n, _ in turn.tools_used]})
 
 
+def _moment_ctx():
+    """(run view, event) for the moment kept in session state, without drawing the sidebar."""
+    runs = _runs()
+    if runs.empty:
+        return None
+    rv = _load(runs.run_id.iloc[0])
+    i = min(st.session_state.get("_moment", len(rv.events) - 1), len(rv.events) - 1)
+    return rv, rv.events[i]
+
+
+def banner_now():
+    """The approval strip on every page but the Inbox."""
+    user = st.session_state.get("user")
+    ctx = _moment_ctx()
+    if user and ctx and st.session_state.get("_page_key") != "inbox":
+        notify.banner(user, ctx[0], ctx[1], DEADLINES)
+
+
 def guarded(key, fn):
     """Wrap a page so a URL typed by hand is refused when the role does not include it."""
     def page():
         user = auth_ui.require(key)
+        st.session_state["_page_key"] = key
         if key == "guide":
             return onboarding.guide_page(user)
         if key == "users":
             return onboarding.users_page(user)
+        banner_now()
         fn()
     page.__name__ = f"page_{key}"
     return page
@@ -642,15 +664,21 @@ def guide_page_fn():
     pass
 
 
+def workflow_fn():
+    rv, ev = sidebar()
+    if rv is not None:
+        workflow_page.render(rv, ev, label)
+
+
 PAGE_FN = {"live": live_demo, "airport": airport_page, "mci": mci_live_page, "mine": stakeholders_page, "decision": decision_room,
-           "inbox": approval_inbox, "theory": theory_page, "simulator": simulator_page, "insights": insights,
+           "inbox": approval_inbox, "theory": theory_page, "workflow": workflow_fn, "simulator": simulator_page, "insights": insights,
            "evaluation": evaluation_page, "control": control_room, "agents": agent_network, "assistant": assistant_page,
            "audit": audit_page, "run": run_page, "users": guide_page_fn, "guide": guide_page_fn}
-URL = {"live": "live", "airport": "airport", "mci": "mci", "mine": "mine", "decision": "decision", "inbox": "inbox", "theory": "theory",
+URL = {"live": "live", "airport": "airport", "mci": "mci", "mine": "mine", "decision": "decision", "inbox": "inbox", "theory": "theory", "workflow": "workflow",
        "simulator": "simulator", "insights": "insights", "evaluation": "evaluation", "control": "control", "agents": "agents",
        "assistant": "assistant", "audit": "audit", "run": "run", "users": "users", "guide": "guide"}
 ICON = {"live": "play_circle", "airport": "flight_takeoff", "mci": "radar", "mine": "person", "decision": "balance", "inbox": "inbox",
-        "theory": "schema", "simulator": "science", "insights": "insights", "evaluation": "fact_check", "control": "monitor_heart",
+        "theory": "schema", "workflow": "account_tree", "simulator": "science", "insights": "insights", "evaluation": "fact_check", "control": "monitor_heart",
         "agents": "hub", "assistant": "chat", "audit": "receipt_long", "run": "terminal", "users": "manage_accounts", "guide": "help"}
 
 
@@ -663,10 +691,12 @@ if user is None:
 else:
     land = access.landing(user["role"])
     nav: dict[str, list] = {}
+    ctx = _moment_ctx()
+    new_n = notify.toast_if_new(user, *ctx) if ctx else 0
     for key in access.pages_for(user["role"]):
         sec, title, _ = access.PAGES[key]
-        nav.setdefault(sec, []).append(st.Page(guarded(key, PAGE_FN[key]), title=title if key != "mine" or not access.ROLES[user["role"]].all_perspectives
-                                               else "All perspectives", icon=f":material/{ICON[key]}:", url_path=URL[key],
+        nav.setdefault(sec, []).append(st.Page(guarded(key, PAGE_FN[key]), title=(title if key != "mine" or not access.ROLES[user["role"]].all_perspectives else "All perspectives")
+                                               + (f" ({new_n} new)" if key == "inbox" and new_n else ""), icon=f":material/{ICON[key]}:", url_path=URL[key],
                                                default=(key == land)))
     pg = st.navigation({s: nav[s] for s in access.SECTION_ORDER if s in nav})
     auth_ui.user_box(user)

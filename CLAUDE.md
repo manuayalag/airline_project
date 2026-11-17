@@ -41,7 +41,7 @@ python -m stormdesk.safety.audit         # Week 10 audit -> ../SAFETY_AUDIT.md
 python -m stormdesk.geo.build            # OSM snapshot -> data/geo/mci.json (--download refreshes it)
 python -m stormdesk.live.poller          # live MCI recorder -> data/live.db (separate process; --once, --no-llm)
 python -m stormdesk.live.report          # coverage of the live recording
-python -m pytest                         # must stay green (117 passed, 1 skipped)
+python -m pytest                         # must stay green (122 passed, 1 skipped)
 python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (app running; CHROME_PATH = chrome-headless-shell)
 ```
 
@@ -93,3 +93,6 @@ python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (ap
 ## Obsidian vaults
 - **Project brain:** `C:\Users\infor\Desktop\manu\STORMDESK` (entry `Home.md`, in Spanish, folders `01 - Arquitectura` to `06 - Demo y Entregas`): architecture, domains, every decision with date and reason, infra, backlog, demo. Log each session at the end of `Home.md` with `### Actualización YYYY-MM-DD`.
 - **Course vault:** `C:\Users\infor\Desktop\manu\wichita\Fall 2026 Vault`. Project notes live in `07 Projects/` (hub: `STORMDESK.md`). Keep the vault's YAML frontmatter conventions (`type`, `course: ID701`, `status`, `tags`) and flat folders. Update after significant sessions: decisions → `STORMDESK - Decision Log.md`, progress → hub, findings → `STORMDESK - Research & Findings.md`, and link the matching `03 Deliverables/ID701 - Week N` note. Never put the API key in the vault.
+
+## Reports
+- After every significant change, write a dated report in `docs/reports/YYYY-MM-DD_report_<topic>.md` (what changed, evidence, limits, open decisions). Manu's instruction, 2026-11-16. Use the system date; earlier docs dated 2026-11-17 were written a day early.

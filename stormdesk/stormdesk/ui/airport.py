@@ -300,11 +300,36 @@ def area_status(rv, ev, occ, remote) -> dict:
     }
 
 
+def _real_layers() -> tuple[list, str | None, int]:
+    """Real aircraft near MCI from the live recorder, drawn over the replay map (only for the Compare mode)."""
+    try:
+        from stormdesk.live import store as ls
+        from stormdesk.ui import live_mci
+        with ls.connect() as c:
+            if not ls.times(c):
+                return [], None, 0
+            t, rows = ls.picture_at(c, None)
+            rows = [r for r in rows if (r.get("dist_nm") or 99) <= 12]
+            return live_mci.aircraft_layers(rows, {}), t, len(rows)
+    except Exception:
+        return [], None, 0
+
+
 def render(rv, ev) -> None:
     from stormdesk.auth import access
-    from stormdesk.ui import agent_map
+    from stormdesk.ui import agent_map, characters
     role = (st.session_state.get("user") or {}).get("role", "observer")
     simple = st.session_state.get("detail", "Simple") == "Simple"
+    data_mode = st.segmented_control("Data", ["Replay (storm)", "Live (now)", "Compare"], default="Replay (storm)", key="map_data",
+                                     help="Replay: the simulated storm day with the 12 agents. Live: real aircraft right now with the "
+                                          "agents that work on real data. Compare: real aircraft drawn over the replay.") or "Replay (storm)"
+    if data_mode == "Live (now)":
+        from stormdesk.ui import live_mci
+        st.caption("LIVE: real aircraft, FAA, weather and radar around MCI right now. Replay moment and storm do not apply here.")
+        live_mci.render(embedded=True)
+        return
+    chars = st.toggle("Characters", value=False, key="chars_on",
+                      help="Show the agents and people as characters standing in the airport, with a thought bubble and their minds below the map")
     occ, rows, remote = gate_state(rv, ev)
     live.banner(rv, ev, rv.snapshot(ev["event_id"]), compact=True)
     msgs = agent_map.visible_messages(rv.messages[rv.messages.event_id == ev["event_id"]].sort_values("n"), role)
@@ -313,6 +338,8 @@ def render(rv, ev) -> None:
     show_agents, upto, playing = agent_map.controls(len(msgs), ev["event_id"], (c2, c3, c4)) if view == "Airport" else (False, 0, False)
     sel_key = "map_sel"
     selected = st.session_state.get(sel_key)
+    real_n, real_t = 0, None
+    panel_args = None
     left, right = st.columns([1.75, 1])
     with left:
         if view == "Network":
@@ -322,9 +349,17 @@ def render(rv, ev) -> None:
             if show_agents:
                 own = set(access.ROLES[role].agents) - {"*"}
                 keys = {"orchestrator"} | (own if not access.wide(role) else {a.key for a in agent_map.C.AGENTS})
-                layers += agent_map.layers(msgs, upto, keys, all_labels=not simple)
+                al = agent_map.layers(msgs, upto, keys, all_labels=not simple)
+                if chars:
+                    al = [l for l in al if l.id not in characters.SPHERE_LAYERS]
+                    al += characters.layers(msgs, upto, keys, rv, ev, st.session_state.get("char_pick"))
+                    panel_args = (rv, ev, keys, msgs, upto)
+                layers += al
+            if data_mode == "Compare":
+                real_layers, real_t, real_n = _real_layers()
+                layers += real_layers
         state = st.pydeck_chart(_deck(layers, view), height=640, on_select="rerun", selection_mode="single-object",
-                                key=f"deck_{view}_{int(show_agents)}", alt="3D map of Kansas City International with gates, ramp, runways, storm and agents")
+                                key=f"deck_{view}_{int(show_agents)}_{data_mode}", alt="3D map of Kansas City International with gates, ramp, runways, storm and agents")
         try:
             objs = state.selection.objects
             hit = (objs.get("gates") or [None])[0]
@@ -333,11 +368,19 @@ def render(rv, ev) -> None:
                 st.rerun()
         except Exception:
             pass
+        if data_mode == "Compare":
+            html("<div class='foot' style='border-left:3px solid #60A5FA;padding-left:10px'><b>Two different times on one map.</b> "
+                 "Gate columns, storm and agents are the <b>synthetic storm replay</b>. The aircraft shaped like planes within 12 NM "
+                 + (f"are <b>real</b> ({real_n} at {escape(str(real_t)[11:16])} UTC, from ADS-B)." if real_t
+                    else "would be real, but no live recording is available (start LIVE.bat).")
+                 + " They are never the same flights.</div>")
         miles, sentence = storm_report(rv, ev)
         html(f"<div class='foot'>{escape(sentence)} Gates: columns are aircraft, height = passengers booked; yellow boarding, "
              "red held past departure, blue reserve crew. Agent positions are schematic (above the area each serves); the messages "
              "are real data from the run. Map: OpenStreetMap contributors (ODbL), CARTO basemap. Flight-to-gate assignment and "
              "storm position are synthetic; Southwest gates from the Kansas City Star (Oct 2023).</div>")
+        if panel_args:
+            characters.panel(*panel_args)
         if selected:
             o = occ.get(selected)
             body = (f"{escape(o['flight_id'])} to {escape(o['dest'])} at {o['dep_time']}. {o['booked']} booked, {o['connecting']} connecting, "

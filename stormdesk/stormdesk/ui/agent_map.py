@@ -161,6 +161,8 @@ def controls(n: int, event_id: str, cols) -> tuple[bool, int, bool]:
         st.session_state["_msg_event"] = event_id
         st.session_state["msg_idx"] = n
         st.session_state["msg_play"] = False
+    if st.session_state.pop("msg_play_stop", False):      # widget values can only be set before the widget is drawn
+        st.session_state["msg_play"] = False
     if not show or n == 0:
         return show, n, False
     playing = c_play.toggle("Play messages", key="msg_play", help="Reveals one message at a time, with its arc on the map")
@@ -176,7 +178,7 @@ def advance(n: int, playing: bool) -> None:
         if st.session_state["msg_idx"] < n:
             st.session_state["msg_idx"] += 1
         else:
-            st.session_state["msg_play"] = False
+            st.session_state["msg_play_stop"] = True
         st.rerun()
 
 

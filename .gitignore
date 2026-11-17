@@ -39,3 +39,6 @@ desktop.ini
 # Local editor / agent state
 .claude/settings.local.json
 .vscode/
+
+stormdesk/data/streamlit.log
+stormdesk/data/ux_run.log
