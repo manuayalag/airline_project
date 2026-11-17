@@ -179,3 +179,5 @@ Full sweep on the new default page: 60 views, 0 exceptions, 0 overflow, 0 axe vi
 - 2026-11-16 (evening): OpenSky account connected (30 s updates, history works) and FlightAware AeroAPI key connected: MCI schedules with gates, estimates and status now recorded and shown (verified: Southwest departures leave from B60/B62/B64/B66, matching the 2023 gate list). Analyst facts no longer include system events. Recorder restarted with all feeds. Still pending: Anthropic credit.
 
 - 2026-11-16 (night): Manu added 5 USD. Real Claude verified: analyst 0.009 USD/call, ask 0.006-0.008 USD/question. Regulatory watch cost 1.71 USD in one run (too expensive): automatic runs turned off, caps tightened, per-process cap lowered to 2 USD. Spent so far about 1.75 USD of 5.
+
+- 2026-11-17: Regulatory watch moved to Haiku 5.5 + basic web search: 0.046 USD per run (was 1.71 on Opus), on automatically twice a day. Movement detection gained a track rule after validation against OpenSky found only 27% of departures (aircraft left the low box between 30-60 s updates): now 6 of 11 on the same 50-minute sample, 1 extra. Git rule: no Claude attribution in commits or PRs.

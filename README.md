@@ -36,8 +36,8 @@ Next to the synthetic storm, **MCI Live (real data)** shows the real airport now
 their real altitude (ADS-B from adsb.lol and the OpenSky Network), airline arrivals and departures counted from those
 tracks on the real runways, people on board estimated from the aircraft type, FAA status for MCI and Southwest
 stations, METAR/TAF, NWS alerts and NEXRAD radar, FlightAware schedules when a key is set, and Claude explaining what
-changed (Sonnet 5.5), answering questions over the live data and watching official sites for regulator news (Opus 5.5
-with web search limited to FAA, DOT, NTSB, TSA, NWS, the airport and Southwest). A separate recorder writes everything
+changed (Sonnet 5.5), answering questions over the live data and watching official sites for regulator news twice a day (Haiku 5.5
+with web search limited to FAA, DOT, NTSB, TSA, NWS, the airport and Southwest; about 0.05 USD per run). A separate recorder writes everything
 to `data/live.db`, so any recorded period can be replayed.
 
 ```bash

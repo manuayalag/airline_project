@@ -39,7 +39,7 @@ def test_movement_arrival_and_departure_near_the_field():
     near = MCI["lat"] + 0.05                                   # ~3 NM
     arr = row(lat=near, alt_ft=MCI["elev_ft"] + 1200, vrate_fpm=-700, track=180)
     dep = row(lat=near, alt_ft=MCI["elev_ft"] + 1200, vrate_fpm=1800, track=0)
-    far = row(lat=MCI["lat"] + 0.3, alt_ft=MCI["elev_ft"] + 1200, vrate_fpm=-700, track=180)
+    far = row(lat=MCI["lat"] + 0.6, alt_ft=MCI["elev_ft"] + 1200, vrate_fpm=-700, track=180)       # ~36 NM
     assert picture.movement(None, arr) == "arrival"
     assert picture.movement(None, dep) == "departure"
     assert picture.movement(None, far) is None
@@ -128,3 +128,16 @@ def test_analyst_facts_ignore_system_events(tmp_path, monkeypatch):
         store.add_event(c, "2026-11-16T22:00:06+00:00", "weather", "high", "Thunder reported at or near MCI", {}, "metar")
         f = analyst.facts(c, "2026-11-16T22:01:00+00:00")
     assert any("Thunder" in e for e in f["recent_events"]) and not any("skipped" in e for e in f["recent_events"])
+
+
+def test_track_rule_catches_departures_first_seen_high_and_ignores_offset_traffic():
+    away = row(lat=MCI["lat"] + 0.15, alt_ft=MCI["elev_ft"] + 6000, vrate_fpm=2200, track=5)       # 9 NM north, climbing away
+    assert picture.movement(None, away) == "departure"
+    toward = row(lat=MCI["lat"] + 0.2, alt_ft=MCI["elev_ft"] + 5000, vrate_fpm=-1500, track=185)   # 12 NM north, descending in
+    assert picture.movement(None, toward) == "arrival"
+    offset = row(lat=MCI["lat"] + 0.15, lon=MCI["lon"] + 0.35, alt_ft=MCI["elev_ft"] + 6000, vrate_fpm=2200, track=5)
+    assert picture.movement(None, offset) is None                      # climbing, but its track misses MCI by ~15 NM
+    ga = row(callsign="N123AB", type="C172", lat=MCI["lat"] + 0.15, alt_ft=MCI["elev_ft"] + 6000, vrate_fpm=2200, track=5)
+    assert picture.movement(None, ga) is None                          # the track rule is for airline-type flights
+    cruise = row(lat=MCI["lat"] + 0.15, alt_ft=35000, vrate_fpm=0, track=5)
+    assert picture.movement(None, cruise) is None

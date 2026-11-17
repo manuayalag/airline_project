@@ -90,20 +90,45 @@ def phase(r: dict) -> str:
     return "overflight"
 
 
-def movement(prev: dict | None, cur: dict) -> str | None:
-    """'arrival' or 'departure' when this observation crosses into the near-and-low box; None otherwise.
-    The caller de-duplicates per aircraft (one movement per aircraft per 45 minutes)."""
-    if cur["dist_nm"] > NEAR_NM or cur.get("agl_ft") is None:
+INFER_NM, CROSS_NM = 25.0, 4.0     # inferred movements: within 25 NM and a track that lines up with MCI within 4 NM
+DEPART_MAX_AGL, ARRIVE_MAX_AGL = 18000, 10000
+
+
+def track_alignment(r: dict) -> tuple[float, float] | None:
+    """(along, cross) in NM of MCI relative to the aircraft's track: along > 0 means flying toward MCI."""
+    if r.get("track") is None:
         return None
-    low = cur["agl_ft"] < LOW_AGL_FT
-    vr = cur.get("vrate_fpm") or 0
-    if cur["phase"] == "on_ground" and prev is not None and prev.get("phase") in ("arriving", "overflight") \
-            and (prev.get("agl_ft") or 0) > 150:
+    brg = bearing(r["lat"], r["lon"], MCI["lat"], MCI["lon"])
+    d = math.radians((r["track"] - brg + 180) % 360 - 180)
+    return r["dist_nm"] * math.cos(d), abs(r["dist_nm"] * math.sin(d))
+
+
+def movement(prev: dict | None, cur: dict) -> str | None:
+    """'arrival' or 'departure' for an airline-type aircraft. Two rules:
+    1. low pass: near MCI, low and descending or climbing, or reported on the ground after being airborne;
+    2. track: ADS-B updates every 30-60 s and a jet leaves the low box in about a minute, so an aircraft first seen
+       higher up still counts when its track lines up with MCI and it climbs away or descends toward it.
+    The caller de-duplicates per aircraft (one movement per aircraft per 45 minutes)."""
+    agl, vr = cur.get("agl_ft"), cur.get("vrate_fpm") or 0
+    if cur["dist_nm"] > INFER_NM or agl is None:
+        return None
+    if cur["phase"] == "on_ground" and prev is not None and prev.get("phase") in ("arriving", "overflight")             and (prev.get("agl_ft") or 0) > 150:
         return "arrival"
-    if low and vr <= DESCENT_FPM:
-        return "arrival"
-    if low and vr >= CLIMB_FPM:
+    if cur["dist_nm"] <= NEAR_NM and agl < LOW_AGL_FT:
+        if vr <= DESCENT_FPM:
+            return "arrival"
+        if vr >= CLIMB_FPM:
+            return "departure"
+    if not cur.get("airline") or cur["phase"] in ("on_ground", "other_airfield"):
+        return None
+    al = track_alignment(cur)
+    if al is None or al[1] > CROSS_NM:
+        return None
+    along, _ = al
+    if along < 0 and vr >= 500 and agl < DEPART_MAX_AGL:
         return "departure"
+    if along > 0 and vr <= -500 and agl < ARRIVE_MAX_AGL:
+        return "arrival"
     return None
 
 

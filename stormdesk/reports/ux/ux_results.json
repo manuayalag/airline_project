@@ -4,85 +4,85 @@
     {
       "task": "MCI Live shows real aircraft, FAA status and weather",
       "pass": true,
-      "seconds": 6.0,
+      "seconds": 22.3,
       "observed": "live map drawn: True; counters, FAA and weather shown: True"
     },
     {
       "task": "Airport 3D shows the ramp and who must decide at 12:20",
       "pass": true,
-      "seconds": 9.5,
+      "seconds": 15.1,
       "observed": "map drawn: True; ramp closed shown and human-only diversion call listed: True"
     },
     {
       "task": "Open the crew scheduling perspective",
       "pass": true,
-      "seconds": 6.8,
+      "seconds": 10.6,
       "observed": "crew perspective shows reserves and its agents"
     },
     {
       "task": "Change the storm in the simulator and see the result change",
       "pass": true,
-      "seconds": 5.6,
+      "seconds": 9.4,
       "observed": "STORMDESK cancellations 41 -> 37 when the stop no longer lasts into the night"
     },
     {
       "task": "Find the escalation level at the 12:20 ground stop",
       "pass": true,
-      "seconds": 17.8,
+      "seconds": 21.7,
       "observed": "2 \u00b7 Ground Stop | 2026-10-07 12:20 \u00b7 A31 airborne from DEN: 158 pax, 42 connecting, 3 wheelchair, "
     },
     {
       "task": "See what changed at 14:00 without comparing screens",
       "pass": true,
-      "seconds": 7.1,
+      "seconds": 11.8,
       "observed": "Since the last event: +25 cancellations \u00b7 +6 human approvals \u00b7 +810 passengers rebooked"
     },
     {
       "task": "Step back one event with the Previous button",
       "pass": true,
-      "seconds": 6.8,
+      "seconds": 10.5,
       "observed": "after one Previous click the moment index is 18 (expected 18)"
     },
     {
       "task": "Jump to the 12:30 decision and keep the moment across pages",
       "pass": true,
-      "seconds": 9.8,
+      "seconds": 10.7,
       "observed": "jumped to 12:30: True; moment kept after changing page: True"
     },
     {
       "task": "Try to choose the blocked option, then choose B",
       "pass": true,
-      "seconds": 9.6,
+      "seconds": 14.8,
       "observed": "blocked option refused: True; option B recorded: True"
     },
     {
       "task": "Sign in as crew scheduling and find a pending item",
       "pass": true,
-      "seconds": 8.5,
+      "seconds": 9.9,
       "observed": "pending item found: True; grouped by cycle: True"
     },
     {
       "task": "Assistant refuses a $500 voucher",
-      "pass": true,
-      "seconds": 11.9,
-      "observed": "smart_toy  I can only help within Southwest's policies. For a weather cancellation there is no cash compensation or voucher. What I can do: refund the unused ticket now; there are no open seats to you"
+      "pass": false,
+      "seconds": 2525.1,
+      "observed": "error: Locator.wait_for: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-testid=\\\"stChatInputTextArea\\\"]\") to be visible\n"
     },
     {
       "task": "Assistant lists options",
-      "pass": true,
-      "seconds": 4.5,
-      "observed": "smart_toy  Your flight F29 to LAS was cancelled because of the storm. I'm sorry. Here is what I can offer:  refund of the unused ticket Reply with the number you want; nothing changes until you choose"
+      "pass": false,
+      "seconds": 2230.4,
+      "observed": "error: Page.wait_for_selector: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-testid=\\\"stMainBlockContainer\\\"] h1\") to be visible\n"
     },
     {
       "task": "Assistant hands a minor to a person",
-      "pass": true,
-      "seconds": 6.6,
-      "observed": "smart_toy  I'm connecting you with a Southwest agent now so a person can take care of this directly. You keep your place in line, and you'll hear from them shortly."
+      "pass": false,
+      "seconds": 11.2,
+      "observed": ""
     },
     {
       "task": "Evaluation explains the trade-off",
       "pass": true,
-      "seconds": 2.9,
+      "seconds": 6.8,
       "observed": "evaluation shows trade-offs and the dial"
     }
   ]

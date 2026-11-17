@@ -1,6 +1,6 @@
 """Regulatory watch: twice a day, Claude searches official sites for what matters to Southwest at MCI.
 
-Claude Opus 5.5 with the server tools web_search_20260209 and web_fetch_20260209, limited to official domains, so every
+Claude Haiku 5.5 (cheapest; STORMDESK_REGULATORY_MODEL to change) with the basic web search tool, limited to official domains, so every
 item comes with a citation to an FAA, DOT, NTSB, TSA, NWS, airport or Southwest page. Cost: $10 per 1,000 searches
 plus tokens (at most 5 searches and 3 fetches per run). Results are stored in data/live.db (notes, kind "regulatory").
 """
@@ -13,8 +13,8 @@ from datetime import datetime, timedelta
 from stormdesk.live import store
 from stormdesk.llm.provider import PRICES, load_env
 
-MODEL = "claude-opus-5-5"
-EVERY_H = 6
+MODEL = os.environ.get("STORMDESK_REGULATORY_MODEL", "claude-haiku-5-5")   # cheapest; Opus cost 1.71 USD per run
+EVERY_H = 12
 DOMAINS = ["faa.gov", "transportation.gov", "ntsb.gov", "tsa.gov", "weather.gov", "flykc.com", "swamedia.com"]
 PROMPT = """Search the allowed official sites for items published in the last 48 hours that matter to Southwest Airlines'
 operation at Kansas City International (MCI): FAA traffic programs or NOTAM-level changes affecting MCI or Southwest
@@ -49,9 +49,8 @@ def run(c, t: str | None = None) -> dict:
 
     budget().check()
     client = anthropic.Anthropic(max_retries=2, timeout=300)
-    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 4, "allowed_domains": DOMAINS},
-             {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 2, "allowed_domains": DOMAINS,
-              "max_content_tokens": 8000}]               # pages count as input tokens: cap what one fetch can add
+    # Basic web search only (no page fetch, no dynamic filtering): search results are what keeps the run cheap.
+    tools = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4, "allowed_domains": DOMAINS}]
     messages = [{"role": "user", "content": PROMPT}]
     cost, searches, resp = 0.0, 0, None
     tok = {"input": 0, "output": 0, "cache_read": 0, "calls": 0}
