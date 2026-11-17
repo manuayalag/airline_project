@@ -203,7 +203,7 @@ def regulatory_panel(c) -> None:
         if p["citations"]:
             st.caption("Sources: " + " · ".join(f"[{x['title'][:40]}]({x['url']})" for x in p["citations"][:8]))
         st.caption(f"Updated {_age(r['t'])}; searched only: {', '.join(p['domains'])}.")
-    if regulatory.enabled() and st.button("Run the regulatory watch now", icon=":material/policy:"):
+    if regulatory.available() and st.button("Run the regulatory watch now (about 0.5 to 2 USD)", icon=":material/policy:"):
         with st.spinner("Searching FAA, DOT, NTSB, TSA, NWS, the airport and Southwest…"):
             try:
                 regulatory.run(c)

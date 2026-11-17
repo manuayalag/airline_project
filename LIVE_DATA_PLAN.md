@@ -9,8 +9,8 @@ OpenSky account, the FlightAware key and Anthropic credit (section 6), then a mu
 | F2 store and movements | Built (`live/store.py`, `live/picture.py`), unit-tested. Validation against FlightAware actuals pending the key |
 | F3 MCI Live page | Built (`ui/live_mci.py`): 3D aircraft at real altitude, trails, Southwest ring, counters, FAA, weather, radar, replay. Browser task passes; axe only shows the known Streamlit navigation issue |
 | F4 event monitor | Built (`live/events.py`), unit-tested |
-| F5 analyst + ask | Built (`live/analyst.py`). Template mode verified; Claude call returned "credit balance is too low" |
-| F6 regulatory watch | Built (`live/regulatory.py`). Needs credit to run |
+| F5 analyst + ask | Built and **tested with real Claude** (2026-11-16, Manu added 5 USD): Sonnet 5.5 analyst note about 0.009 USD per call, faithfulness check passes once weather is given decoded; ask-the-airport about 0.006 to 0.008 USD per question, answers from tool results |
+| F6 regulatory watch | Built and tested once with Opus 5.5: **cost 1.71 USD for one run** (estimate was 0.1 to 0.3), found one FAA item, hit its search limit, returned no citations. Automatic runs are now OFF by default (`STORMDESK_REGULATORY=on` to enable); fetch capped, effort low, token use recorded. Decision for Manu: switch it to Sonnet 5.5 (about half the price), run it once a day, or keep it as an on-demand button |
 | F7 bridge | Built as a pointer: a real high-severity MCI event shows how the replay handles the same situation (labelled synthetic) |
 | F8 close | Tests 86 passed; 14/14 browser tasks; README, CLAUDE.md, vaults |
 

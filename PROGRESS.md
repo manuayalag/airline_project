@@ -177,3 +177,5 @@ Full sweep on the new default page: 60 views, 0 exceptions, 0 overflow, 0 axe vi
 - Tests: 86 passed, 1 skipped (13 new live tests); 14/14 browser tasks. Claude call returned "credit balance is too low": notes fall back to templates until credit is added.
 - Waiting on Manu: OpenSky account, FlightAware AeroAPI key (recommended for schedules), Anthropic credit; then record several hours and run `python -m stormdesk.live.report` to close F1/F2.
 - 2026-11-16 (evening): OpenSky account connected (30 s updates, history works) and FlightAware AeroAPI key connected: MCI schedules with gates, estimates and status now recorded and shown (verified: Southwest departures leave from B60/B62/B64/B66, matching the 2023 gate list). Analyst facts no longer include system events. Recorder restarted with all feeds. Still pending: Anthropic credit.
+
+- 2026-11-16 (night): Manu added 5 USD. Real Claude verified: analyst 0.009 USD/call, ask 0.006-0.008 USD/question. Regulatory watch cost 1.71 USD in one run (too expensive): automatic runs turned off, caps tightened, per-process cap lowered to 2 USD. Spent so far about 1.75 USD of 5.
