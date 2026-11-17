@@ -182,15 +182,41 @@ def advance(n: int, playing: bool) -> None:
         st.rerun()
 
 
-def panel(msgs, upto: int, role: str) -> None:
+def _detail(m, msgs, rv, open_now: bool) -> None:
+    """What lies behind one message: its full text, the exchange it belongs to and the action (task, numbers, decision)."""
+    steps = rv.steps[rv.steps.n == m.step_n]
+    note = rv.notes[(rv.notes.event_id == m.event_id) & (rv.notes.agent == m.sender)]
+    with st.expander(f"Open message {m.n}: full text, reply and numbers", expanded=open_now):
+        st.markdown(f"**{name(m.sender)} to {name(m.receiver)}** ({m.type}). {m.summary}")
+        same = msgs[(msgs.step_n == m.step_n) & (msgs.n != m.n)]
+        for r in same.itertuples():
+            st.markdown(f"- {'Reply' if r.n > m.n else 'Request'} · **{name(r.sender)} to {name(r.receiver)}** ({r.type}): {r.summary}")
+        if len(steps):
+            s = steps.iloc[0]
+            st.markdown(f"**Action** `{s.task_id}` {s.task} · {s.tier} · {s.status}"
+                        + (f" · approver: {label(s.approver)}" if isinstance(s.approver, str) and s.approver else ""))
+            if isinstance(s.detail, str) and s.detail and s.detail != m.summary:
+                st.markdown(s.detail)
+            if isinstance(s.decision, str) and s.decision:
+                st.markdown(f"**Decision:** {s.decision}")
+            if isinstance(s.numbers, dict) and s.numbers:
+                st.json(s.numbers, expanded=False)
+            if isinstance(s.explanation, str) and s.explanation:
+                st.caption(s.explanation)
+        if len(note):
+            n0 = note.iloc[0]
+            st.caption(f"{name(m.sender)}'s note this cycle ({n0.source}): {n0.headline}")
+
+
+def panel(msgs, upto: int, role: str, rv=None) -> None:
     """The conversation as text, current message highlighted, plus a legend of message types."""
     n = len(msgs)
-    html(f"<div class='sec'>The conversation of this cycle · {upto} of {n} messages</div>")
+    html(f"<div class='sec'>The conversation of this cycle · {upto} of {n} messages, newest first</div>")
     if n == 0:
         html(bz("<div class='card-d'>No messages in this cycle for your role.</div>", "rise"))
         return
     start = max(0, upto - 5)
-    for i in range(start, max(upto, 1) if upto else 0):
+    for i in reversed(range(start, max(upto, 1) if upto else 0)):      # newest on top, like a stack
         m = msgs.iloc[i]
         cur = i == upto - 1
         c = TYPE_COLOR.get(m.type, [148, 163, 184])
@@ -198,6 +224,8 @@ def panel(msgs, upto: int, role: str) -> None:
                 f"<div class='card-d'>{escape(m.summary[:220])}</div>"
                 + (f"<div class='card-d' style='color:#A9B6C9'>{escape(TYPE_MEANING.get(m.type, ''))}</div>" if cur else ""),
                 "rise" if cur else "", f"margin:6px 0;{'' if cur else 'box-shadow:none;background:transparent'}"))
+        if rv is not None:
+            _detail(m, msgs, rv, cur)
     if upto == 0:
         html(bz("<div class='card-d'>Press Play or move the slider to follow the messages one by one.</div>", "rise"))
     with st.expander("What the arcs mean"):

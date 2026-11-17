@@ -122,6 +122,16 @@ def _many(seeds: int, lam: float, closure: str) -> None:
         col.plotly_chart(fig, width="stretch")
 
 
+CASE_VALUES = {"sim_gs": S._m("12:20"), "sim_night": True, "sim_len": 180, "sim_gdp": 47, "sim_light": 2, "sim_llen": 30,
+               "sim_signal": True, "sim_confirm": True}
+NOV13_VALUES = {"sim_gs": S._m("14:00"), "sim_night": False, "sim_len": 270, "sim_gdp": 30, "sim_light": 0, "sim_llen": 30,
+                "sim_signal": False, "sim_confirm": False}
+
+
+def _preset(values: dict) -> None:
+    st.session_state.update(values)
+
+
 def render() -> None:
     st.title("Storm simulator")
     html(bz("<div class='big' style='font-size:1.45rem'>Design a storm and see both control centers handle the same day.</div>"
@@ -138,18 +148,29 @@ def render() -> None:
                                        help="Staged cancels the next 3 h first and waits for confirmation.") or "staged"
         _many(seeds, lam, closure)
         return
+    for k, v in CASE_VALUES.items():
+        st.session_state.setdefault(k, v)
+    b1, b2, b3 = st.columns([1.2, 1, 2.2], vertical_alignment="center")
+    b1.button("Nov 13 ground stop", icon=":material/history:", on_click=_preset, args=(NOV13_VALUES,), width="stretch",
+              help="Loads a scenario inspired by the real nationwide FAA ground stop of 13 November 2026")
+    b2.button("Back to the case", on_click=_preset, args=(CASE_VALUES,), width="stretch")
+    on_nov13 = all(st.session_state.get(k) == v for k, v in NOV13_VALUES.items())
+    if on_nov13:
+        b3.caption("Scenario inspired by the 13 Nov 2026 nationwide FAA ground stop (communications failure, about 4 h 25 min; "
+                   "CNBC, Wikipedia). It is not a reconstruction: synthetic flights, no weather, the control starts the stop at "
+                   "14:00 and lasts 270 min, and nothing is known about Southwest at MCI that day.")
     with st.container(border=True):
         c1, c2, c3, c4 = st.columns(4)
-        gs_start = c1.select_slider("Ground stop starts", options=list(range(S._m("11:00"), S._m("14:00") + 1, 10)), value=S._m("12:20"),
+        gs_start = c1.select_slider("Ground stop starts", options=list(range(S._m("11:00"), S._m("14:00") + 1, 10)), key="sim_gs",
                                     format_func=_hm, help="12:20 in the case.")
-        into_night = c2.toggle("Stop lasts into the night", value=True)
-        gs_len = c2.slider("Otherwise it lasts (min)", 60, 420, 180, 30, disabled=into_night)
-        gdp = c3.slider("FAA inbound delay before the stop (min)", 30, 120, 47, 1, help="Keynote: average 47, potential 90-120.")
-        n_light = c4.slider("Lightning closures of the ramp", 0, 4, 2)
-        light_len = c4.slider("Each lasts (min)", 20, 45, 30, 5)
+        into_night = c2.toggle("Stop lasts into the night", key="sim_night")
+        gs_len = c2.slider("Otherwise it lasts (min)", 60, 420, step=30, key="sim_len", disabled=into_night)
+        gdp = c3.slider("FAA inbound delay before the stop (min)", 30, 120, step=1, key="sim_gdp", help="Keynote: average 47, potential 90-120.")
+        n_light = c4.slider("Lightning closures of the ramp", 0, 4, key="sim_light")
+        light_len = c4.slider("Each lasts (min)", 20, 45, step=5, key="sim_llen")
         d1, d2, d3, d4 = st.columns(4)
-        signal = d1.toggle("'Extension likely' update arrives", value=True)
-        confirm = d2.toggle("A second update confirms it", value=True)
+        signal = d1.toggle("'Extension likely' update arrives", key="sim_signal")
+        confirm = d2.toggle("A second update confirms it", key="sim_confirm")
         lam = d3.slider("Risk dial λ", 0.0, 1.6, lam_default, 0.2, help="Higher: cancel risky flights sooner.")
         closure = d4.segmented_control("Closure plan", ["staged", "full"], default="staged") or "staged"
     st.caption(f"Ground stop at {_hm(gs_start)}. " + ("False alarm: the update says the stop will extend but it ends. "

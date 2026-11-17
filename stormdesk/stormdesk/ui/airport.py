@@ -51,6 +51,9 @@ def geo() -> dict:
         x["polygon"] = ribbon(x["path"], 18, lat0)
     for j in g["jet_bridges"]:
         j["polygon"] = ribbon(j["path"], 4, lat0)
+    for group in ("runways", "taxiways", "jet_bridges"):          # 6 decimals = 11 cm; the map payload shrinks by about half
+        for x in g[group]:
+            x["polygon"] = [[round(c, 6) for c in pt] for pt in x["polygon"]]
     return g
 
 
@@ -398,7 +401,7 @@ def render(rv, ev) -> None:
         stat = area_status(rv, ev, occ, remote)
         held = sum(1 for o in occ.values() if o["state"] == "held")
         if show_agents and view == "Airport":
-            agent_map.panel(msgs, upto, role)
+            agent_map.panel(msgs, upto, role, rv)
         else:
             html(tiles([tile(len(occ), "Aircraft at gates", 1), tile(held, "Held past departure", 2, tone="bad" if held else ""),
                         tile(remote, "Waiting for a gate", 3)], 3))

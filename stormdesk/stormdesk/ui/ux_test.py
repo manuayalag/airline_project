@@ -367,7 +367,7 @@ def tasks(page: Page, port: int) -> list[dict]:
         page.goto(f"http://localhost:{port}/airport", wait_until="domcontentloaded")
         wait_idle(page)
         jump(page, "Day 2 12:30 · COO decision")
-        body = until(lambda: (lambda b: b if "conversation of this cycle" in b else None)(page.locator('[data-testid="stMain"]').inner_text())) or ""
+        body = until(lambda: (lambda b: b if "26 of 26" in b else None)(page.locator('[data-testid="stMain"]').inner_text())) or ""
         has_play = page.get_by_text("Play messages").count() > 0
         canvas = page.locator('[data-testid="stDeckGlJsonChart"] canvas').count() > 0
         return has_play and canvas and "26 of 26" in body, "agents drawn over the airport with the 26 messages of the 12:30 cycle and a play control"
