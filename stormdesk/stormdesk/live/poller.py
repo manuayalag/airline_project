@@ -24,6 +24,7 @@ from stormdesk.llm.provider import load_env
 INTERVALS = {"adsblol": 60, "opensky": 240, "opensky_auth": 30, "faa_nas": 120, "metar": 600, "taf": 1800, "nws": 300,
              "aeroapi": 900, "analyst_heartbeat": 1800}
 DEDUP_MIN = 45
+RETRY_S = 60                 # retry a failed source after one minute instead of waiting its full interval
 
 
 class Poller:
@@ -91,6 +92,7 @@ class Poller:
         r = fetch()
         store.log_poll(c, t, r, len(r.data) if r.ok and isinstance(r.data, list) else None, keep_raw=(name != "faa_nas"))
         if not r.ok:
+            self.next_at[name] = time.time() + RETRY_S          # a network blip should not cost a whole interval
             return
         store.save_status(c, t, name, r.data)
         if detect:
@@ -124,6 +126,9 @@ class Poller:
             store.log_poll(c, t, r, len(r.data) if r.ok else None)
             if r.ok:
                 store.save_status(c, t, f"aeroapi_{kind}", r.data)
+            else:
+                self.next_at["aeroapi"] = time.time() + RETRY_S
+                return
 
     # -------------------------------------------------------------------------------------------- Claude
     def claude(self, c, t: str) -> None:

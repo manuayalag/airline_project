@@ -141,3 +141,15 @@ def test_track_rule_catches_departures_first_seen_high_and_ignores_offset_traffi
     assert picture.movement(None, ga) is None                          # the track rule is for airline-type flights
     cruise = row(lat=MCI["lat"] + 0.15, alt_ft=35000, vrate_fpm=0, track=5)
     assert picture.movement(None, cruise) is None
+
+
+def test_failed_source_is_retried_after_a_minute(tmp_path, monkeypatch):
+    import time
+    from stormdesk.live import poller
+    monkeypatch.setenv("STORMDESK_LIVE_DB", str(tmp_path / "live.db"))
+    p = poller.Poller(use_llm=False)
+    bad = lambda: feeds.FeedResult("metar", False, error="URLError: getaddrinfo failed")
+    with store.connect() as c:
+        p.status(c, store.now(), "metar", bad, force=True)
+    wait = p.next_at["metar"] - time.time()
+    assert 0 < wait <= poller.RETRY_S + 1                          # not the 10-minute METAR interval
