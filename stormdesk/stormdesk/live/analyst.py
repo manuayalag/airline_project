@@ -96,7 +96,7 @@ def facts(c, at: str | None = None) -> dict:
     _, tf = store.latest_status(c, "taf", at)
     _, alerts = store.latest_status(c, "nws", at)
     flags = events.metar_flags(met[0] if met else None)
-    recent = [dict(r) for r in c.execute("select t, kind, severity, summary from events where t<=? order by t desc limit 6", (at,))]
+    recent = [dict(r) for r in c.execute("select t, kind, severity, summary from events where t<=? and kind!='system' order by t desc limit 6", (at,))]
     return {
         "time": local(at),
         "aircraft_near_mci": s,

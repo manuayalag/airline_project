@@ -117,3 +117,14 @@ def test_free_form_notices_are_not_events_at_other_stations():
     assert events.nas([], [{"airportId": "LAS", "freeForm": {"text": "GA parking PPR"}}]) == []
     mci = events.nas([], [{"airportId": "MCI", "freeForm": {"text": "notice"}}])
     assert mci and mci[0]["severity"] == "info"
+
+
+def test_analyst_facts_ignore_system_events(tmp_path, monkeypatch):
+    monkeypatch.setenv("STORMDESK_LIVE_DB", str(tmp_path / "live.db"))
+    from stormdesk.live import analyst
+    with store.connect() as c:
+        store.save_aircraft(c, "2026-11-16T22:00:00+00:00", [row()])
+        store.add_event(c, "2026-11-16T22:00:05+00:00", "system", "info", "Regulatory watch skipped: credit", {}, "regulatory")
+        store.add_event(c, "2026-11-16T22:00:06+00:00", "weather", "high", "Thunder reported at or near MCI", {}, "metar")
+        f = analyst.facts(c, "2026-11-16T22:01:00+00:00")
+    assert any("Thunder" in e for e in f["recent_events"]) and not any("skipped" in e for e in f["recent_events"])

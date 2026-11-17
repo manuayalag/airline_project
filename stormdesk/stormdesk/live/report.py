@@ -33,6 +33,35 @@ def main() -> None:
         notes = c.execute("select kind, model, count(*) n, round(sum(cost_usd), 4) usd from notes group by kind, model").fetchall()
         for r in notes:
             print(f"Notes: {r['kind']} by {r['model']}: {r['n']}, {r['usd']} USD")
+        validate(c, first, last)
+
+
+def validate(c, first: str, last: str) -> None:
+    """Compare our airline movements with OpenSky's arrival/departure lists for the same window (needs the free
+    account; OpenSky publishes these lists after the day is processed, so run it the next day)."""
+    import json
+    from datetime import datetime
+
+    from stormdesk.live import feeds
+    tok = feeds.OpenSkyToken()
+    if not tok.configured:
+        print("Validation: needs OPENSKY_CLIENT_ID / OPENSKY_CLIENT_SECRET in stormdesk/.env")
+        return
+    b, e = int(datetime.fromisoformat(first).timestamp()), int(datetime.fromisoformat(last).timestamp())
+    print("Validation against OpenSky (same window):")
+    for kind, ours_kind in (("arrival", "arrival"), ("departure", "departure")):
+        status, text = feeds._get(f"https://opensky-network.org/api/flights/{kind}?airport=KMCI&begin={b}&end={e}", tok.header(), 60)
+        if status != 200:
+            print(f"  {kind}: OpenSky has no list for this window yet (HTTP {status}); try again tomorrow")
+            continue
+        theirs = {(f.get("callsign") or "").strip() for f in json.loads(text) if (f.get("callsign") or "").strip()}
+        ours = {r["callsign"] for r in c.execute("select callsign from movements where kind=? and t>=? and t<=? and carrier is not null",
+                                                   (ours_kind, first, last)) if r["callsign"]}
+        theirs_airline = {x for x in theirs if x[:3].isalpha() and x[3:4].isdigit()}
+        both = ours & theirs_airline
+        recall = len(both) / len(theirs_airline) if theirs_airline else float("nan")
+        print(f"  {kind}s: OpenSky {len(theirs_airline)} airline flights, ours {len(ours)}, matched {len(both)} "
+              f"(we caught {recall:.0%} of OpenSky's list)")
 
 
 if __name__ == "__main__":
