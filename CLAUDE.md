@@ -41,7 +41,7 @@ python -m stormdesk.safety.audit         # Week 10 audit -> ../SAFETY_AUDIT.md
 python -m stormdesk.geo.build            # OSM snapshot -> data/geo/mci.json (--download refreshes it)
 python -m stormdesk.live.poller          # live MCI recorder -> data/live.db (separate process; --once, --no-llm)
 python -m stormdesk.live.report          # coverage of the live recording
-python -m pytest                         # must stay green (86 passed, 1 skipped)
+python -m pytest                         # must stay green (117 passed, 1 skipped)
 python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (app running; CHROME_PATH = chrome-headless-shell)
 ```
 
@@ -52,8 +52,17 @@ python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (ap
 - A new agent needs: catalog entry, tasks, approver roles, and an adopt-or-drop test (plan §4.1).
 - Human decisions in scenario runs are simulated and must be labelled so.
 
+## Users, roles and access (`stormdesk/stormdesk/auth/`, `ui/auth_ui.py`, `ui/onboarding.py`)
+- **`auth/access.py` is the single table** of roles, pages, areas, agents, approvals and money access. Menu, page guard, Inbox, map and tests all read it. A new page needs an entry in `PAGES` and in the roles that may open it; a new role needs pages, a perspective, approvals, agents, areas and a three-line mission.
+- Hide, do not grey out. Scoped roles see only their own approvals and the messages touching their own agents or people (the Orchestrator touches every message, so it never counts as "theirs").
+- Accounts and sessions: `auth/store.py` (SQLite `data/users.db`, git-ignored). scrypt hashes, five-attempt lockout, never reveal whether a username exists, cannot remove the last administrator. Never write a password into code, docs, fixtures or vaults; demo passwords come from env (`STORMDESK_DEMO_PASSWORD`, `STORMDESK_ADMIN_PASSWORD`) and the admin password file is git-ignored.
+- Every page function is wrapped by `guarded()` in `app.py`; typing a forbidden URL shows "Your role does not include this page".
+- The home page is served at `/`, not `/live`. Streamlit widget state is lost on each new page load, so a new `goto` resets Detail to Simple.
+- First sign-in shows the tour once per user (`onboarded` flag); tests that need it again call `store.mark_onboarded(user, False)`.
+- Agents on the map: `ui/agent_map.py`. Positions are schematic and labelled so; messages are real. `tests/test_agent_map.py` pins the design rules (hub and spoke, only the Orchestrator asks people, people answer to the gate).
+
 ## UI (Streamlit, `stormdesk/stormdesk/ui/`)
-- 15 pages in 4 sections (Watch, Decide, Understand, Operate) wired in `app.py`; each big page is its own module (`live.py`, `airport.py`, `stakeholders.py`, `theory.py`, `simulator.py`).
+- 17 pages in 6 sections (Watch, Decide, Understand, Operate, Admin, Help); a role sees only its own (Watch, Decide, Understand, Operate) wired in `app.py`; each big page is its own module (`live.py`, `airport.py`, `stakeholders.py`, `theory.py`, `simulator.py`).
 - **One dark theme for the whole app:** tokens, components (`bz` double-bezel card, `tile`, `chip`), motion and the Plotly template live in `theme.py`; Streamlit colours in `.streamlit/config.toml`. Do not add page-level light styles.
 - Accent emerald for interface; status colours (ok / warn / bad / info) only for state and always with a text label; chart series STORMDESK = blue, reactive NOC = orange (validated dataviz order).
 - Motion must explain a change (new event, number moving, flight flipping) and stop under `prefers-reduced-motion`.

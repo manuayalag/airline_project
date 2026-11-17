@@ -90,3 +90,21 @@ The analysis pages answered *how good is the plan*; the user needed to *watch th
 - deck.gl `PathLayer` draws runways and taxiways hundreds of pixels wide in headless Chrome. Lines are now drawn as polygons of the real width (`ribbon()` in `ui/airport.py`), which renders the same everywhere.
 - With navigation sections the "Jump to a key moment" selector sits near the bottom edge and its virtualized list hides later options; the test now types to filter, as a person would.
 - Tasks depended on the moment left by the previous task (session state is shared across pages); each task now sets its own moment.
+
+## 9. Round four (2026-11-17): sign-in, roles, agents on the map, onboarding
+| Measure | Result |
+|---|---|
+| Views tested | 102 (17 pages as the administrator; 3 storm moments on desktop; laptop, tablet and phone) |
+| App exceptions | 6 found, all one bug (below), fixed; 0 after |
+| Horizontal overflow | 0 |
+| Median page load | 3.4 s |
+| User tasks (real browser) | 20 / 20 (7 new: wrong password refused, each role sees its own menu, forbidden URLs refused, first-sign-in tour remembered, Inbox shows only your requests, agents and messages on the map) |
+| axe, real violations | 3 found, fixed, rechecked: 0. Only the known Streamlit navigation `list` / `listitem` remains |
+| UI smoke tests | 4 (sign-in wall, Live Demo, key moment, scoped role lands on My view) |
+
+**Found by the tests in this round**
+- **Users and roles crashed for accounts that had never signed in** (`NaN` is truthy: "Invalid value NaN"). Fixed with `pd.notna`.
+- **Past message cards on the map had opacity .6**, which broke the contrast of their type chips (3.3:1 and 4.1:1). Fixed by removing the dimming.
+- **A scoped role saw every message**: the Orchestrator took part in all of them and was counted as the role's own agent, so Crew scheduling saw 21 of 21 messages. Now the Orchestrator never counts as "yours"; a test pins it across the whole run.
+- The `Next` button of the tour has the same name as the sidebar's `Next`; the tests scope to the dialog. In `AppTest`, `st.context.cookies` returns a non-string when there is no cookie, so the session lookup now ignores anything that is not a string.
+- Information density, measured: see `UX_INFORMATION_ARCHITECTURE.md` (Live Demo 630 words in Full, 411 in Simple).

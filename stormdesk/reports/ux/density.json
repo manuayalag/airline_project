@@ -1,0 +1,290 @@
+{
+ "Full|live": {
+  "words": 630,
+  "cards": 20,
+  "tables": 0,
+  "charts": 0,
+  "maps": 0,
+  "controls": 4,
+  "height": 1925
+ },
+ "Full|airport": {
+  "words": 437,
+  "cards": 14,
+  "tables": 0,
+  "charts": 0,
+  "maps": 1,
+  "controls": 16,
+  "height": 2702
+ },
+ "Full|mci": {
+  "words": 817,
+  "cards": 10,
+  "tables": 6,
+  "charts": 0,
+  "maps": 1,
+  "controls": 25,
+  "height": 3403
+ },
+ "Full|mine": {
+  "words": 351,
+  "cards": 9,
+  "tables": 2,
+  "charts": 0,
+  "maps": 0,
+  "controls": 12,
+  "height": 1362
+ },
+ "Full|decision": {
+  "words": 163,
+  "cards": 0,
+  "tables": 0,
+  "charts": 2,
+  "maps": 0,
+  "controls": 17,
+  "height": 1412
+ },
+ "Full|inbox": {
+  "words": 430,
+  "cards": 0,
+  "tables": 0,
+  "charts": 2,
+  "maps": 0,
+  "controls": 10,
+  "height": 2226
+ },
+ "Full|theory": {
+  "words": 241,
+  "cards": 39,
+  "tables": 0,
+  "charts": 8,
+  "maps": 0,
+  "controls": 32,
+  "height": 1204
+ },
+ "Full|simulator": {
+  "words": 302,
+  "cards": 15,
+  "tables": 0,
+  "charts": 4,
+  "maps": 0,
+  "controls": 32,
+  "height": 2008
+ },
+ "Full|insights": {
+  "words": 173,
+  "cards": 0,
+  "tables": 2,
+  "charts": 10,
+  "maps": 0,
+  "controls": 45,
+  "height": 1940
+ },
+ "Full|evaluation": {
+  "words": 191,
+  "cards": 0,
+  "tables": 2,
+  "charts": 4,
+  "maps": 0,
+  "controls": 20,
+  "height": 1713
+ },
+ "Full|control": {
+  "words": 249,
+  "cards": 0,
+  "tables": 4,
+  "charts": 0,
+  "maps": 0,
+  "controls": 10,
+  "height": 1734
+ },
+ "Full|agents": {
+  "words": 673,
+  "cards": 0,
+  "tables": 0,
+  "charts": 4,
+  "maps": 0,
+  "controls": 16,
+  "height": 2964
+ },
+ "Full|audit": {
+  "words": 49,
+  "cards": 0,
+  "tables": 2,
+  "charts": 0,
+  "maps": 0,
+  "controls": 4,
+  "height": 1001
+ },
+ "Full|run": {
+  "words": 34,
+  "cards": 0,
+  "tables": 2,
+  "charts": 0,
+  "maps": 0,
+  "controls": 7,
+  "height": 900
+ },
+ "Full|users": {
+  "words": 108,
+  "cards": 0,
+  "tables": 0,
+  "charts": 0,
+  "maps": 0,
+  "controls": 1,
+  "height": 964
+ },
+ "Full|guide": {
+  "words": 60,
+  "cards": 35,
+  "tables": 0,
+  "charts": 0,
+  "maps": 0,
+  "controls": 1,
+  "height": 900
+ },
+ "Simple|live": {
+  "words": 411,
+  "cards": 15,
+  "tables": 0,
+  "charts": 0,
+  "maps": 0,
+  "controls": 4,
+  "height": 1668
+ },
+ "Simple|airport": {
+  "words": 438,
+  "cards": 13,
+  "tables": 0,
+  "charts": 0,
+  "maps": 1,
+  "controls": 16,
+  "height": 2644
+ },
+ "Simple|mci": {
+  "words": 817,
+  "cards": 10,
+  "tables": 6,
+  "charts": 0,
+  "maps": 1,
+  "controls": 25,
+  "height": 3403
+ },
+ "Simple|mine": {
+  "words": 351,
+  "cards": 9,
+  "tables": 2,
+  "charts": 0,
+  "maps": 0,
+  "controls": 12,
+  "height": 1362
+ },
+ "Simple|decision": {
+  "words": 163,
+  "cards": 0,
+  "tables": 0,
+  "charts": 2,
+  "maps": 0,
+  "controls": 17,
+  "height": 1412
+ },
+ "Simple|inbox": {
+  "words": 430,
+  "cards": 0,
+  "tables": 0,
+  "charts": 2,
+  "maps": 0,
+  "controls": 10,
+  "height": 2226
+ },
+ "Simple|theory": {
+  "words": 241,
+  "cards": 39,
+  "tables": 0,
+  "charts": 8,
+  "maps": 0,
+  "controls": 32,
+  "height": 1204
+ },
+ "Simple|simulator": {
+  "words": 302,
+  "cards": 15,
+  "tables": 0,
+  "charts": 4,
+  "maps": 0,
+  "controls": 32,
+  "height": 2008
+ },
+ "Simple|insights": {
+  "words": 173,
+  "cards": 0,
+  "tables": 2,
+  "charts": 10,
+  "maps": 0,
+  "controls": 45,
+  "height": 1940
+ },
+ "Simple|evaluation": {
+  "words": 191,
+  "cards": 0,
+  "tables": 2,
+  "charts": 4,
+  "maps": 0,
+  "controls": 20,
+  "height": 1713
+ },
+ "Simple|control": {
+  "words": 249,
+  "cards": 0,
+  "tables": 4,
+  "charts": 0,
+  "maps": 0,
+  "controls": 10,
+  "height": 1734
+ },
+ "Simple|agents": {
+  "words": 673,
+  "cards": 0,
+  "tables": 0,
+  "charts": 4,
+  "maps": 0,
+  "controls": 16,
+  "height": 2964
+ },
+ "Simple|audit": {
+  "words": 49,
+  "cards": 0,
+  "tables": 2,
+  "charts": 0,
+  "maps": 0,
+  "controls": 4,
+  "height": 1001
+ },
+ "Simple|run": {
+  "words": 34,
+  "cards": 0,
+  "tables": 2,
+  "charts": 0,
+  "maps": 0,
+  "controls": 7,
+  "height": 900
+ },
+ "Simple|users": {
+  "words": 108,
+  "cards": 0,
+  "tables": 0,
+  "charts": 0,
+  "maps": 0,
+  "controls": 1,
+  "height": 964
+ },
+ "Simple|guide": {
+  "words": 60,
+  "cards": 35,
+  "tables": 0,
+  "charts": 0,
+  "maps": 0,
+  "controls": 1,
+  "height": 900
+ }
+}

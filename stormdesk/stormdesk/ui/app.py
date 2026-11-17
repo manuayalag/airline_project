@@ -18,7 +18,8 @@ import streamlit.components.v1 as components
 
 from stormdesk import config
 from stormdesk.core import store
-from stormdesk.ui import graph, theme
+from stormdesk.auth import access, store as auth_store
+from stormdesk.ui import auth_ui, graph, onboarding, theme
 from stormdesk.ui.data import LEVELS, ROLE_TITLES, label, load_run
 
 st.set_page_config(page_title="STORMDESK", page_icon=":material/thunderstorm:", layout="wide")
@@ -97,7 +98,11 @@ def sidebar():
     if runs.empty:
         st.sidebar.warning("No runs yet. Open “Run the system”.")
         return None, None
-    rid = st.sidebar.selectbox("Run", runs.run_id, format_func=lambda r: f"{r}  ({runs.set_index('run_id').loc[r, 'mode']})")
+    me = st.session_state.get("user") or {}
+    if me.get("role") == "admin":
+        rid = st.sidebar.selectbox("Run", runs.run_id, format_func=lambda r: f"{r}  ({runs.set_index('run_id').loc[r, 'mode']})")
+    else:
+        rid = runs.run_id.iloc[0]                       # everyone else always sees the latest run
     rv = _load(rid)
     evs = rv.events
     ids = [e["event_id"] for e in evs]
@@ -124,6 +129,8 @@ def sidebar():
               help="Previous event")
     b2.button("Next ▶", on_click=_step, args=(1,), disabled=st.session_state["_moment"] == len(evs) - 1, width="stretch",
               help="Next event")
+    st.sidebar.segmented_control("Detail", ["Simple", "Full"], default="Simple", key="detail",
+                                 help="Simple shows what needs attention; Full shows everything")
     st.session_state["moment"] = st.session_state["_moment"]   # widgets do not survive a page change; restore it
     idx = st.sidebar.select_slider("Moment", options=list(range(len(evs))), key="moment", on_change=_slide,
                                    format_func=lambda i: f"{'Day 1' if evs[i]['time'][:10] == config.DAY1.isoformat() else 'Day 2'} {evs[i]['time'][11:16]}")
@@ -400,15 +407,23 @@ def approval_inbox():
         return
     st.title("Approval Inbox")
     steps = rv.until(ev["event_id"], rv.steps)
+    me = st.session_state["user"]["role"]
     t2 = steps[steps.tier.isin(["T2", "T3"])].copy()
+    t2 = t2[t2.approver.map(lambda a: access.owns_approval(me, a))]           # only the requests that are yours
     roles = sorted(t2.approver.dropna().unique(), key=lambda r: -int((t2.approver == r).sum()))
-    load = t2.approver.value_counts().rename_axis("role").reset_index(name="requests")
-    load["who"] = load.role.map(lambda r: ROLE_TITLES.get(r, r))
-    st.plotly_chart(px.bar(load, x="requests", y="who", orientation="h", height=320, color_discrete_sequence=[HUMAN],
-                           labels={"who": ""}, title="Approval load so far"), width="stretch")
+    if not roles:
+        st.info("Nothing is waiting for you at this moment. Move the moment forward or use Jump in the sidebar.")
+        return
+    if access.wide(me):                                                       # only wide roles see everyone's load
+        load = t2.approver.value_counts().rename_axis("role").reset_index(name="requests")
+        load["who"] = load.role.map(lambda r: ROLE_TITLES.get(r, r))
+        st.plotly_chart(px.bar(load, x="requests", y="who", orientation="h", height=320, color_discrete_sequence=[HUMAN],
+                               labels={"who": ""}, title="Approval load so far"), width="stretch")
+    if me == "observer":
+        st.caption("Read only: the Observer cannot approve anything.")
     how_to_read("**T2** = an agent prepared the action and this person must approve it before it runs. **T3** = only a "
                 "person can decide; the AI has no tool for it. Approvals in stored runs are simulated.")
-    role = st.selectbox("Sign in as", roles, format_func=lambda r: ROLE_TITLES.get(r, r))
+    role = roles[0] if len(roles) == 1 else st.selectbox("Showing requests for", roles, format_func=lambda r: ROLE_TITLES.get(r, r))
     mine = t2[t2.approver == role].iloc[::-1]
     batches = mine.groupby("event_id", sort=False)
     st.caption(f"{len(mine)} requests for {ROLE_TITLES.get(role, role)} up to {ev['time'][11:16]}, in {batches.ngroups} "
@@ -610,21 +625,50 @@ def assistant_page():
                       "tools_used": [n for n, _ in turn.tools_used]})
 
 
-pg = st.navigation({
-    "Watch": [st.Page(live_demo, title="Live Demo", icon=":material/play_circle:", default=True),
-              st.Page(airport_page, title="Airport 3D", icon=":material/flight_takeoff:", url_path="airport"),
-              st.Page(mci_live_page, title="MCI Live (real data)", icon=":material/radar:", url_path="mci")],
-    "Decide": [st.Page(stakeholders_page, title="Stakeholders", icon=":material/groups:", url_path="stakeholders"),
-               st.Page(decision_room, title="Decision Room", icon=":material/balance:", url_path="decision"),
-               st.Page(approval_inbox, title="Approval Inbox", icon=":material/inbox:", url_path="inbox")],
-    "Understand": [st.Page(theory_page, title="How it thinks", icon=":material/schema:", url_path="theory"),
-                   st.Page(simulator_page, title="Simulator", icon=":material/science:", url_path="simulator"),
-                   st.Page(insights, title="Insights", icon=":material/insights:", url_path="insights"),
-                   st.Page(evaluation_page, title="Evaluation", icon=":material/fact_check:", url_path="evaluation")],
-    "Operate": [st.Page(control_room, title="Control Room", icon=":material/monitor_heart:", url_path="control"),
-                st.Page(agent_network, title="Agent Network", icon=":material/hub:", url_path="agents"),
-                st.Page(assistant_page, title="Passenger Assistant", icon=":material/chat:", url_path="assistant"),
-                st.Page(audit_page, title="Audit", icon=":material/receipt_long:", url_path="audit"),
-                st.Page(run_page, title="Run the system", icon=":material/terminal:", url_path="run")],
-})
+def guarded(key, fn):
+    """Wrap a page so a URL typed by hand is refused when the role does not include it."""
+    def page():
+        user = auth_ui.require(key)
+        if key == "guide":
+            return onboarding.guide_page(user)
+        if key == "users":
+            return onboarding.users_page(user)
+        fn()
+    page.__name__ = f"page_{key}"
+    return page
+
+
+def guide_page_fn():
+    pass
+
+
+PAGE_FN = {"live": live_demo, "airport": airport_page, "mci": mci_live_page, "mine": stakeholders_page, "decision": decision_room,
+           "inbox": approval_inbox, "theory": theory_page, "simulator": simulator_page, "insights": insights,
+           "evaluation": evaluation_page, "control": control_room, "agents": agent_network, "assistant": assistant_page,
+           "audit": audit_page, "run": run_page, "users": guide_page_fn, "guide": guide_page_fn}
+URL = {"live": "live", "airport": "airport", "mci": "mci", "mine": "mine", "decision": "decision", "inbox": "inbox", "theory": "theory",
+       "simulator": "simulator", "insights": "insights", "evaluation": "evaluation", "control": "control", "agents": "agents",
+       "assistant": "assistant", "audit": "audit", "run": "run", "users": "users", "guide": "guide"}
+ICON = {"live": "play_circle", "airport": "flight_takeoff", "mci": "radar", "mine": "person", "decision": "balance", "inbox": "inbox",
+        "theory": "schema", "simulator": "science", "insights": "insights", "evaluation": "fact_check", "control": "monitor_heart",
+        "agents": "hub", "assistant": "chat", "audit": "receipt_long", "run": "terminal", "users": "manage_accounts", "guide": "help"}
+
+
+auth_store.seed_demo()
+auth_ui.pending_cookie()
+user = auth_ui.current_user()
+if user is None:
+    pg = st.navigation([st.Page(auth_ui.login_page, title="Sign in", icon=":material/login:", url_path="login", default=True)],
+                       position="hidden")
+else:
+    land = access.landing(user["role"])
+    nav: dict[str, list] = {}
+    for key in access.pages_for(user["role"]):
+        sec, title, _ = access.PAGES[key]
+        nav.setdefault(sec, []).append(st.Page(guarded(key, PAGE_FN[key]), title=title if key != "mine" or not access.ROLES[user["role"]].all_perspectives
+                                               else "All perspectives", icon=f":material/{ICON[key]}:", url_path=URL[key],
+                                               default=(key == land)))
+    pg = st.navigation({s: nav[s] for s in access.SECTION_ORDER if s in nav})
+    auth_ui.user_box(user)
+    onboarding.maybe_show(user)
 pg.run()

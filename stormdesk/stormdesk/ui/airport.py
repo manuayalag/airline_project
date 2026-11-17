@@ -301,16 +301,30 @@ def area_status(rv, ev, occ, remote) -> dict:
 
 
 def render(rv, ev) -> None:
+    from stormdesk.auth import access
+    from stormdesk.ui import agent_map
+    role = (st.session_state.get("user") or {}).get("role", "observer")
+    simple = st.session_state.get("detail", "Simple") == "Simple"
     occ, rows, remote = gate_state(rv, ev)
     live.banner(rv, ev, rv.snapshot(ev["event_id"]), compact=True)
-    view = st.segmented_control("View", ["Airport", "Network"], default="Airport", key="map_view", label_visibility="collapsed")
+    msgs = agent_map.visible_messages(rv.messages[rv.messages.event_id == ev["event_id"]].sort_values("n"), role)
+    c1, c2, c3, c4 = st.columns([1.5, 0.9, 1.3, 2.6], vertical_alignment="bottom")
+    view = c1.segmented_control("View", ["Airport", "Network"], default="Airport", key="map_view", label_visibility="collapsed") or "Airport"
+    show_agents, upto, playing = agent_map.controls(len(msgs), ev["event_id"], (c2, c3, c4)) if view == "Airport" else (False, 0, False)
     sel_key = "map_sel"
     selected = st.session_state.get(sel_key)
     left, right = st.columns([1.75, 1])
     with left:
-        layers = _airport_layers(rv, ev, occ, selected) if view != "Network" else _network_layers(rv, ev)
-        state = st.pydeck_chart(_deck(layers, view or "Airport"), height=640, on_select="rerun", selection_mode="single-object",
-                                key=f"deck_{view}", alt="3D map of Kansas City International with gates, ramp, runways and storm")
+        if view == "Network":
+            layers = _network_layers(rv, ev)
+        else:
+            layers = _airport_layers(rv, ev, occ, selected)
+            if show_agents:
+                own = set(access.ROLES[role].agents) - {"*"}
+                keys = {"orchestrator"} | (own if not access.wide(role) else {a.key for a in agent_map.C.AGENTS})
+                layers += agent_map.layers(msgs, upto, keys, all_labels=not simple)
+        state = st.pydeck_chart(_deck(layers, view), height=640, on_select="rerun", selection_mode="single-object",
+                                key=f"deck_{view}_{int(show_agents)}", alt="3D map of Kansas City International with gates, ramp, runways, storm and agents")
         try:
             objs = state.selection.objects
             hit = (objs.get("gates") or [None])[0]
@@ -321,8 +335,9 @@ def render(rv, ev) -> None:
             pass
         miles, sentence = storm_report(rv, ev)
         html(f"<div class='foot'>{escape(sentence)} Gates: columns are aircraft, height = passengers booked; yellow boarding, "
-             "red held past departure, blue reserve crew. Map: OpenStreetMap contributors (ODbL), CARTO basemap. Flight-to-gate "
-             "assignment and storm position are synthetic; Southwest gates from the Kansas City Star (Oct 2023).</div>")
+             "red held past departure, blue reserve crew. Agent positions are schematic (above the area each serves); the messages "
+             "are real data from the run. Map: OpenStreetMap contributors (ODbL), CARTO basemap. Flight-to-gate assignment and "
+             "storm position are synthetic; Southwest gates from the Kansas City Star (Oct 2023).</div>")
         if selected:
             o = occ.get(selected)
             body = (f"{escape(o['flight_id'])} to {escape(o['dest'])} at {o['dep_time']}. {o['booked']} booked, {o['connecting']} connecting, "
@@ -339,12 +354,20 @@ def render(rv, ev) -> None:
         notes = {n.agent: n.headline for n in rv.notes[rv.notes.event_id == ev["event_id"]].itertuples()}
         stat = area_status(rv, ev, occ, remote)
         held = sum(1 for o in occ.values() if o["state"] == "held")
-        html(tiles([tile(len(occ), "Aircraft at gates", 1), tile(held, "Held past departure", 2, tone="bad" if held else ""),
-                    tile(remote, "Waiting for a gate", 3)], 3))
-        for k, (area, agents, roles) in enumerate(AREAS):
+        if show_agents and view == "Airport":
+            agent_map.panel(msgs, upto, role)
+        else:
+            html(tiles([tile(len(occ), "Aircraft at gates", 1), tile(held, "Held past departure", 2, tone="bad" if held else ""),
+                        tile(remote, "Waiting for a gate", 3)], 3))
+        mine = [(a, ag, ro) for a, ag, ro in AREAS if access.sees_area(role, a)]
+        calm = 0
+        for k, (area, agents, roles) in enumerate(mine):
             color, text = stat[area]
             act = [notes[a] for a in agents if a in notes] or [t for t in steps[steps.agent.isin(agents)].task.head(1)]
             asks = steps[steps.approver.isin(roles) & steps.tier.isin(["T2", "T3"])]
+            if simple and color == OK and not asks.shape[0] and not act:
+                calm += 1                                    # simple view: only areas that need attention
+                continue
             ask_html = "".join(f"<div class='card-d' style='color:#FCD34D'>Needs {escape(ROLE_TITLES.get(a.approver, a.approver))}: "
                                f"{escape(a.task)}</div>" for a in asks.itertuples())
             who = ", ".join(label(a) for a in agents)
@@ -352,3 +375,7 @@ def render(rv, ev) -> None:
                     f"<div class='card-d'><b>{escape(text)}</b></div>"
                     f"<div class='card-d'>{escape(who)}: {escape(act[0]) if act else 'standing by'}</div>{ask_html}",
                     f"agent {'on' if act else 'idle'} rise-s", f"--i:{k};margin-bottom:8px"))
+        if calm:
+            st.caption(f"{calm} more area{'s' if calm > 1 else ''} normal. Switch Detail to Full in the sidebar to see them.")
+    if view == "Airport":
+        agent_map.advance(len(msgs), playing)

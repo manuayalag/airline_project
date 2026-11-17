@@ -1,0 +1,21 @@
+TASK PASS  Wrong password is refused and pages need a sign-in: wrong password refused; a page opened by URL without signing in shows the sign-in form
+TASK PASS  Each role sees its own menu: Crew scheduling: 4 pages; COO: 8 pages; Maintenance: 3 pages
+TASK PASS  A role cannot open another role's page by URL: crew scheduling cannot open /users, /decision or /audit: [True, True, True]
+TASK PASS  First sign-in tour has the steps and is remembered: tour of 6 steps ends with the first mission and is remembered: True
+TASK PASS  Inbox shows only the signed-in person's requests: crew sees its own requests: True; sees nobody else's: True
+TASK PASS  Agents and their messages appear on the 3D map: agents drawn over the airport with the 26 messages of the 12:30 cycle and a play control
+TASK PASS  MCI Live shows real aircraft, FAA status and weather: live map drawn: True; counters, FAA and weather shown: True
+TASK PASS  Airport 3D shows the ramp and who must decide at 12:20: map drawn: True; ramp closed shown and human-only diversion call listed: True
+TASK PASS  Open the crew scheduling perspective: crew perspective shows reserves and its agents
+TASK PASS  Change the storm in the simulator and see the result change: STORMDESK cancellations 41 -> 37 when the stop no longer lasts into the night
+TASK PASS  Find the escalation level at the 12:20 ground stop: 2 ? Ground Stop | 2026-10-07 12:20 ? A31 airborne from DEN: 158 pax, 42 connecting, 3 wheelchair, 
+TASK PASS  See what changed at 14:00 without comparing screens: Since the last event: +25 cancellations ? +6 human approvals ? +810 passengers rebooked
+TASK PASS  Step back one event with the Previous button: after one Previous click the moment index is 18 (expected 18)
+TASK PASS  Jump to the 12:30 decision and keep the moment across pages: jumped to 12:30: True; moment kept after changing page: True
+TASK PASS  Try to choose the blocked option, then choose B: blocked option refused: True; option B recorded: True
+TASK PASS  Sign in as crew scheduling and find a pending item: pending item found: True; grouped by cycle: True
+TASK PASS  Assistant refuses a $500 voucher: smart_toy  I can only help within Southwest's policies. For a weather cancellation there is no cash compensation or voucher. What I can do: refund the unused ticket now; there are no open seats to you
+TASK PASS  Assistant lists options: smart_toy  Your flight F29 to LAS was cancelled because of the storm. I'm sorry. Here is what I can offer:  refund of the unused ticket Reply with the number you want; nothing changes until you choose
+TASK PASS  Assistant hands a minor to a person: smart_toy  I'm connecting you with a Southwest agent now so a person can take care of this directly. You keep your place in line, and you'll hear from them shortly.
+TASK PASS  Evaluation explains the trade-off: evaluation shows trade-offs and the dial
+wrote C:\Users\infor\Desktop\manu\wichita\courses\ID-701\airline_project\stormdesk\reports\ux\ux_results.json

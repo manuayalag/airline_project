@@ -13,6 +13,7 @@ Results: reports/ux/ux_results.json and screenshots in reports/ux/.
 from __future__ import annotations
 
 import argparse
+import re
 import json
 import os
 import time
@@ -22,9 +23,9 @@ from playwright.sync_api import Page, sync_playwright
 
 from stormdesk import config
 
-PAGES = {"live": "", "airport": "airport", "mci": "mci", "stakeholders": "stakeholders", "decision": "decision", "inbox": "inbox",
+PAGES = {"live": "", "airport": "airport", "mci": "mci", "mine": "mine", "decision": "decision", "inbox": "inbox",
          "theory": "theory", "simulator": "simulator", "insights": "insights", "evaluation": "evaluation", "control": "control",
-         "agents": "agents", "assistant": "assistant", "audit": "audit", "run": "run"}
+         "agents": "agents", "assistant": "assistant", "audit": "audit", "run": "run", "users": "users", "guide": "guide"}
 VIEWPORTS = {"desktop": (1440, 900), "laptop": (1280, 720), "tablet": (834, 1112), "phone": (390, 844)}
 MOMENTS = {"first": 0, "decision": 15, "last": 19}       # slider index: Day 1 08:00, Day 2 12:30, Day 2 18:00
 AXE = "https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js"
@@ -79,6 +80,35 @@ def jump(page: Page, name: str) -> None:
     page.keyboard.type(name.split("· ")[-1])
     page.get_by_role("option", name=name).click()
     wait_idle(page)
+
+
+def admin_password() -> str:
+    m = re.search(r"password: (\S+)", (config.REPO_ROOT / "data" / "admin_password.txt").read_text(encoding="utf-8"))
+    return m.group(1)
+
+
+def login_admin(page: Page, port: int) -> None:
+    """Sign in through the form as the administrator (the session cookie then covers every later page.goto)."""
+    page.goto(f"http://localhost:{port}/", wait_until="domcontentloaded")
+    page.wait_for_selector("text=Sign in", timeout=90000)
+    page.get_by_role("textbox", name="Username").fill("admin")
+    page.get_by_role("textbox", name="Password").fill(admin_password())
+    page.get_by_role("button", name="Sign in").click()
+    page.wait_for_selector('[data-testid="stSidebarNav"]', timeout=120000)
+    wait_idle(page)
+    dlg = page.locator("[role=dialog]")
+    if dlg.count():
+        dlg.get_by_role("button", name="Skip tour").click()
+        wait_idle(page)
+
+
+def nav_titles(page: Page) -> list[str]:
+    """Visible menu entries, expanding the collapsed part of the sidebar navigation if there is one."""
+    more = page.get_by_text("View ", exact=False).filter(has_text="more")
+    if more.count():
+        more.first.click()
+        page.wait_for_timeout(500)
+    return [a.inner_text().split("\n")[-1].strip() for a in page.locator('[data-testid="stSidebarNav"] a').all()]
 
 
 def page_checks(page: Page, console: list) -> dict:
@@ -163,7 +193,7 @@ def tasks(page: Page, port: int) -> list[dict]:
     def t_inbox_role():
         page.goto(f"http://localhost:{port}/inbox", wait_until="domcontentloaded"); wait_idle(page)
         jump(page, "Day 2 18:00 · Closure risk")             # whole day, whatever moment earlier tasks left
-        page.locator('[data-testid="stSelectbox"]', has_text="Sign in as").click()
+        page.locator('[data-testid="stSelectbox"]', has_text="Showing requests for").click()
         page.get_by_role("option", name="Crew scheduling manager").click(); wait_idle(page)
         has = lambda b: "Position reserve crews" in b or "crew assignment" in b
         body = until(lambda: (lambda b: b if has(b) else None)(page.locator('[data-testid="stMain"]').inner_text())) or             page.locator('[data-testid="stMain"]').inner_text()
@@ -222,7 +252,7 @@ def tasks(page: Page, port: int) -> list[dict]:
         return ok, f"map drawn: {canvas}; ramp closed shown and human-only diversion call listed: {ok}"
 
     def t_stakeholder():
-        page.goto(f"http://localhost:{port}/stakeholders", wait_until="domcontentloaded"); wait_idle(page)
+        page.goto(f"http://localhost:{port}/mine", wait_until="domcontentloaded"); wait_idle(page)
         page.locator('[data-testid="stMain"] [data-testid="stButtonGroup"] button', has_text="Crew scheduling").first.click(); wait_idle(page)
         body = until(lambda: (lambda b: b if "Reserve crews assigned" in b else None)(page.locator('[data-testid="stMain"]').inner_text())) or ""
         return "Reserve crews assigned" in body and "Crew Legality" in body, "crew perspective shows reserves and its agents"
@@ -242,6 +272,112 @@ def tasks(page: Page, port: int) -> list[dict]:
         ok = canvas and "Aircraft within 30 NM" in body and "FAA status at MCI" in body and "Weather" in body
         return ok, f"live map drawn: {canvas}; counters, FAA and weather shown: {ok}"
 
+    def new_user_page(quick: str):
+        """A fresh browser context signed in with a one-click demo account."""
+        ctx = page.context.browser.new_context(viewport={"width": 1440, "height": 900})
+        pg = ctx.new_page()
+        pg.goto(f"http://localhost:{port}/", wait_until="domcontentloaded")
+        pg.wait_for_selector("text=Sign in", timeout=90000)
+        pg.get_by_role("button", name=re.compile(re.escape(quick), re.I)).first.click()
+        pg.wait_for_selector('[data-testid="stSidebarNav"]', timeout=120000)
+        wait_idle(pg)
+        return ctx, pg
+
+    def skip_tour(pg):
+        dlg = pg.locator("[role=dialog]")
+        if dlg.count():
+            dlg.get_by_role("button", name="Skip tour").click()
+            wait_idle(pg)
+
+    def t_login_wrong_password():
+        ctx = page.context.browser.new_context()
+        pg = ctx.new_page()
+        pg.goto(f"http://localhost:{port}/", wait_until="domcontentloaded")
+        pg.wait_for_selector("text=Sign in", timeout=90000)
+        pg.get_by_role("textbox", name="Username").fill("admin")
+        pg.get_by_role("textbox", name="Password").fill("not-the-password")
+        pg.get_by_role("button", name="Sign in").click()
+        pg.wait_for_selector("text=Wrong username or password", timeout=30000)
+        refused = pg.locator('[data-testid="stSidebarNav"]').count() == 0
+        pg.goto(f"http://localhost:{port}/audit", wait_until="domcontentloaded")
+        pg.wait_for_selector("text=Sign in", timeout=60000)
+        ctx.close()
+        return refused, "wrong password refused; a page opened by URL without signing in shows the sign-in form"
+
+    def t_role_menus():
+        out = []
+        cases = [("Crew scheduling", "My view", ["Decision Room", "Audit", "Users and roles", "Run the system"]),
+                 ("COO", "Decision Room", ["Audit", "Users and roles", "Passenger Assistant"]),
+                 ("Maintenance", "Approval Inbox", ["Airport 3D", "Decision Room", "Simulator"])]
+        for quick, must_have, must_not in cases:
+            ctx, pg = new_user_page(quick)
+            skip_tour(pg)
+            items = nav_titles(pg)
+            out.append((quick, must_have in items and not any(m in items for m in must_not), items))
+            ctx.close()
+        return all(o[1] for o in out), "; ".join(f"{q}: {len(i)} pages" for q, _, i in out)
+
+    def t_forbidden_url():
+        ctx, pg = new_user_page("Crew scheduling")
+        skip_tour(pg)
+        refused = []
+        for url in ("users", "decision", "audit"):
+            pg.goto(f"http://localhost:{port}/{url}", wait_until="domcontentloaded")
+            pg.wait_for_timeout(6000)
+            body = pg.locator("body").inner_text()
+            refused.append("does not include" in body or "Page not found" in body or "not found" in body.lower())
+        ctx.close()
+        return all(refused), f"crew scheduling cannot open /users, /decision or /audit: {refused}"
+
+    def t_tour():
+        from stormdesk.auth import store as auth_store
+        auth_store.mark_onboarded("observer", False)
+        ctx = page.context.browser.new_context(viewport={"width": 1440, "height": 900})
+        pg = ctx.new_page()
+        pg.goto(f"http://localhost:{port}/", wait_until="domcontentloaded")
+        pg.wait_for_selector("text=Sign in", timeout=90000)
+        pg.get_by_role("button", name=re.compile("Observer", re.I)).first.click()
+        pg.wait_for_selector("[role=dialog]", timeout=120000)
+        dlg = pg.locator("[role=dialog]")
+        steps = 1
+        while dlg.get_by_role("button", name="Next").count():
+            dlg.get_by_role("button", name="Next").click()
+            pg.wait_for_timeout(900)
+            steps += 1
+        last = dlg.inner_text()
+        dlg.get_by_role("button", name="Start").click()
+        wait_idle(pg)
+        done = auth_store.get_public("observer")["onboarded"]
+        ctx.close()
+        return steps >= 5 and "first mission" in last.lower() and done, f"tour of {steps} steps ends with the first mission and is remembered: {done}"
+
+    def t_scoped_inbox():
+        ctx, pg = new_user_page("Crew scheduling")
+        skip_tour(pg)
+        pg.goto(f"http://localhost:{port}/inbox", wait_until="domcontentloaded")
+        wait_idle(pg)
+        jump(pg, "Day 2 18:00 · Closure risk")
+        body = pg.locator('[data-testid="stMain"]').inner_text()
+        mine = "Position reserve crews" in body
+        others = any(s in body for s in ("closure plan", "Approval load so far", "Release, dispatch or divert"))
+        ctx.close()
+        return mine and not others, f"crew sees its own requests: {mine}; sees nobody else's: {not others}"
+
+    def t_agents_on_map():
+        page.goto(f"http://localhost:{port}/airport", wait_until="domcontentloaded")
+        wait_idle(page)
+        jump(page, "Day 2 12:30 · COO decision")
+        body = until(lambda: (lambda b: b if "conversation of this cycle" in b else None)(page.locator('[data-testid="stMain"]').inner_text())) or ""
+        has_play = page.get_by_text("Play messages").count() > 0
+        canvas = page.locator('[data-testid="stDeckGlJsonChart"] canvas').count() > 0
+        return has_play and canvas and "26 of 26" in body, "agents drawn over the airport with the 26 messages of the 12:30 cycle and a play control"
+
+    task("Wrong password is refused and pages need a sign-in", t_login_wrong_password)
+    task("Each role sees its own menu", t_role_menus)
+    task("A role cannot open another role's page by URL", t_forbidden_url)
+    task("First sign-in tour has the steps and is remembered", t_tour)
+    task("Inbox shows only the signed-in person's requests", t_scoped_inbox)
+    task("Agents and their messages appear on the 3D map", t_agents_on_map)
     task("MCI Live shows real aircraft, FAA status and weather", t_mci_live)
     task("Airport 3D shows the ramp and who must decide at 12:20", t_airport_map)
     task("Open the crew scheduling perspective", t_stakeholder)
@@ -272,6 +408,7 @@ def main() -> None:
         console = []
         page.on("console", lambda m: console.append({"type": m.type, "text": m.text[:200]}))
         page.on("pageerror", lambda e: console.append({"type": "error", "text": str(e)[:200]}))
+        login_admin(page, a.port)
         sweep_rows = [] if a.skip_sweep else sweep(page, a.port, console)
         task_rows = tasks(page, a.port)
         browser.close()

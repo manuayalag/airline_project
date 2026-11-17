@@ -134,9 +134,15 @@ def _focus(name: str, rv, ev, snap) -> None:
 
 
 def render(rv, ev) -> None:
-    st.title("What each person needs to see")
+    from stormdesk.auth import access
+    role = access.ROLES[(st.session_state.get("user") or {}).get("role", "observer")]
     names = list(PERSPECTIVES)
-    name = st.segmented_control("Perspective", names, default=names[0], key="persona", label_visibility="collapsed") or names[0]
+    if role.perspective:                                       # a person sees only their own perspective
+        name = role.perspective
+        st.title("My view")
+    else:                                                      # observer, administrator: may look at every perspective
+        st.title("All perspectives")
+        name = st.segmented_control("Perspective", names, default=names[0], key="persona", label_visibility="collapsed") or names[0]
     p = PERSPECTIVES[name]
     snap = rv.snapshot(ev["event_id"])
     titles = ", ".join(ROLE_TITLES.get(r, r) for r in p["roles"])
@@ -144,6 +150,8 @@ def render(rv, ev) -> None:
             f"<div class='big' style='font-size:1.5rem'>{escape(p['need'])}</div><div class='lead'>For: {escape(titles)}. "
             f"Agents working for you: {escape(', '.join(label(a) for a in p['agents']))}.</div>", "lv-banner rise", "--i:0"))
     nums = _numbers(name, rv, ev, snap)
+    if not role.money:
+        nums = [n for n in nums if "USD committed" not in n]      # cost figures are for Finance, the COO and view-all roles
     html(tiles(nums, len(nums)))
 
     left, right = st.columns([1.25, 1])

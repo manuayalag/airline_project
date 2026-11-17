@@ -31,6 +31,28 @@ simulated, and every screen says so.
 | **Simulator** | **How it thinks** |
 | ![Simulator](docs/img/simulator.png) | ![How it thinks](docs/img/how_it_thinks.png) |
 
+## Sign in and roles
+The app asks you to sign in. Each person sees only what they must act on: **10 roles** (Administrator, Observer, COO, Network
+operations, Crew scheduling, Maintenance control, Customer service, Communications, Station and ramp, Finance and legal) with 3
+to 17 pages each, their own approvals, their own area and agents on the map, and no money unless it is theirs. On first
+sign-in a six-step tour explains the platform for your role; the Guide page and the Tour button reopen it. Who sees what, and
+why: `UX_INFORMATION_ARCHITECTURE.md`.
+
+- **Demo accounts** (class demo): one-click buttons on the sign-in page for every role except the Administrator, or
+  username `coo`, `noc`, `crew`, `maint`, `cs`, `comms`, `station`, `finance`, `observer` with the password in
+  `STORMDESK_DEMO_PASSWORD` (default `stormdesk-demo`). `STORMDESK_DEMO_LOGIN=off` removes the buttons.
+- **Administrator:** username `admin`; its random password is written once to `stormdesk/data/admin_password.txt`
+  (git-ignored) on first run, or set `STORMDESK_ADMIN_PASSWORD`. The Users and roles page creates users, changes roles and
+  resets passwords.
+- Passwords are scrypt hashes, five wrong attempts lock an account for five minutes, a reload keeps you signed in through a
+  session cookie. Local class demo security: see the last section of the analysis for what a real deployment would need.
+
+## Agents on the 3D map
+Airport 3D draws every AI agent above the airport area it serves and the messages of the selected cycle as arcs. *Play
+messages* reveals them one by one. In the stored run 82% of the 206 messages touch the Orchestrator, none goes between two
+specialists, and only the Orchestrator asks people, who answer to the Approval Gate. Positions are schematic; messages are
+real data.
+
 ## Live MCI (real data)
 Next to the synthetic storm, **MCI Live (real data)** shows the real airport now: aircraft around Kansas City in 3D at
 their real altitude (ADS-B from adsb.lol and the OpenSky Network), airline arrivals and departures counted from those

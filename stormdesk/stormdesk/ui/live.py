@@ -7,6 +7,8 @@ from __future__ import annotations
 
 from html import escape
 
+import streamlit as st
+
 from stormdesk import config
 from stormdesk.ui.data import LEVELS, ROLE_TITLES, label
 from stormdesk.ui.theme import LEVEL_COLORS, bz, chip, html, tile, tiles
@@ -81,14 +83,16 @@ def render(rv, ev) -> None:
     notes = rv.notes[rv.notes.event_id == ev["event_id"]]
     banner(rv, ev, snap)
 
+    simple = st.session_state.get("detail", "Simple") == "Simple"
     n_on, n_auto = steps.agent.nunique(), int(steps.tier.isin(["T0", "T1"]).sum())
     n_ask = int(steps.tier.isin(["T2", "T3"]).sum())
-    html("<div class='lv-pipe rise' style='--i:1'>"
-         "<span class='lv-node on'>Event arrives</span><span class='lv-link'></span>"
-         "<span class='lv-node on'>Orchestrator opens the cycle</span><span class='lv-link'></span>"
-         f"<span class='lv-node on'><b>{n_on}</b>agents work</span><span class='lv-link'></span>"
-         f"<span class='lv-node on'><b>{n_auto}</b>safe actions run</span><span class='lv-link'></span>"
-         f"<span class='lv-node {'ask' if n_ask else ''}'><b>{n_ask}</b>wait for a person</span></div>")
+    if not simple:
+        html("<div class='lv-pipe rise' style='--i:1'>"
+             "<span class='lv-node on'>Event arrives</span><span class='lv-link'></span>"
+             "<span class='lv-node on'>Orchestrator opens the cycle</span><span class='lv-link'></span>"
+             f"<span class='lv-node on'><b>{n_on}</b>agents work</span><span class='lv-link'></span>"
+             f"<span class='lv-node on'><b>{n_auto}</b>safe actions run</span><span class='lv-link'></span>"
+             f"<span class='lv-node {'ask' if n_ask else ''}'><b>{n_ask}</b>wait for a person</span></div>")
 
     cur, old = counts(snap), counts(prev)
     ramp = snap.get("ramp_open")
@@ -98,13 +102,13 @@ def render(rv, ev) -> None:
                 tile(cur["rebooked"], "Passengers rebooked", 5, old["rebooked"]),
                 tile(cur["asked"], "Decisions asked of people so far", 6, old["asked"])]))
 
-    import streamlit as st
     left, right = st.columns([1, 1.35])
     with left:
         html("<div class='sec'>Departures board</div>")
         now, before = flights(snap), flights(prev)
         rows = ["<div class='lv-row h'><span>TIME</span><span>FLT</span><span>TO</span><span>STATUS</span></div>"]
-        for s in sorted(snap.get("scores", []), key=lambda x: (now[x["flight_id"]][1] == "DEPARTED", x["dep_time"])):   # live items first
+        ordered = sorted(snap.get("scores", []), key=lambda x: (now[x["flight_id"]][1] == "DEPARTED", x["dep_time"]))   # live items first
+        for s in (ordered[:14] if simple else ordered):
             fid = s["flight_id"]
             cls, txt, tip = now[fid]
             chg = "chg" if i and before.get(fid, now[fid])[1] != txt else ""
@@ -113,6 +117,8 @@ def render(rv, ev) -> None:
         html(bz("<div class='lv-board' tabindex='0' role='region' aria-label='Departures board, scrollable'>" + "".join(rows) + "</div>",
                 "rise", "--i:3"))
         todo = sum(1 for v in now.values() if v[1] == "SCHEDULED" or v[1].startswith("NEW CREW"))
+        if simple and len(ordered) > 14:
+            html(f"<div class='foot'>Showing the 14 flights that matter now. Detail: Full shows all {len(ordered)}.</div>")
         html(f"<div class='foot'>Synthetic flights from the class dataset, shifted to the storm day. {todo} still to depart.</div>")
 
     with right:
@@ -123,12 +129,18 @@ def render(rv, ev) -> None:
         o_line = ("Runs the cycle: " + ", ".join(escape(t) for t in orch.task.head(3))) if orch is not None else "Watching. Nothing new this cycle."
         html(bz(f"<div class='card-n'>Orchestrator, the only voice to the COO</div><div class='card-d'>{o_line}</div>", "rise", "--i:3;margin-bottom:10px"))
         cards = []
+        idle = 0
         for k, a in enumerate([x for x in rv.steps.agent.unique() if x != "orchestrator"]):
             g = active.get(a)
+            if simple and g is None:
+                idle += 1                                    # simple view: only the agents that work in this cycle
+                continue
             text = (note_of.get(a) or "; ".join(g.task.head(2))) if g is not None else "Standing by"
             cards.append(bz(f"<div class='card-n'><span class='live'></span>{escape(label(a))}</div><div class='card-d'>{escape(text)}</div>",
                             f"agent {'on' if g is not None else 'idle'} rise-s", f"--i:{k}"))
         html("<div class='grid2'>" + "".join(cards) + "</div>")
+        if idle:
+            st.caption(f"{idle} agents standing by. Switch Detail to Full in the sidebar to see them.")
 
         html("<div class='sec' style='margin-top:18px'>Who has to act</div>")
         asks = steps[steps.tier.isin(["T2", "T3"])]
