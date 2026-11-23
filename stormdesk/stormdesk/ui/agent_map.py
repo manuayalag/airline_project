@@ -168,7 +168,7 @@ def controls(n: int, event_id: str, cols) -> tuple[bool, int, bool]:
     playing = c_play.toggle("Play messages", key="msg_play", help="Reveals one message at a time, with its arc on the map")
     if playing and st.session_state.get("msg_idx", n) >= n:
         st.session_state["msg_idx"] = 0
-    upto = c_slider.slider("Message", 0, n, key="msg_idx", help="0 = none, the last number = the whole cycle")
+    upto = c_slider.slider("Message", 0, n, key="msg_idx", label_visibility="collapsed", help="0 = none, the last number = the whole cycle")
     return show, upto, playing
 
 
@@ -215,7 +215,7 @@ def panel(msgs, upto: int, role: str, rv=None) -> None:
     if n == 0:
         html(bz("<div class='card-d'>No messages in this cycle for your role.</div>", "rise"))
         return
-    start = max(0, upto - 5)
+    start = max(0, upto - 3)
     for i in reversed(range(start, max(upto, 1) if upto else 0)):      # newest on top, like a stack
         m = msgs.iloc[i]
         cur = i == upto - 1

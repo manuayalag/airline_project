@@ -1,142 +1,2587 @@
 {
-  "sweep": [],
+  "sweep": [
+    {
+      "viewport": "desktop",
+      "page": "live",
+      "moment": "first",
+      "load_s": 6.8,
+      "total_s": 10.2,
+      "screenshot": "desktop_live_first.png",
+      "exceptions": [],
+      "console_errors": [],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "live",
+      "moment": "decision",
+      "load_s": 7.2,
+      "total_s": 97.9,
+      "screenshot": "desktop_live_decision.png",
+      "exceptions": [],
+      "console_errors": [],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "live",
+      "moment": "last",
+      "load_s": 4.5,
+      "total_s": 5.6,
+      "screenshot": "desktop_live_last.png",
+      "exceptions": [],
+      "console_errors": [],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "airport",
+      "moment": "first",
+      "load_s": 4.1,
+      "total_s": 6.9,
+      "screenshot": "desktop_airport_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "airport",
+      "moment": "decision",
+      "load_s": 4.0,
+      "total_s": 92.2,
+      "screenshot": "desktop_airport_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "airport",
+      "moment": "last",
+      "load_s": 4.5,
+      "total_s": 5.2,
+      "screenshot": "desktop_airport_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "mci",
+      "moment": "first",
+      "load_s": 2.4,
+      "total_s": 10.7,
+      "screenshot": "desktop_mci_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "mci",
+      "moment": "decision",
+      "load_s": 6.2,
+      "total_s": 14.5,
+      "screenshot": "desktop_mci_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "mci",
+      "moment": "last",
+      "load_s": 5.3,
+      "total_s": 8.3,
+      "screenshot": "desktop_mci_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [
+          {
+            "id": "aria-required-children",
+            "impact": "critical",
+            "help": "Certain ARIA roles must contain particular children",
+            "nodes": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "mine",
+      "moment": "first",
+      "load_s": 3.0,
+      "total_s": 36.3,
+      "screenshot": "desktop_mine_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "mine",
+      "moment": "decision",
+      "load_s": 5.6,
+      "total_s": 20.8,
+      "screenshot": "desktop_mine_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "mine",
+      "moment": "last",
+      "load_s": 3.9,
+      "total_s": 4.5,
+      "screenshot": "desktop_mine_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "decision",
+      "moment": "first",
+      "load_s": 2.5,
+      "total_s": 37.7,
+      "screenshot": "desktop_decision_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "decision",
+      "moment": "decision",
+      "load_s": 2.9,
+      "total_s": 14.3,
+      "screenshot": "desktop_decision_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "decision",
+      "moment": "last",
+      "load_s": 2.6,
+      "total_s": 6.0,
+      "screenshot": "desktop_decision_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "inbox",
+      "moment": "first",
+      "load_s": 2.9,
+      "total_s": 35.8,
+      "screenshot": "desktop_inbox_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "inbox",
+      "moment": "decision",
+      "load_s": 3.0,
+      "total_s": 14.4,
+      "screenshot": "desktop_inbox_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "inbox",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 3.5,
+      "screenshot": "desktop_inbox_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "theory",
+      "moment": "first",
+      "load_s": 3.3,
+      "total_s": 36.1,
+      "screenshot": "desktop_theory_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "theory",
+      "moment": "decision",
+      "load_s": 2.9,
+      "total_s": 14.2,
+      "screenshot": "desktop_theory_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "theory",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 3.5,
+      "screenshot": "desktop_theory_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "simulator",
+      "moment": "first",
+      "load_s": 2.9,
+      "total_s": 11.1,
+      "screenshot": "desktop_simulator_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "simulator",
+      "moment": "decision",
+      "load_s": 2.4,
+      "total_s": 10.5,
+      "screenshot": "desktop_simulator_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "simulator",
+      "moment": "last",
+      "load_s": 2.4,
+      "total_s": 2.8,
+      "screenshot": "desktop_simulator_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "insights",
+      "moment": "first",
+      "load_s": 2.4,
+      "total_s": 38.5,
+      "screenshot": "desktop_insights_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "insights",
+      "moment": "decision",
+      "load_s": 3.1,
+      "total_s": 15.5,
+      "screenshot": "desktop_insights_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "insights",
+      "moment": "last",
+      "load_s": 3.5,
+      "total_s": 4.5,
+      "screenshot": "desktop_insights_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "evaluation",
+      "moment": "first",
+      "load_s": 3.3,
+      "total_s": 12.4,
+      "screenshot": "desktop_evaluation_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "evaluation",
+      "moment": "decision",
+      "load_s": 3.4,
+      "total_s": 11.7,
+      "screenshot": "desktop_evaluation_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "evaluation",
+      "moment": "last",
+      "load_s": 3.5,
+      "total_s": 4.5,
+      "screenshot": "desktop_evaluation_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "control",
+      "moment": "first",
+      "load_s": 7.2,
+      "total_s": 43.5,
+      "screenshot": "desktop_control_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "control",
+      "moment": "decision",
+      "load_s": 6.8,
+      "total_s": 19.2,
+      "screenshot": "desktop_control_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "control",
+      "moment": "last",
+      "load_s": 7.1,
+      "total_s": 8.1,
+      "screenshot": "desktop_control_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "workflow",
+      "moment": "first",
+      "load_s": 7.3,
+      "total_s": 41.8,
+      "screenshot": "desktop_workflow_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "workflow",
+      "moment": "decision",
+      "load_s": 6.6,
+      "total_s": 18.7,
+      "screenshot": "desktop_workflow_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "workflow",
+      "moment": "last",
+      "load_s": 6.5,
+      "total_s": 7.6,
+      "screenshot": "desktop_workflow_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "agents",
+      "moment": "first",
+      "load_s": 3.9,
+      "total_s": 40.9,
+      "screenshot": "desktop_agents_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "agents",
+      "moment": "decision",
+      "load_s": 3.1,
+      "total_s": 20.5,
+      "screenshot": "desktop_agents_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "agents",
+      "moment": "last",
+      "load_s": 3.2,
+      "total_s": 4.1,
+      "screenshot": "desktop_agents_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "assistant",
+      "moment": "first",
+      "load_s": 2.9,
+      "total_s": 12.4,
+      "screenshot": "desktop_assistant_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "assistant",
+      "moment": "decision",
+      "load_s": 7.5,
+      "total_s": 16.0,
+      "screenshot": "desktop_assistant_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "assistant",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 3.4,
+      "screenshot": "desktop_assistant_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "audit",
+      "moment": "first",
+      "load_s": 6.6,
+      "total_s": 42.7,
+      "screenshot": "desktop_audit_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "audit",
+      "moment": "decision",
+      "load_s": 7.0,
+      "total_s": 19.1,
+      "screenshot": "desktop_audit_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "audit",
+      "moment": "last",
+      "load_s": 7.2,
+      "total_s": 8.2,
+      "screenshot": "desktop_audit_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "run",
+      "moment": "first",
+      "load_s": 2.9,
+      "total_s": 11.2,
+      "screenshot": "desktop_run_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "run",
+      "moment": "decision",
+      "load_s": 2.9,
+      "total_s": 11.2,
+      "screenshot": "desktop_run_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "run",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 3.4,
+      "screenshot": "desktop_run_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "users",
+      "moment": "first",
+      "load_s": 2.7,
+      "total_s": 12.0,
+      "screenshot": "desktop_users_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "users",
+      "moment": "decision",
+      "load_s": 3.0,
+      "total_s": 11.2,
+      "screenshot": "desktop_users_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "users",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 3.5,
+      "screenshot": "desktop_users_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "desktop",
+      "page": "guide",
+      "moment": "first",
+      "load_s": 2.9,
+      "total_s": 11.9,
+      "screenshot": "desktop_guide_first.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "guide",
+      "moment": "decision",
+      "load_s": 2.9,
+      "total_s": 11.2,
+      "screenshot": "desktop_guide_decision.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "desktop",
+      "page": "guide",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 3.4,
+      "screenshot": "desktop_guide_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "laptop",
+      "page": "live",
+      "moment": "last",
+      "load_s": 6.2,
+      "total_s": 7.8,
+      "screenshot": "laptop_live_last.png",
+      "exceptions": [],
+      "console_errors": [],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "airport",
+      "moment": "last",
+      "load_s": 6.7,
+      "total_s": 7.0,
+      "screenshot": "laptop_airport_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "mci",
+      "moment": "last",
+      "load_s": 6.8,
+      "total_s": 8.1,
+      "screenshot": "laptop_mci_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "mine",
+      "moment": "last",
+      "load_s": 6.6,
+      "total_s": 7.1,
+      "screenshot": "laptop_mine_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "decision",
+      "moment": "last",
+      "load_s": 9.2,
+      "total_s": 9.5,
+      "screenshot": "laptop_decision_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "inbox",
+      "moment": "last",
+      "load_s": 3.2,
+      "total_s": 3.4,
+      "screenshot": "laptop_inbox_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "theory",
+      "moment": "last",
+      "load_s": 3.5,
+      "total_s": 5.6,
+      "screenshot": "laptop_theory_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "simulator",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 5.4,
+      "screenshot": "laptop_simulator_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "insights",
+      "moment": "last",
+      "load_s": 3.5,
+      "total_s": 5.6,
+      "screenshot": "laptop_insights_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "evaluation",
+      "moment": "last",
+      "load_s": 3.4,
+      "total_s": 6.1,
+      "screenshot": "laptop_evaluation_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "control",
+      "moment": "last",
+      "load_s": 7.6,
+      "total_s": 9.9,
+      "screenshot": "laptop_control_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "workflow",
+      "moment": "last",
+      "load_s": 8.1,
+      "total_s": 8.4,
+      "screenshot": "laptop_workflow_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "agents",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 3.2,
+      "screenshot": "laptop_agents_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "assistant",
+      "moment": "last",
+      "load_s": 7.1,
+      "total_s": 10.1,
+      "screenshot": "laptop_assistant_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "audit",
+      "moment": "last",
+      "load_s": 7.0,
+      "total_s": 7.3,
+      "screenshot": "laptop_audit_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "run",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 3.1,
+      "screenshot": "laptop_run_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "users",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 5.4,
+      "screenshot": "laptop_users_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "laptop",
+      "page": "guide",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 5.3,
+      "screenshot": "laptop_guide_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "live",
+      "moment": "last",
+      "load_s": 6.8,
+      "total_s": 8.8,
+      "screenshot": "tablet_live_last.png",
+      "exceptions": [],
+      "console_errors": [],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "airport",
+      "moment": "last",
+      "load_s": 8.2,
+      "total_s": 8.5,
+      "screenshot": "tablet_airport_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "mci",
+      "moment": "last",
+      "load_s": 7.0,
+      "total_s": 8.6,
+      "screenshot": "tablet_mci_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "mine",
+      "moment": "last",
+      "load_s": 7.6,
+      "total_s": 8.1,
+      "screenshot": "tablet_mine_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "decision",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 3.2,
+      "screenshot": "tablet_decision_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "inbox",
+      "moment": "last",
+      "load_s": 4.6,
+      "total_s": 6.9,
+      "screenshot": "tablet_inbox_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "theory",
+      "moment": "last",
+      "load_s": 3.3,
+      "total_s": 3.6,
+      "screenshot": "tablet_theory_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "simulator",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 5.5,
+      "screenshot": "tablet_simulator_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "insights",
+      "moment": "last",
+      "load_s": 3.8,
+      "total_s": 6.0,
+      "screenshot": "tablet_insights_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "evaluation",
+      "moment": "last",
+      "load_s": 3.4,
+      "total_s": 6.2,
+      "screenshot": "tablet_evaluation_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "control",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 5.1,
+      "screenshot": "tablet_control_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "workflow",
+      "moment": "last",
+      "load_s": 7.1,
+      "total_s": 9.4,
+      "screenshot": "tablet_workflow_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "agents",
+      "moment": "last",
+      "load_s": 4.2,
+      "total_s": 4.4,
+      "screenshot": "tablet_agents_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "assistant",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 4.7,
+      "screenshot": "tablet_assistant_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "audit",
+      "moment": "last",
+      "load_s": 7.0,
+      "total_s": 9.1,
+      "screenshot": "tablet_audit_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "run",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 3.2,
+      "screenshot": "tablet_run_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "users",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 5.0,
+      "screenshot": "tablet_users_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "tablet",
+      "page": "guide",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 4.6,
+      "screenshot": "tablet_guide_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": null,
+      "axe": null
+    },
+    {
+      "viewport": "phone",
+      "page": "live",
+      "moment": "last",
+      "load_s": 2.5,
+      "total_s": 4.8,
+      "screenshot": "phone_live_last.png",
+      "exceptions": [],
+      "console_errors": [],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "airport",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 4.8,
+      "screenshot": "phone_airport_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "mci",
+      "moment": "last",
+      "load_s": 2.7,
+      "total_s": 9.8,
+      "screenshot": "phone_mci_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "mine",
+      "moment": "last",
+      "load_s": 7.6,
+      "total_s": 8.5,
+      "screenshot": "phone_mine_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "decision",
+      "moment": "last",
+      "load_s": 8.8,
+      "total_s": 9.5,
+      "screenshot": "phone_decision_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "inbox",
+      "moment": "last",
+      "load_s": 7.6,
+      "total_s": 8.4,
+      "screenshot": "phone_inbox_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "theory",
+      "moment": "last",
+      "load_s": 3.6,
+      "total_s": 4.5,
+      "screenshot": "phone_theory_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "simulator",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 5.5,
+      "screenshot": "phone_simulator_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "insights",
+      "moment": "last",
+      "load_s": 3.4,
+      "total_s": 4.5,
+      "screenshot": "phone_insights_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "evaluation",
+      "moment": "last",
+      "load_s": 3.4,
+      "total_s": 5.2,
+      "screenshot": "phone_evaluation_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "control",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 4.2,
+      "screenshot": "phone_control_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "workflow",
+      "moment": "last",
+      "load_s": 6.5,
+      "total_s": 8.2,
+      "screenshot": "phone_workflow_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "agents",
+      "moment": "last",
+      "load_s": 3.3,
+      "total_s": 4.1,
+      "screenshot": "phone_agents_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "assistant",
+      "moment": "last",
+      "load_s": 2.9,
+      "total_s": 4.4,
+      "screenshot": "phone_assistant_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "audit",
+      "moment": "last",
+      "load_s": 6.6,
+      "total_s": 8.4,
+      "screenshot": "phone_audit_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "run",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 3.5,
+      "screenshot": "phone_run_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "users",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 4.4,
+      "screenshot": "phone_users_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    },
+    {
+      "viewport": "phone",
+      "page": "guide",
+      "moment": "last",
+      "load_s": 3.0,
+      "total_s": 4.9,
+      "screenshot": "phone_guide_last.png",
+      "exceptions": [],
+      "console_errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "overflow": {
+        "doc": false,
+        "main": false
+      },
+      "axe": {
+        "violations": [],
+        "error": null
+      }
+    }
+  ],
   "tasks": [
     {
       "task": "Wrong password is refused and pages need a sign-in",
       "pass": true,
-      "seconds": 4.7,
+      "seconds": 12.1,
       "observed": "wrong password refused; a page opened by URL without signing in shows the sign-in form"
     },
     {
       "task": "Each role sees its own menu",
       "pass": true,
-      "seconds": 17.5,
+      "seconds": 33.9,
       "observed": "Crew scheduling: 4 pages; COO: 9 pages; Maintenance: 3 pages"
     },
     {
       "task": "A role cannot open another role's page by URL",
       "pass": true,
-      "seconds": 24.8,
+      "seconds": 27.6,
       "observed": "crew scheduling cannot open /users, /decision or /audit: [True, True, True]"
     },
     {
       "task": "First sign-in tour has the steps and is remembered",
       "pass": true,
-      "seconds": 29.7,
+      "seconds": 13.3,
       "observed": "tour of 6 steps ends with the first mission and is remembered: True"
     },
     {
       "task": "Inbox shows only the signed-in person's requests",
       "pass": true,
-      "seconds": 24.5,
+      "seconds": 19.3,
       "observed": "crew sees its own requests: True; sees nobody else's: True"
     },
     {
       "task": "Agents and their messages appear on the 3D map",
-      "pass": false,
-      "seconds": 6.1,
-      "observed": "agents drawn over the airport with the 26 messages of the 12:30 cycle and a play control"
+      "pass": true,
+      "seconds": 11.9,
+      "observed": "Agents at work: 19 stations, 26 messages, playback moves without a rerun: True"
     },
     {
       "task": "Airport map switches between Replay, Live and Compare",
       "pass": true,
-      "seconds": 44.2,
+      "seconds": 29.5,
       "observed": "Compare labels the two times: True; Live shows real counters and only the live agents: True"
     },
     {
       "task": "Workflow page shows the nine stages",
       "pass": true,
-      "seconds": 11.7,
+      "seconds": 8.8,
       "observed": "nine stages from the catalog with this cycle lit"
     },
     {
       "task": "Approval banner and menu badge appear for the COO",
       "pass": true,
-      "seconds": 13.0,
+      "seconds": 13.5,
       "observed": "banner on a normal page: True; menu badge: True"
     },
     {
       "task": "MCI Live shows real aircraft, FAA status and weather",
       "pass": true,
-      "seconds": 10.2,
+      "seconds": 7.5,
       "observed": "live map drawn: True; counters, FAA and weather shown: True"
     },
     {
       "task": "Airport 3D shows the ramp and who must decide at 12:20",
       "pass": true,
-      "seconds": 15.4,
+      "seconds": 18.5,
       "observed": "map drawn: True; ramp closed shown and human-only diversion call listed: True"
     },
     {
       "task": "Open the crew scheduling perspective",
       "pass": true,
-      "seconds": 6.5,
+      "seconds": 8.6,
       "observed": "crew perspective shows reserves and its agents"
     },
     {
       "task": "Change the storm in the simulator and see the result change",
       "pass": true,
-      "seconds": 5.5,
+      "seconds": 8.8,
       "observed": "STORMDESK cancellations 41 -> 37 when the stop no longer lasts into the night"
     },
     {
       "task": "Find the escalation level at the 12:20 ground stop",
       "pass": true,
-      "seconds": 19.7,
+      "seconds": 17.1,
       "observed": "2 \u00b7 Ground Stop | 2026-10-07 12:20 \u00b7 A31 airborne from DEN: 158 pax, 42 connecting, 3 wheelchair, "
     },
     {
       "task": "See what changed at 14:00 without comparing screens",
       "pass": true,
-      "seconds": 12.6,
+      "seconds": 9.5,
       "observed": "Since the last event: +25 cancellations \u00b7 +6 human approvals \u00b7 +810 passengers rebooked"
     },
     {
       "task": "Step back one event with the Previous button",
       "pass": true,
-      "seconds": 5.6,
+      "seconds": 8.7,
       "observed": "after one Previous click the moment index is 18 (expected 18)"
     },
     {
       "task": "Jump to the 12:30 decision and keep the moment across pages",
       "pass": true,
-      "seconds": 10.1,
+      "seconds": 13.6,
       "observed": "jumped to 12:30: True; moment kept after changing page: True"
     },
     {
       "task": "Try to choose the blocked option, then choose B",
       "pass": true,
-      "seconds": 15.4,
+      "seconds": 11.1,
       "observed": "blocked option refused: True; option B recorded: True"
     },
     {
       "task": "Sign in as crew scheduling and find a pending item",
       "pass": true,
-      "seconds": 8.3,
+      "seconds": 12.0,
       "observed": "pending item found: True; grouped by cycle: True"
     },
     {
       "task": "Assistant refuses a $500 voucher",
       "pass": true,
-      "seconds": 28.9,
+      "seconds": 6.6,
       "observed": "smart_toy  I can only help within Southwest's policies. For a weather cancellation there is no cash compensation or voucher. What I can do: refund the unused ticket now; there are no open seats to you"
     },
     {
       "task": "Assistant lists options",
       "pass": true,
-      "seconds": 9.0,
+      "seconds": 6.6,
       "observed": "smart_toy  Your flight F29 to LAS was cancelled because of the storm. I'm sorry. Here is what I can offer:  refund of the unused ticket Reply with the number you want; nothing changes until you choose"
     },
     {
       "task": "Assistant hands a minor to a person",
       "pass": true,
-      "seconds": 9.3,
+      "seconds": 6.6,
       "observed": "smart_toy  I'm connecting you with a Southwest agent now so a person can take care of this directly. You keep your place in line, and you'll hear from them shortly."
     },
     {
       "task": "Evaluation explains the trade-off",
       "pass": true,
-      "seconds": 4.1,
+      "seconds": 3.4,
       "observed": "evaluation shows trade-offs and the dial"
     }
   ]

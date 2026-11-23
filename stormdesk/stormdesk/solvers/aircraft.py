@@ -1,7 +1,7 @@
 """Integrated aircraft and crew recovery (CP-SAT).
 
 Decides at once which flights operate and which reserve crew covers each legality gap:
-  maximize  Σ operate_f · pax_f · (FPS_f − λ·FRS_f)/100  −  ε · reserves used
+  maximize  Σ operate_f · pax_f · (FPS_f - λ·FRS_f)/100  -  ε · reserves used
   s.t.      a flight whose flight attendants (pilots) fail the duty check operates only with a reserve FA team (pilot pair)
             each reserve covers at most one flight, only flights it is feasible for
             must-cancel flights (aircraft diverted or past its maintenance deadline) do not operate

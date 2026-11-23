@@ -27,8 +27,7 @@ CSS = """<style>
 @property --n {syntax:'<integer>'; initial-value:0; inherits:false}
 :root {--ease:cubic-bezier(0.2,0,0,1); --line:rgba(255,255,255,.09); --ink:#EAF0F8; --dim:#A9B6C9; --ok:#34D399; --warn:#F59E0B; --bad:#F87171; --info:#60A5FA}
 html, body, [data-testid="stApp"] {font-family:'Plus Jakarta Sans',system-ui,sans-serif}
-[data-testid="stApp"] {background:radial-gradient(1100px 560px at 88% -8%,rgba(52,211,153,.10),transparent 60%),
-    radial-gradient(900px 520px at -5% 8%,rgba(96,165,250,.12),transparent 60%),#070B14 !important}
+[data-testid="stApp"] {background:#070B14 !important}   /* flat ground: no decorative glows (UI review 2026-11-22) */
 [data-testid="stHeader"] {background:transparent !important}
 [data-testid="stSidebar"] {background:#0B111E !important;border-right:1px solid var(--line)}
 .block-container {padding-top:1.6rem}
@@ -129,8 +128,24 @@ code, .mono {font-family:'JetBrains Mono',Consolas,monospace}
 </style>"""
 
 
+# On phones Streamlit folds the top navigation into a sidebar list whose <ul> holds <div> section headers, which breaks
+# list semantics (axe: list, listitem). Mark those wrappers as presentational; the links inside stay real links.
+NAV_A11Y = """<script>
+(() => {
+  const fix = () => document.querySelectorAll('[data-testid="stSidebarNavItems"]').forEach((ul) => {
+    if (ul.getAttribute('role') === 'none') return
+    ul.setAttribute('role', 'none')
+    ul.querySelectorAll('li').forEach((li) => li.setAttribute('role', 'none'))
+  })
+  fix()
+  if (!window.__navA11y) { window.__navA11y = new MutationObserver(fix); window.__navA11y.observe(document.body, { childList: true, subtree: true }) }
+})()
+</script>"""
+
+
 def inject() -> None:
     st.markdown(CSS, unsafe_allow_html=True)
+    st.html(NAV_A11Y, unsafe_allow_javascript=True)
 
 
 def bz(inner: str, cls: str = "", style: str = "") -> str:

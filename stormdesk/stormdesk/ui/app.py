@@ -144,26 +144,37 @@ def sidebar():
     return rv, ev
 
 
+def escape_attr(text: str) -> str:
+    """Safe inside an HTML attribute: the level triggers contain apostrophes ("Thursday's first wave")."""
+    from html import escape
+    return escape(str(text), quote=True)
+
+
 def level_bar(level_key: str):
     html = "".join(f"<span class='lvl {'on' if l.key == level_key else ''}' style='--c:{LEVEL_COLORS[l.number]}' "
-                   f"title='{l.trigger}. Decision cycle every {l.heartbeat_min} min.'>{l.number} · {l.name}</span>"
+                   f"title='{escape_attr(l.trigger + '. Decision cycle every ' + str(l.heartbeat_min) + ' min.')}'>{l.number} · {l.name}</span>"
                    for l in LEVELS.values())
     st.markdown(html, unsafe_allow_html=True)
 
 
 # ------------------------------------------------------------------------------------------------ pages
-def player(rv, key: str = "play"):
-    """Play / speed / restart row shared by the replay pages. Returns (playing, seconds)."""
+def player(rv, key: str = "play", extra: bool = False):
+    """Play / speed / restart row shared by the replay pages. Returns (playing, seconds), or with `extra` also two more
+    columns on the same row for the page's own controls."""
     if st.session_state.pop(key + "_stop", False):      # a widget's value can only be set before it is drawn
         st.session_state[key] = False
-    c1, c2, c3 = st.columns([1.1, 1.3, 1], vertical_alignment="bottom")
+    if extra:
+        c1, c2, c3, x1, x2 = st.columns([1.0, 1.1, 0.8, 2.3, 1.0], vertical_alignment="bottom")
+    else:
+        c1, c2, c3 = st.columns([1.1, 1.3, 1], vertical_alignment="bottom")
     playing = c1.toggle("Play the storm", key=key, help="Advances one event every few seconds. Switch off to pause.")
-    secs = c2.select_slider("Seconds per event", options=[3, 5, 8, 12], value=5, key=key + "_secs")
+    secs = c2.select_slider("Seconds per event", options=[3, 5, 8, 12], value=5, key=key + "_secs",
+                            label_visibility="collapsed" if extra else "visible", help="Seconds per event")
     if c3.button("Restart", icon=":material/replay:", width="stretch", key=key + "_restart"):
         st.session_state["_moment"] = 0
         st.session_state[key + "_stop"] = True
         st.rerun()
-    return playing, secs
+    return (playing, secs, (x1, x2)) if extra else (playing, secs)
 
 
 def tick(rv, playing: bool, secs: int, key: str = "play") -> None:
@@ -203,9 +214,10 @@ def airport_page():
     rv, ev = sidebar()
     if rv is None:
         return
-    st.title("MCI airport, live")
-    playing, secs = player(rv, "play_map")
-    airport.render(rv, ev)
+    st.html("<h1 style='font-size:1.15rem !important;margin:0 !important;padding:0 !important;line-height:1.2'>"
+            "MCI airport</h1>")                           # a small h1: tests and screen readers still find the page heading
+    playing, secs, extra = player(rv, "play_map", extra=True)       # no big title: the map and the agent cards must fit one screen
+    airport.render(rv, ev, extra)
     tick(rv, playing, secs, "play_map")
 
 
@@ -313,6 +325,19 @@ def agent_network():
     if rv is None:
         return
     st.title("Agent Network")
+    ids = [e["event_id"] for e in rv.events]
+
+    def _pick():
+        st.session_state["_moment"] = ids.index(st.session_state["net_event"])
+        st.session_state["moment"] = st.session_state["_moment"]
+
+    def _lab(eid):
+        e = rv.events[ids.index(eid)]
+        return f"{eid} · " + ("D1 " if e["time"][:10] == config.DAY1.isoformat() else "D2 ") + e["time"][11:16]
+
+    st.session_state["net_event"] = ev["event_id"]
+    st.pills("Event", ids, key="net_event", on_change=_pick, format_func=_lab, selection_mode="single",
+             help="Pick an event to see its cycle. D1 = day before the storm, D2 = storm day.")
     level_bar(ev["level"])
     st.caption("Hub and spoke: specialists never talk to each other directly. Orange = traffic in the selected event. "
                "Green = AI agents (light green: sub-agents, teal: on-call), amber = humans, slate = code services.")
@@ -333,16 +358,21 @@ def agent_network():
         fig.update_traces(marker=dict(size=13))
         fig.update_layout(margin=dict(l=0, r=0, t=10, b=0))
         st.plotly_chart(fig, width="stretch")
+        who = st.multiselect("Filter by agent or person", sorted(set(cur["from"]) | set(cur["to"])), key="net_filter")
+        view = cur[cur["from"].isin(who) | cur["to"].isin(who)] if who else cur
+        st.dataframe(view[["n", "from", "to", "type", "summary"]].rename(columns={"n": "Order", "from": "From", "to": "To",
+                     "type": "Type", "summary": "Message"}).iloc[::-1], hide_index=True, width="stretch", height=300)
+        st.caption("Newest message first.")
     notes = rv.notes[rv.notes.event_id == ev["event_id"]]
     st.header("What each agent says")
-    cols = st.columns(2)
+    cols = st.columns(3)
     for i, (_, n) in enumerate(notes.iterrows()):
-        with cols[i % 2]:
-            st.markdown(f"<div class='note {'t' if n.source == 'template' else ''}'><b>{label(n.agent)}</b> · "
-                        f"<span class='small'>{n.source}</span><br>{n.headline}<br><span class='small'>{n.explanation}</span></div>",
-                        unsafe_allow_html=True)
+        with cols[i % 3]:
+            st.markdown(f"<div class='note {'t' if n.source == 'template' else ''}'><b>{escape_attr(label(n.agent))}</b> · "
+                        f"<span class='small'>{escape_attr(n.source)}</span><br>{escape_attr(n.headline)}<br>"
+                        f"<span class='small'>{escape_attr(str(n.explanation)[:400])}</span></div>", unsafe_allow_html=True)
             for a in n.asks:
-                st.markdown(f"<div class='ask'>Needs: {a}</div>", unsafe_allow_html=True)
+                st.markdown(f"<div class='ask'>Needs: {escape_attr(a)}</div>", unsafe_allow_html=True)
     tot = rv.until(ev["event_id"], rv.messages).type.value_counts().reset_index()
     tot.columns = ["type", "messages"]
     st.plotly_chart(px.bar(tot, x="type", y="messages", color="type", height=260, title="All messages so far"),
@@ -367,20 +397,23 @@ def decision_room():
     df = pd.DataFrame(opts)
     chosen = rv.steps[rv.steps.task_id == "OR-04"].decision
     chosen = chosen.iloc[0] if len(chosen) else ""
-    cols = st.columns(len(df))
+    cols = st.columns(len(df), gap="small")
+    rows = [("Flights cancelled", "cancelled", "{:,}"), ("Passengers affected", "pax_on_cancelled", "{:,}"),
+            ("Without a seat today", "pax_unprotected", "{:,}"), ("Delay cost", "cost_delay_usd", "${:,.0f}")]
     for c, (_, o) in zip(cols, df.iterrows()):
         with c:
             ok = o.pcs_status == "OK"
-            st.markdown(f"### {o.option}")
-            st.markdown(f"<span style='background:{AI if ok else WARN};color:#0B111E;font-weight:700;padding:3px 10px;border-radius:999px'>"
-                        f"Compliance {o.pcs} · {o.pcs_status}</span>" + ("  ✅ **COO chose**" if o.option in chosen else ""),
-                        unsafe_allow_html=True)
-            st.metric("Flights cancelled", o.cancelled)
-            st.metric("Passengers affected", f"{o.pax_on_cancelled:,}", help="Booked on cancelled flights")
-            st.metric("Without a seat today", f"{o.pax_unprotected:,}")
-            st.metric("Delay cost", f"${o.cost_delay_usd:,.0f}", help="Expected delay minutes × A4A cost per block minute")
-            if o.fail_detail:
-                st.error("Blocking: " + ", ".join(o.fail_detail))
+            tone = AI if ok else "#F87171"
+            body = "".join(f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:6px 0;"
+                           f"border-top:1px solid rgba(255,255,255,.07)'><span class='card-d' style='margin:0'>{lab}</span>"
+                           f"<span style='font:700 1.25rem/1.2 \"JetBrains Mono\",monospace;font-variant-numeric:tabular-nums'>"
+                           f"{fmt.format(o[col])}</span></div>" for lab, col, fmt in rows)
+            chose = (" <span class='chip ghost' style='--c:#34D399'>COO chose</span>" if o.option in chosen else "")
+            block = (f"<div class='card-d' style='color:#FCA5A5;margin-top:10px'>Blocking: {escape_attr(', '.join(o.fail_detail))}</div>"
+                     if o.fail_detail else "")
+            st.html(theme.bz(f"<div class='card-n' style='font-size:1.05rem'>{escape_attr(o.option)}</div>"
+                       f"<div style='margin:8px 0 10px'><span class='chip' style='--c:{tone}'>Compliance {o.pcs} · {o.pcs_status}</span>{chose}</div>"
+                       f"{body}{block}", "rise", "height:100%" + ("" if ok else ";border-color:rgba(248,113,113,.5)")))
             if isinstance(o.get("why_cancel"), dict) and o.why_cancel:
                 with st.expander("Why each cancellation"):
                     for f, w in o.why_cancel.items():
@@ -388,19 +421,23 @@ def decision_room():
             res = {**(o.fa_reserves or {}), **(o.pilot_reserves or {})} if isinstance(o.fa_reserves, dict) else {}
             if res:
                 st.caption("Reserves: " + ", ".join(f"{k}←{v}" for k, v in res.items()))
-    m = df.melt(id_vars="option", value_vars=["pax_on_cancelled", "pax_unprotected", "pax_delay_hours"])
-    st.plotly_chart(px.bar(m, x="variable", y="value", color="option", barmode="group", height=320,
-                           labels={"variable": "", "value": ""}), width="stretch")
-    st.header("Your call")
-    pick = st.radio("If you were the COO:", list(df.option), horizontal=True, index=None)
-    if pick:
-        o = df[df.option == pick].iloc[0]
-        if o.pcs_status == "BLOCKED":
-            st.error("The Approval Gate refuses this option: it breaks a safety rule. Pick another one.")
-        else:
-            reason = st.text_input("Reason code (logged with your decision)", "protect vulnerable passengers and crews")
-            st.success(f"Recorded for this session: {pick}, reason: {reason}. In the live system this goes to the Approval Gate "
-                       "and then down to the directors.")
+    with st.container(border=True):                     # the decision sits right under the options it is about
+        st.subheader("Your call")
+        pick = st.radio("If you were the COO:", list(df.option), horizontal=True, index=None)
+        if pick:
+            o = df[df.option == pick].iloc[0]
+            if o.pcs_status == "BLOCKED":
+                st.error("The Approval Gate refuses this option: it breaks a safety rule. Pick another one.")
+            else:
+                reason = st.text_input("Reason code (logged with your decision)", "protect vulnerable passengers and crews")
+                st.success(f"Recorded for this session: {pick}, reason: {reason}. In the live system this goes to the "
+                           "Approval Gate and then down to the directors.")
+    with st.expander("Compare the options in a chart"):
+        m = df.melt(id_vars="option", value_vars=["pax_on_cancelled", "pax_unprotected", "pax_delay_hours"])
+        m["variable"] = m.variable.map({"pax_on_cancelled": "Passengers on cancelled flights",
+                                        "pax_unprotected": "Without a seat today", "pax_delay_hours": "Passenger delay hours"})
+        st.plotly_chart(px.bar(m, x="variable", y="value", color="option", barmode="group", height=320,
+                               labels={"variable": "", "value": "", "option": ""}), width="stretch")
 
 
 def approval_inbox():
@@ -416,7 +453,7 @@ def approval_inbox():
     if not roles:
         st.info("Nothing is waiting for you at this moment. Move the moment forward or use Jump in the sidebar.")
         return
-    if access.wide(me):                                                       # only wide roles see everyone's load
+    if access.wide(me) and t2.approver.nunique() > 1:                         # a load chart only helps when it compares people
         load = t2.approver.value_counts().rename_axis("role").reset_index(name="requests")
         load["who"] = load.role.map(lambda r: ROLE_TITLES.get(r, r))
         st.plotly_chart(px.bar(load, x="requests", y="who", orientation="h", height=320, color_discrete_sequence=[HUMAN],
@@ -692,13 +729,16 @@ else:
     land = access.landing(user["role"])
     nav: dict[str, list] = {}
     ctx = _moment_ctx()
-    new_n = notify.toast_if_new(user, *ctx) if ctx else 0
+    new_n = notify.new_count(user, *ctx) if ctx else 0
     for key in access.pages_for(user["role"]):
         sec, title, _ = access.PAGES[key]
         nav.setdefault(sec, []).append(st.Page(guarded(key, PAGE_FN[key]), title=(title if key != "mine" or not access.ROLES[user["role"]].all_perspectives else "All perspectives")
                                                + (f" ({new_n} new)" if key == "inbox" and new_n else ""), icon=f":material/{ICON[key]}:", url_path=URL[key],
                                                default=(key == land)))
-    pg = st.navigation({s: nav[s] for s in access.SECTION_ORDER if s in nav})
-    auth_ui.user_box(user)
+    pg = st.navigation({s: nav[s] for s in access.SECTION_ORDER if s in nav}, position="top")   # sidebar = storm clock only
     onboarding.maybe_show(user)
-pg.run()
+try:
+    pg.run()
+finally:                                                   # also after st.stop() on a refused page, so Sign out stays reachable
+    if user is not None:
+        auth_ui.user_box(user)                             # who you are sits at the bottom of the sidebar, under the clock

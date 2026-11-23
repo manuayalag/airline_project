@@ -318,12 +318,14 @@ def _real_layers() -> tuple[list, str | None, int]:
         return [], None, 0
 
 
-def render(rv, ev) -> None:
+def render(rv, ev, extra=None) -> None:
     from stormdesk.auth import access
     from stormdesk.ui import agent_map, characters
     role = (st.session_state.get("user") or {}).get("role", "observer")
     simple = st.session_state.get("detail", "Simple") == "Simple"
-    data_mode = st.segmented_control("Data", ["Replay (storm)", "Live (now)", "Compare"], default="Replay (storm)", key="map_data",
+    st.html("<style>[data-testid='stMainBlockContainer']{padding-top:1.4rem !important}</style>")
+    d_a, d_b = extra if extra else st.columns([2.4, 1], vertical_alignment="bottom")
+    data_mode = d_a.segmented_control("Data", ["Replay (storm)", "Live (now)", "Compare"], default="Replay (storm)", key="map_data",
                                      help="Replay: the simulated storm day with the 12 agents. Live: real aircraft right now with the "
                                           "agents that work on real data. Compare: real aircraft drawn over the replay.") or "Replay (storm)"
     if data_mode == "Live (now)":
@@ -331,14 +333,29 @@ def render(rv, ev) -> None:
         st.caption("LIVE: real aircraft, FAA, weather and radar around MCI right now. Replay moment and storm do not apply here.")
         live_mci.render(embedded=True)
         return
-    chars = st.toggle("Characters", value=False, key="chars_on",
-                      help="Show the agents and people as characters standing in the airport, with a thought bubble and their minds below the map")
     occ, rows, remote = gate_state(rv, ev)
     live.banner(rv, ev, rv.snapshot(ev["event_id"]), compact=True)
+    view = st.segmented_control("View", ["Agents at work", "3D airport", "Network"], default="Agents at work", key="map_view",
+                                label_visibility="collapsed",
+                                help="Agents at work: a plan of MCI with every message travelling between agents and people. "
+                                     "3D airport: gates, ramp and storm in 3D. Network: Southwest's routes from MCI.") or "Agents at work"
+    if data_mode == "Compare" and view == "Agents at work":
+        view = "3D airport"                                   # real aircraft can only be drawn on the 3D map
     msgs = agent_map.visible_messages(rv.messages[rv.messages.event_id == ev["event_id"]].sort_values("n"), role)
-    c1, c2, c3, c4 = st.columns([1.5, 0.9, 1.3, 2.6], vertical_alignment="bottom")
-    view = c1.segmented_control("View", ["Airport", "Network"], default="Airport", key="map_view", label_visibility="collapsed") or "Airport"
-    show_agents, upto, playing = agent_map.controls(len(msgs), ev["event_id"], (c2, c3, c4)) if view == "Airport" else (False, 0, False)
+    own = set(access.ROLES[role].agents) - {"*"}
+    agent_keys = {"orchestrator"} | (own if not access.wide(role) else {a.key for a in agent_map.C.AGENTS})
+    if view == "Agents at work":
+        _agents_at_work(rv, ev, msgs, agent_keys, role, occ, remote, simple)
+        return
+    view = "Airport" if view == "3D airport" else view
+    chars = False
+    if view == "Airport":
+        c1, c2, c3, c4 = st.columns([0.9, 0.9, 1.3, 2.6], vertical_alignment="bottom")
+        chars = c1.toggle("Characters", value=False, key="chars_on",
+                          help="Show the agents and people as characters standing in the airport, with their minds below the map")
+        show_agents, upto, playing = agent_map.controls(len(msgs), ev["event_id"], (c2, c3, c4))
+    else:
+        show_agents, upto, playing = False, 0, False
     sel_key = "map_sel"
     selected = st.session_state.get(sel_key)
     real_n, real_t = 0, None
@@ -350,8 +367,7 @@ def render(rv, ev) -> None:
         else:
             layers = _airport_layers(rv, ev, occ, selected)
             if show_agents:
-                own = set(access.ROLES[role].agents) - {"*"}
-                keys = {"orchestrator"} | (own if not access.wide(role) else {a.key for a in agent_map.C.AGENTS})
+                keys = agent_keys
                 al = agent_map.layers(msgs, upto, keys, all_labels=not simple)
                 if chars:
                     al = [l for l in al if l.id not in characters.SPHERE_LAYERS]
@@ -361,7 +377,7 @@ def render(rv, ev) -> None:
             if data_mode == "Compare":
                 real_layers, real_t, real_n = _real_layers()
                 layers += real_layers
-        state = st.pydeck_chart(_deck(layers, view), height=640, on_select="rerun", selection_mode="single-object",
+        state = st.pydeck_chart(_deck(layers, view), height=480, on_select="rerun", selection_mode="single-object",
                                 key=f"deck_{view}_{int(show_agents)}_{data_mode}", alt="3D map of Kansas City International with gates, ramp, runways, storm and agents")
         try:
             objs = state.selection.objects
@@ -378,10 +394,6 @@ def render(rv, ev) -> None:
                     else "would be real, but no live recording is available (start LIVE.bat).")
                  + " They are never the same flights.</div>")
         miles, sentence = storm_report(rv, ev)
-        html(f"<div class='foot'>{escape(sentence)} Gates: columns are aircraft, height = passengers booked; yellow boarding, "
-             "red held past departure, blue reserve crew. Agent positions are schematic (above the area each serves); the messages "
-             "are real data from the run. Map: OpenStreetMap contributors (ODbL), CARTO basemap. Flight-to-gate assignment and "
-             "storm position are synthetic; Southwest gates from the Kansas City Star (Oct 2023).</div>")
         if panel_args:
             characters.panel(*panel_args)
         if selected:
@@ -401,27 +413,68 @@ def render(rv, ev) -> None:
         stat = area_status(rv, ev, occ, remote)
         held = sum(1 for o in occ.values() if o["state"] == "held")
         if show_agents and view == "Airport":
-            agent_map.panel(msgs, upto, role, rv)
+            with st.container(height=330, border=False):
+                agent_map.panel(msgs, upto, role, rv)
         else:
             html(tiles([tile(len(occ), "Aircraft at gates", 1), tile(held, "Held past departure", 2, tone="bad" if held else ""),
                         tile(remote, "Waiting for a gate", 3)], 3))
-        mine = [(a, ag, ro) for a, ag, ro in AREAS if access.sees_area(role, a)]
-        calm = 0
-        for k, (area, agents, roles) in enumerate(mine):
-            color, text = stat[area]
-            act = [notes[a] for a in agents if a in notes] or [t for t in steps[steps.agent.isin(agents)].task.head(1)]
-            asks = steps[steps.approver.isin(roles) & steps.tier.isin(["T2", "T3"])]
-            if simple and color == OK and not asks.shape[0] and not act:
-                calm += 1                                    # simple view: only areas that need attention
-                continue
-            ask_html = "".join(f"<div class='card-d' style='color:#FCD34D'>Needs {escape(ROLE_TITLES.get(a.approver, a.approver))}: "
-                               f"{escape(a.task)}</div>" for a in asks.itertuples())
-            who = ", ".join(label(a) for a in agents)
-            html(bz(f"<div class='card-n'><span class='live' style='background:{color}'></span>{escape(area)}</div>"
-                    f"<div class='card-d'><b>{escape(text)}</b></div>"
-                    f"<div class='card-d'>{escape(who)}: {escape(act[0]) if act else 'standing by'}</div>{ask_html}",
-                    f"agent {'on' if act else 'idle'} rise-s", f"--i:{k};margin-bottom:8px"))
-        if calm:
-            st.caption(f"{calm} more area{'s' if calm > 1 else ''} normal. Switch Detail to Full in the sidebar to see them.")
+    _area_cards(rv, ev, occ, remote, role, simple)
     if view == "Airport":
         agent_map.advance(len(msgs), playing)
+
+def _area_cards(rv, ev, occ, remote, role, simple) -> None:
+    from stormdesk.auth import access
+    steps = rv.steps[rv.steps.event_id == ev["event_id"]]
+    notes = {n.agent: n.headline for n in rv.notes[rv.notes.event_id == ev["event_id"]].itertuples()}
+    stat = area_status(rv, ev, occ, remote)
+    sentence = storm_report(rv, ev)[1]
+    mine = [(a, ag, ro) for a, ag, ro in AREAS if access.sees_area(role, a)]
+    calm, cards = 0, []
+    for k, (area, agents, roles) in enumerate(mine):
+        color, text = stat[area]
+        act = [notes[a] for a in agents if a in notes] or [t for t in steps[steps.agent.isin(agents)].task.head(1)]
+        asks = steps[steps.approver.isin(roles) & steps.tier.isin(["T2", "T3"])]
+        if simple and color == OK and not asks.shape[0] and not act:
+            calm += 1                                    # simple view: only areas that need attention
+            continue
+        who = ", ".join(label(a) for a in agents)
+        ask_html = (f"<div class='card-d clamp' style='color:#FCD34D'>Needs {escape(ROLE_TITLES.get(asks.iloc[0].approver, asks.iloc[0].approver))}: "
+                    f"{escape(asks.iloc[0].task)}" + (f" (+{len(asks) - 1})" if len(asks) > 1 else "") + "</div>") if len(asks) else ""
+        cards.append(bz(f"<div class='card-n'><span class='live' style='background:{color}'></span>{escape(area)}</div>"
+                        f"<div class='card-d clamp' title='{escape(text, quote=True)}'><b>{escape(text)}</b></div>"
+                        f"<div class='card-d clamp' title='{escape(who + ': ' + (act[0] if act else 'standing by'), quote=True)}'>"
+                        f"{escape(who)}: {escape(act[0]) if act else 'standing by'}</div>{ask_html}",
+                        f"agent {'on' if act else 'idle'} rise-s", f"--i:{k};margin:0;height:100%"))
+    if cards:
+        html("<style>.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}"
+             ".agrid .card-n{font-size:.9rem;line-height:1.25}.agrid .card-d{font-size:.8rem;line-height:1.35;margin-top:3px}</style>"
+             "<div class='agrid' style='display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:8px;margin-top:4px'>"
+             + "".join(cards) + "</div>")
+    with st.expander("About this map and its data"):
+        html(f"<div class='foot'>{escape(sentence)} Gates: columns are aircraft, height = passengers booked; yellow boarding, "
+             "red held past departure, blue reserve crew. Agent positions are schematic (above the area each serves); the messages "
+             "are real data from the run. Map: OpenStreetMap contributors (ODbL), CARTO basemap. Flight-to-gate assignment and "
+             "storm position are synthetic; Southwest gates from the Kansas City Star (Oct 2023).</div>")
+    if calm:
+        st.caption(f"{calm} more area{'s' if calm > 1 else ''} normal. Switch Detail to Full in the sidebar to see them.")
+
+
+def _agents_at_work(rv, ev, msgs, keys, role, occ, remote, simple) -> None:
+    """Default view: the 2D plan with messages travelling between stations (browser-side playback), then what lies
+    behind the current message and inside the agents' minds."""
+    from stormdesk.ui import agent_map, agent_stage, characters
+    ramp_open = bool(rv.snapshot(ev["event_id"]).get("ramp_open"))
+    idx = min(agent_stage.stage(msgs, keys, ev["event_id"], role, ramp_open, key="agent_stage"), len(msgs))
+    detail = st.container()
+    with detail:                                            # stacked, full width: the shared-state table needs the room
+        if idx and len(msgs):
+            m = msgs.iloc[idx - 1]
+            html(f"<div class='sec'>Selected message: {idx} of {len(msgs)}</div>"
+                 "<div class='foot' style='margin:-4px 0 6px 2px'>Pause or step on the map to select another one.</div>")
+            agent_map._detail(m, msgs, rv, True)
+        else:
+            html("<div class='sec'>What lies behind a message</div><div class='foot'>Pause or step the conversation on the map "
+                 "to open the message here: full text, the reply, the action and its numbers.</div>")
+    characters.panel(rv, ev, keys, msgs, idx)
+    _area_cards(rv, ev, occ, remote, role, simple)
+

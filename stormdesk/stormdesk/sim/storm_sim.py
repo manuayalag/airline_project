@@ -77,15 +77,25 @@ class Storm:
     signal: bool
     closures: list = field(default_factory=list)
     confirm: bool = False
+    kind: str = "storm"                # storm | outage | snow (see SCENARIOS)
+    forecast: bool = True              # known the day before: STORMDESK can plan on Day 1 and call reserves in the morning
+    blocks_departures: bool = False    # nationwide stop: no departures from MCI while it lasts
+    overhead: bool = True              # thunderstorm overhead closes the ramp for up to 4 h after the stop starts
+    deice: int = 0                     # minutes added to every departure inside the event window (snow)
 
     @property
     def long(self) -> bool:
         return self.gs_end >= DAY_END
 
     def ramp_open(self, t: int) -> bool:
-        if self.gs_start - 15 <= t < min(self.gs_end, self.gs_start + 240):      # storm overhead
+        if self.blocks_departures and self.gs_start <= t < self.gs_end:
+            return False
+        if self.overhead and self.gs_start - 15 <= t < min(self.gs_end, self.gs_start + 240):      # storm overhead
             return False
         return not any(a <= t < b for a, b in self.closures)
+
+    def deice_at(self, t: int) -> int:
+        return self.deice if self.window[0] <= t < self.window[1] else 0
 
 
 def draw_storm(seed: int) -> Storm:
@@ -103,6 +113,70 @@ def draw_storm(seed: int) -> Storm:
         closures.append((a, a + r.randint(*P["lightning_closure_min"])))
     confirm = r.random() < (P["confirm_hit_rate"] if long else P["confirm_false_alarm"])
     return Storm(seed, w, g0, g1, r.randint(*P["gdp_inbound_delay_min"]), signal, closures, confirm)
+
+
+# Systems outage, inspired by the 13 Nov 2026 nationwide FAA ground stop (20:54 UTC = 14:54 Central, about 265 min;
+# CNBC and Wikipedia, read 2026-11-17). The spread around those values is an ASSUMPTION.
+OUTAGE_PARAMS = {
+    "ground_stop_start": ("13:00", "17:00"),
+    "p_long_ground_stop": 0.1,
+    "short_ground_stop_min": (120, 300),
+}
+
+# Snow at MCI. ASSUMPTIONS with no source yet, approved by Manu on 2026-11-23 for the demo (docs/SCENARIOS_PLAN.md 2.2).
+SNOW_PARAMS = {
+    "window": ("05:00", "13:00"),
+    "window_shift_min": (-60, 60),
+    "deice_min": (15, 40),
+    "plow_closures": (2, 4),
+    "plow_closure_min": (30, 60),
+    "gdp_inbound_delay_min": (45, 150),
+    "ground_stop_start": ("07:00", "11:00"),
+    "p_long_ground_stop": 0.25,
+    "short_ground_stop_min": (60, 180),
+}
+
+
+def _signals(r: random.Random, long: bool) -> tuple[bool, bool]:
+    P = STORM_PARAMS
+    signal = r.random() < (P["signal_hit_rate"] if long else P["signal_false_alarm"])
+    confirm = r.random() < (P["confirm_hit_rate"] if long else P["confirm_false_alarm"])
+    return signal, confirm
+
+
+def draw_outage(seed: int) -> Storm:
+    r = random.Random(seed)
+    P = OUTAGE_PARAMS
+    g0 = r.randint(_m(P["ground_stop_start"][0]), _m(P["ground_stop_start"][1]))
+    long = r.random() < P["p_long_ground_stop"]
+    g1 = DAY_END + 600 if long else g0 + r.randint(*P["short_ground_stop_min"])
+    signal, confirm = _signals(r, long)
+    return Storm(seed, (g0, min(g1, DAY_END)), g0, g1, 0, signal, [], confirm,
+                 kind="outage", forecast=False, blocks_departures=True, overhead=False)
+
+
+def draw_snow(seed: int) -> Storm:
+    r = random.Random(seed)
+    P = SNOW_PARAMS
+    s = r.randint(*P["window_shift_min"])
+    w = (_m(P["window"][0]) + s, _m(P["window"][1]) + s)
+    g0 = r.randint(_m(P["ground_stop_start"][0]), _m(P["ground_stop_start"][1]))
+    long = r.random() < P["p_long_ground_stop"]
+    g1 = DAY_END + 600 if long else g0 + r.randint(*P["short_ground_stop_min"])
+    signal, confirm = _signals(r, long)
+    closures = []
+    for _ in range(r.randint(*P["plow_closures"])):
+        a = r.randint(w[0], w[1] - 30)
+        closures.append((a, a + r.randint(*P["plow_closure_min"])))
+    return Storm(seed, w, g0, g1, r.randint(*P["gdp_inbound_delay_min"]), signal, closures, confirm,
+                 kind="snow", forecast=True, blocks_departures=False, overhead=False, deice=r.randint(*P["deice_min"]))
+
+
+SCENARIOS = {   # key -> (name, draw, status)
+    "storm": ("Thunderstorm", draw_storm, "keynote assumptions"),
+    "outage": ("Systems outage (inspired by 13 Nov 2026)", draw_outage, "start and length from the real event; spread assumed"),
+    "snow": ("Snow", draw_snow, "assumptions approved 2026-11-23, no source yet"),
+}
 
 
 class Data:
@@ -173,6 +247,7 @@ class Outcome:
     cost_usd: float = 0.0
     avoidable_cancels: int = 0         # cancelled although the flight could have operated legally
     avoidable_by_stage: dict = field(default_factory=dict)
+    scenario: str = "storm"
 
 
 class Day:
@@ -186,7 +261,7 @@ class Day:
         self.reserve_for: dict[str, str] = {}
         self.departed: dict[str, int] = {}
         self.illegal = 0
-        self.out = Outcome(policy, storm.seed, storm.long, storm.signal)
+        self.out = Outcome(policy, storm.seed, storm.long, storm.signal, scenario=storm.kind)
 
     # ------------------------------------------------------------------ physics
     def aircraft_ready(self, fid: str) -> int | None:
@@ -214,6 +289,8 @@ class Day:
         t = max(r.dep, ready) if ready is not None else None
         while t is not None and t < DAY_END and not self.s.ramp_open(t):
             t += 5
+        if t is not None:
+            t += self.s.deice_at(t)
         if t is not None and t >= DAY_END:
             t = None
         if fid in self.cancel_at:                                   # cancelled meanwhile by a plan
@@ -279,16 +356,17 @@ class Day:
 
     def stormdesk(self, env: simpy.Environment):
         f, s = self.d.f, self.s
-        # Day 1 18:00 (t < 0): proactive cancellations among window flights
-        window = [x for x in f.index if s.window[0] - 60 <= f.loc[x, "dep"] <= s.window[1] + 60]
-        p = self.plan(window, self.d.scores_day1, 0, self.lam, crews=False)
-        for x in p["cancel"]:
-            self.cancel(x, -360, "proactive day before")
-        # 07:00: reserves for crews predicted to time out at the expected GDP delay
-        yield env.timeout(_m("07:00"))
-        rest = [x for x in f.index if x not in self.cancel_at and f.loc[x, "dep"] > env.now]
-        p = self.plan(rest, self.d.scores_day2, PB.gdp_expected_delay_min, 0.0, crews=True)
-        self.reserve_for.update(p["fa_reserves"])     # reversible: reserves only; cancellations wait for certainty
+        if s.forecast:                                # an outage gives no warning: these two steps cannot happen
+            # Day 1 18:00 (t < 0): proactive cancellations among window flights
+            window = [x for x in f.index if s.window[0] - 60 <= f.loc[x, "dep"] <= s.window[1] + 60]
+            p = self.plan(window, self.d.scores_day1, 0, self.lam, crews=False)
+            for x in p["cancel"]:
+                self.cancel(x, -360, "proactive day before")
+            # 07:00: reserves for crews predicted to time out at the expected GDP delay
+            yield env.timeout(_m("07:00"))
+            rest = [x for x in f.index if x not in self.cancel_at and f.loc[x, "dep"] > env.now]
+            p = self.plan(rest, self.d.scores_day2, PB.gdp_expected_delay_min, 0.0, crews=True)
+            self.reserve_for.update(p["fa_reserves"])     # reversible: reserves only; cancellations wait for certainty
         # ground stop + 10 min: option B
         yield env.timeout(max(0, s.gs_start + 10 - env.now))
         rest = [x for x in f.index if x not in self.cancel_at and x not in self.departed and f.loc[x, "dep"] > env.now]
@@ -336,6 +414,7 @@ class Day:
         t = max(self.d.f.loc[fid, "dep"], ready)
         while t < DAY_END and not self.s.ramp_open(t):
             t += 5
+        t += self.s.deice_at(t)
         return t < DAY_END and (t - self.d.f.loc[fid, "dep"]) <= self.d.f.loc[fid, "pilot_margin"] and \
             (t - self.d.f.loc[fid, "dep"]) <= self.d.f.loc[fid, "fa_margin"]
 
@@ -429,11 +508,12 @@ class Day:
 
 
 def simulate(seeds: int = 50, start: int = 1000, risk_aversion: float | None = None, data: Data | None = None,
-             closure: str = "staged") -> pd.DataFrame:
+             closure: str = "staged", scenario: str = "storm") -> pd.DataFrame:
     data = data or Data()
+    draw = SCENARIOS[scenario][1]
     rows = []
     for k in range(start, start + seeds):
-        storm = draw_storm(k)
+        storm = draw(k)
         for policy in ("baseline", "stormdesk"):
             rows.append(asdict(Day(data, storm, policy, risk_aversion, closure).run()))
     return pd.DataFrame(rows)
@@ -514,7 +594,14 @@ def write_report(df: pd.DataFrame, path=None, sweep: pd.DataFrame | None = None)
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--seeds", type=int, default=50)
+    ap.add_argument("--scenario", choices=list(SCENARIOS), default="storm")
     a = ap.parse_args()
+    if a.scenario != "storm":
+        df = simulate(a.seeds, scenario=a.scenario)
+        config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+        df.to_csv(config.REPORTS_DIR / f"evaluation_{a.scenario}.csv", index=False)
+        print(summarize(df)[["metric", "baseline_mean", "stormdesk_mean", "change_pct"]].to_string(index=False))
+        return
     df = simulate(a.seeds)
     out = config.REPORTS_DIR / "evaluation.csv"
     config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)

@@ -14,7 +14,9 @@ Agentic AI operations system for a Southwest Airlines severe-thunderstorm disrup
 | `IMPLEMENTATION_PLAN.md` | The plan: decisions, agent roster v2, sprints S1-S6 mapped to course weeks 9-15 |
 | `PROGRESS.md` | What is done, decisions, what is next |
 | `ORG_WORKFLOW_MAP.md` | **Generated** from the catalog. Do not edit by hand |
-| `CASE_RUN.md`, `SAFETY_AUDIT.md`, `EVALUATION.md` | **Generated** by the case run, the safety audit and the simulation |
+| `CASE_RUN.md`, `SAFETY_AUDIT.md`, `EVALUATION.md`, `EVALUATION_SCENARIOS.md` | **Generated** by the case run, the safety audit and the simulation (one scenario, then all scenarios) |
+| `docs/SCENARIOS_PLAN.md` | Plan to Demo Day: scenarios (thunderstorm, systems outage, snow draft), user tests, rehearsal |
+| `docs/reports/` | Dated reports, one per significant change |
 | `BUSINESS_MODEL.md`, `SCALE_DESIGN.md`, `DEMO_SCRIPT.md` | Week 13, Week 14 and Week 12 / Demo Day documents |
 | `AGENT_SPECS.md`, `AGENT_INTERACTIONS.md`, `WORKFLOW_MAP.md` | Agent specs, protocol, scores (design docs) |
 | `research/01-07` | Sourced research; 06 = airline IROPS process benchmark, 07 = MCI airport layout (gates, runways, map sources) |
@@ -36,12 +38,13 @@ python -m stormdesk.scoring.scorecard    # flight scores -> reports/SCORECARD.md
 python -m stormdesk.workflow.render      # catalog -> ../ORG_WORKFLOW_MAP.md
 python -m stormdesk.agents.run          # storm + agent notes -> data/runs.db, ../CASE_RUN.md
 streamlit run stormdesk/ui/app.py        # the app
-python -m stormdesk.sim.storm_sim --seeds 50   # evaluation -> ../EVALUATION.md
+python -m stormdesk.sim.storm_sim --seeds 50   # evaluation -> ../EVALUATION.md (thunderstorm only)
+python -m stormdesk.sim.scenarios --seeds 50   # thunderstorm + systems outage + snow (assumptions approved 2026-11-23) -> ../EVALUATION_SCENARIOS.md
 python -m stormdesk.safety.audit         # Week 10 audit -> ../SAFETY_AUDIT.md
 python -m stormdesk.geo.build            # OSM snapshot -> data/geo/mci.json (--download refreshes it)
 python -m stormdesk.live.poller          # live MCI recorder -> data/live.db (separate process; --once, --no-llm)
 python -m stormdesk.live.report          # coverage of the live recording
-python -m pytest                         # must stay green (122 passed, 1 skipped)
+python -m pytest                         # must stay green (134 passed, 1 skipped)
 python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (app running; CHROME_PATH = chrome-headless-shell)
 ```
 
@@ -59,11 +62,12 @@ python -m stormdesk.ui.ux_test --port 8501   # browser sweep + 13 user tasks (ap
 - Every page function is wrapped by `guarded()` in `app.py`; typing a forbidden URL shows "Your role does not include this page".
 - The home page is served at `/`, not `/live`. Streamlit widget state is lost on each new page load, so a new `goto` resets Detail to Simple.
 - First sign-in shows the tour once per user (`onboarded` flag); tests that need it again call `store.mark_onboarded(user, False)`.
-- Agents on the map: `ui/agent_map.py`. Positions are schematic and labelled so; messages are real. `tests/test_agent_map.py` pins the design rules (hub and spoke, only the Orchestrator asks people, people answer to the gate).
+- Agents on the map: default view **Agents at work** (`ui/agent_stage.py`, a Streamlit custom component v2: 2D OSM plan, Orchestrator on the terminal, specialists on a ring grouped Operations / Passengers / Control, on-call agents dashed, people on a top band, messages travel as packets; playback runs in the browser, no reruns; `window.__stormStage.frame(i, t)` draws frame-exact for recordings). The 3D map (`ui/agent_map.py`) stays as "3D airport". Positions are schematic and labelled so; messages are real. `tests/test_agent_map.py` and `tests/test_agent_stage.py` pin the design rules (hub and spoke, only the Orchestrator asks people, people answer to the gate, no overlapping stations).
 
 ## UI (Streamlit, `stormdesk/stormdesk/ui/`)
-- 17 pages in 6 sections (Watch, Decide, Understand, Operate, Admin, Help); a role sees only its own (Watch, Decide, Understand, Operate) wired in `app.py`; each big page is its own module (`live.py`, `airport.py`, `stakeholders.py`, `theory.py`, `simulator.py`).
-- **One dark theme for the whole app:** tokens, components (`bz` double-bezel card, `tile`, `chip`), motion and the Plotly template live in `theme.py`; Streamlit colours in `.streamlit/config.toml`. Do not add page-level light styles.
+- 18 pages in 6 sections (Watch, Decide, Understand, Operate, Admin, Help) in the **top navigation** (`st.navigation(position="top")`); the sidebar holds only the storm clock (Jump, Previous/Next, Detail, Moment) and, at the bottom, who is signed in. A role sees only its own pages, wired in `app.py`; each big page is its own module (`live.py`, `airport.py`, `stakeholders.py`, `theory.py`, `simulator.py`). Browser tests open pages with `nav_go()` and read menus with `nav_titles()` (`stTopNavSection` / `stTopNavDropdownLink`).
+- **One dark theme for the whole app:** tokens, components (`bz` double-bezel card, `tile`, `chip`), motion and the Plotly template live in `theme.py`; Streamlit colours in `.streamlit/config.toml`. Flat ground, no decorative glows. Do not add page-level light styles. Design system and usability review: `docs/UI_REVIEW_AND_DESIGN_SYSTEM.md` (colour = meaning: blue code, green AI, amber people, red blocked; shape too: circle AI, rounded square person, diamond code).
+- Approvals are announced by the banner and the menu badge only (no toast). The Decision Room keeps the choice directly under the option cards.
 - Accent emerald for interface; status colours (ok / warn / bad / info) only for state and always with a text label; chart series STORMDESK = blue, reactive NOC = orange (validated dataviz order).
 - Motion must explain a change (new event, number moving, flight flipping) and stop under `prefers-reduced-motion`.
 - No em-dashes in visible text, including agent templates.

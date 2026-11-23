@@ -29,6 +29,15 @@ videos/**/renders/
 videos/**/render.log
 videos/**/node_modules/
 videos/**/.cache/
+# Regenerable video inputs (capture/capture_app.py, capture/capture_stage.py, build/voice.py)
+videos/**/capture/frames/
+videos/**/assets/shots/
+videos/**/assets/voice/phrases/
+videos/**/.hyperframes/
+videos/**/capture/*.log
+videos/**/build/*.log
+videos/**/build/check.json
+videos/**/build/snap*.json
 
 # Office lock files and OS noise
 ~$*
@@ -37,8 +46,14 @@ Thumbs.db
 desktop.ini
 
 # Local editor / agent state
+.obsidian/
+stormdesk/data/app.log
 .claude/settings.local.json
 .vscode/
 
 stormdesk/data/streamlit.log
 stormdesk/data/ux_run.log
+videos/**/.thumbnails/
+videos/**/build/*.err
+videos/**/build/qa*.txt
+videos/**/.waveform-cache/

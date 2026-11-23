@@ -34,15 +34,21 @@ def _age(t: str | None) -> str:
 
 
 def freshness(c) -> None:
-    chips = []
+    chips, stale = [], 0
     for src, name in SOURCES.items():
         r = c.execute("select t, ok from polls where source=? order by id desc limit 1", (src,)).fetchone()
         if not r:
             continue
         age_s = (datetime.now(timezone.utc) - datetime.fromisoformat(r["t"])).total_seconds()
-        color = OK if r["ok"] and age_s < 600 else WARN if r["ok"] else BAD
-        chips.append(chip(f"{name} {'ok' if r['ok'] else 'error'}, {_age(r['t'])}", color, ghost=True))
+        old = age_s >= 600
+        stale += old
+        color = BAD if not r["ok"] else WARN if old else OK
+        state = "error" if not r["ok"] else "stale" if old else "ok"           # the word, not only the colour (WCAG 1.4.1)
+        chips.append(chip(f"{name} {state}, {_age(r['t'])}", color, ghost=True))
     html("<div style='display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px 0'>" + "".join(chips) + "</div>")
+    if stale:
+        st.caption("Some feeds are more than 10 minutes old: the recorder is not running. Start LIVE.bat (or "
+                   "`python -m stormdesk.live.poller`) to bring them back; this page only reads what it records.")
 
 
 def aircraft_layers(rows: list[dict], trails: dict) -> list:
@@ -277,7 +283,8 @@ def render(embedded: bool = False) -> None:
         at = d.select_slider("Recorded moment", options=recorded, value=recorded[-1], key="mci_at",
                              format_func=lambda t: analyst.local(t)[11:])
     else:
-        d.caption("Refreshes every 20 s while this page is open.")
+        d.button("Refresh now", icon=":material/refresh:", key="mci_refresh", width="stretch",
+                 help="Reads the newest recording now. It also refreshes by itself every 20 s while this page is open.")
 
     @st.fragment(run_every=20 if mode == "Live" else None)
     def live_view():

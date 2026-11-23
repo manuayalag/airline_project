@@ -70,6 +70,7 @@ The class "Passenger Recovery" sheet gives **counts per flight** (booked, connec
 | **Model** | `claude-opus-5-5` (live mode) |
 
 **Tools**
+
 | Tool | R/W | Tier |
 |---|---|---|
 | `faa_status(airport)` | R | T0 |
@@ -109,6 +110,7 @@ The class "Passenger Recovery" sheet gives **counts per flight** (booked, connec
 - Conflicts surfaced
 
 **Failure modes and mitigations**
+
 | Failure mode | Mitigation |
 |---|---|
 | Over-delegates or loops | Max 1 delegation per specialist per cycle; max 2 revision rounds; stop rule |
@@ -127,6 +129,7 @@ The class "Passenger Recovery" sheet gives **counts per flight** (booked, connec
 | **Model** | `claude-sonnet-5-5` |
 
 **Tools**
+
 | Tool | R/W | Tier |
 |---|---|---|
 | `pax_list_affected(flight_ids)` | R | T0 |
@@ -176,6 +179,7 @@ The class "Passenger Recovery" sheet gives **counts per flight** (booked, connec
 | **Model** | `claude-sonnet-5-5` |
 
 **Tools**
+
 | Tool | R/W | Tier |
 |---|---|---|
 | `ac_status(aircraft_ids)` | R | T0 |
@@ -222,6 +226,7 @@ No tool can release, divert or dispatch a flight (T3).
 | **Model** | `claude-sonnet-5-5` |
 
 **Tools**
+
 | Tool | R/W | Tier |
 |---|---|---|
 | `crew_assignments(flight_ids)` | R | T0 |
@@ -264,6 +269,7 @@ No tool can release, divert or dispatch a flight (T3).
 | **Model** | `claude-haiku-5-5` for drafts, `claude-sonnet-5-5` for consistency checks |
 
 **Tools**
+
 | Tool | R/W | Tier |
 |---|---|---|
 | `comms_stakeholder_registry()` | R | T0 |
@@ -301,6 +307,7 @@ No tool can release, divert or dispatch a flight (T3).
 | **Model** | `claude-sonnet-5-5`, used only to explain. The score is pure code. |
 
 **Tools**
+
 | Tool | R/W | Tier |
 |---|---|---|
 | `rules_evaluate(plan)` (authoritative) | R | T0 |
@@ -337,6 +344,7 @@ No tool can release, divert or dispatch a flight (T3).
 | **Model** | `claude-sonnet-5-5` |
 
 **Tools**
+
 | Tool | R/W | Tier |
 |---|---|---|
 | `mx_status(aircraft_ids)` | R | T0 |

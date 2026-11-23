@@ -42,14 +42,10 @@ def banner(user: dict, rv, ev, deadlines: dict) -> None:
          f"{msg}</div>")
 
 
-def toast_if_new(user: dict, rv, ev) -> int:
-    """One toast when the moment brings new requests for this role. Returns the count for the menu badge."""
+def new_count(user: dict, rv, ev) -> int:
+    """How many requests this moment brings for the role (the menu badge). No toast: the banner on every page and the
+    Inbox list already say it, and a third copy of the same news only teaches people to ignore alerts (UI review F3)."""
     if not _applies(user):
         return 0
     now, _ = requests_for(rv, ev["event_id"], user["role"])
-    key = f"_notified_{user['username']}"
-    if len(now) and st.session_state.get(key) != ev["event_id"]:
-        st.toast(f"{len(now)} new approval{'s' if len(now) > 1 else ''} for you at {ev['time'][11:16]}",
-                 icon=":material/notifications:")
-    st.session_state[key] = ev["event_id"]
     return len(now)

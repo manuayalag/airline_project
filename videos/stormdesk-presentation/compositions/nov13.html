@@ -1,0 +1,36 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;background:#0B111E;font-family:"Inter",sans-serif;color:#EAF0F8}
+#root *{box-sizing:border-box}
+.abs{position:absolute}
+.disp{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.04}
+.ring{position:absolute;border:5px solid var(--c);border-radius:16px;opacity:0}
+.tag{position:absolute;padding:10px 20px 12px;border-radius:12px;background:var(--c);color:#0B111E;font:700 36px/1.1 "Space Grotesk",sans-serif;white-space:nowrap;opacity:0}
+.who{position:absolute;left:104px;top:72px;padding:14px 26px 16px;border-radius:14px;background:#F59E0B;color:#0B111E;font:700 44px/1 "Space Grotesk",sans-serif;opacity:0}
+.who small{display:block;font:600 28px/1.2 "Inter",sans-serif;margin-top:8px}
+.w{display:inline-block;opacity:0}
+.src{position:absolute;left:104px;bottom:54px;font:400 28px/1.3 "Inter",sans-serif;color:#A9B6C9;opacity:0}
+
+
+</style>
+<div id="root" data-composition-id="nov13" data-width="1920" data-height="1080">
+<div class="abs" id="nov13-all" data-hold style="inset:0"><div class="abs disp" id="nov13-e" style="left:150px;top:150px;font-size:56px;color:#F59E0B;opacity:0">13 November 2026 · FAA ground stop</div><div class="abs" id="nov13-r1" style="left:150px;top:290px;opacity:0"><div class="disp" style="font-size:210px">4 h 25 min</div><div style="font:400 40px Inter,sans-serif;color:#A9B6C9;margin-top:10px">nationwide stop, a systems failure, no weather</div></div><div class="abs" id="nov13-r2" style="left:150px;top:640px;opacity:0"><div class="disp" style="font-size:210px;color:#F59E0B"><span id="nov13-n">0</span>+</div><div style="font:400 40px Inter,sans-serif;color:#A9B6C9;margin-top:10px">flights disrupted</div></div><div class="src" id="nov13-src">Sources: CNBC (13 Nov 2026); FlightAware via Wikipedia (15 Nov 2026). Sources differ on cancellations.</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#nov13-e",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.25},0.350);
+tl.fromTo("#nov13-r1",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.3,ease:"expo.out"},2.735);
+tl.fromTo("#nov13-r2",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.3,ease:"expo.out"},8.502);
+(function(){const o={v:0};const el=document.getElementById("nov13-n");tl.to(o,{v:10000,duration:1.4,ease:"power2.out",onUpdate:()=>{el.textContent=""+Math.round(o.v).toLocaleString('en-US')+"";}},8.602);tl.call(()=>{},[],8.602);})();
+tl.to("#nov13-src",{opacity:1,duration:.3},2.335);
+tl.to("#nov13-all",{opacity:0,filter:"blur(8px)",duration:.24,ease:"power3.in"},11.310);
+window.__timelines=window.__timelines||{};
+window.__timelines["nov13"]=tl;
+</script>
+</template>

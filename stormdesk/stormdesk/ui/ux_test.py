@@ -94,7 +94,7 @@ def login_admin(page: Page, port: int) -> None:
     page.get_by_role("textbox", name="Username").fill("admin")
     page.get_by_role("textbox", name="Password").fill(admin_password())
     page.get_by_role("button", name="Sign in").click()
-    page.wait_for_selector('[data-testid="stSidebarNav"]', timeout=120000)
+    page.wait_for_selector(NAV, timeout=120000)
     wait_idle(page)
     dlg = page.locator("[role=dialog]")
     if dlg.count():
@@ -102,13 +102,33 @@ def login_admin(page: Page, port: int) -> None:
         wait_idle(page)
 
 
+NAV = '[data-testid="stTopNav"]'                         # page navigation lives in the top bar; the sidebar is the storm clock
+
+
 def nav_titles(page: Page) -> list[str]:
-    """Visible menu entries, expanding the collapsed part of the sidebar navigation if there is one."""
-    more = page.get_by_text("View ", exact=False).filter(has_text="more")
-    if more.count():
-        more.first.click()
-        page.wait_for_timeout(500)
-    return [a.inner_text().split("\n")[-1].strip() for a in page.locator('[data-testid="stSidebarNav"] a').all()]
+    """Every menu entry: open each section of the top navigation and read its links."""
+    out = []
+    for i in range(page.locator('[data-testid="stTopNavSection"]').count()):
+        page.locator('[data-testid="stTopNavSection"]').nth(i).click()
+        page.wait_for_timeout(400)
+        out += [a.inner_text().split("\n")[-1].strip() for a in page.locator('[data-testid="stTopNavDropdownLink"]').all()]
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(200)
+    return out
+
+
+def nav_go(page: Page, title: str) -> None:
+    """Open a page from the top navigation, like a person would."""
+    for i in range(page.locator('[data-testid="stTopNavSection"]').count()):
+        page.locator('[data-testid="stTopNavSection"]').nth(i).click()
+        page.wait_for_timeout(400)
+        link = page.locator('[data-testid="stTopNavDropdownLink"]', has_text=title)
+        if link.count():
+            link.first.click()
+            wait_idle(page)
+            return
+        page.keyboard.press("Escape")
+    raise AssertionError(f"no menu entry {title}")
 
 
 def page_checks(page: Page, console: list) -> dict:
@@ -223,7 +243,7 @@ def tasks(page: Page, port: int) -> list[dict]:
         page.wait_for_selector('[data-testid="stSidebar"] input[type="range"]', state="attached", timeout=60000)
         jump(page, "Day 2 12:30 · COO decision")
         at_control = bool(until(lambda: "12:30" in page.locator('[data-testid="stSidebar"]').inner_text()))
-        page.locator('[data-testid="stSidebarNav"] a', has_text="Insights").click(); wait_idle(page)
+        nav_go(page, "Insights")
         page.wait_for_selector('[data-testid="stSidebar"] input[type="range"]', state="attached", timeout=60000)
         kept = bool(until(lambda: page.locator('[data-testid="stSidebar"] input[type="range"]').first.input_value() == "15"))
         return at_control and kept, f"jumped to 12:30: {at_control}; moment kept after changing page: {kept}"
@@ -246,8 +266,10 @@ def tasks(page: Page, port: int) -> list[dict]:
     def t_airport_map():
         page.goto(f"http://localhost:{port}/airport", wait_until="domcontentloaded"); wait_idle(page)
         jump(page, "Day 2 12:20 · A31 airborne")
+        pick_mode("3D airport")
         canvas = bool(until(lambda: page.locator('[data-testid="stDeckGlJsonChart"] canvas').count() > 0))
         body = page.locator('[data-testid="stMain"]').inner_text()
+        pick_mode("Agents at work")
         ok = canvas and "Ramp" in body and "Closed: lightning within 3 miles" in body and "Needs Dispatcher + captain" in body
         return ok, f"map drawn: {canvas}; ramp closed shown and human-only diversion call listed: {ok}"
 
@@ -279,7 +301,7 @@ def tasks(page: Page, port: int) -> list[dict]:
         pg.goto(f"http://localhost:{port}/", wait_until="domcontentloaded")
         pg.wait_for_selector("text=Sign in", timeout=90000)
         pg.get_by_role("button", name=re.compile(re.escape(quick), re.I)).first.click()
-        pg.wait_for_selector('[data-testid="stSidebarNav"]', timeout=120000)
+        pg.wait_for_selector(NAV, timeout=120000)
         wait_idle(pg)
         return ctx, pg
 
@@ -298,7 +320,7 @@ def tasks(page: Page, port: int) -> list[dict]:
         pg.get_by_role("textbox", name="Password").fill("not-the-password")
         pg.get_by_role("button", name="Sign in").click()
         pg.wait_for_selector("text=Wrong username or password", timeout=30000)
-        refused = pg.locator('[data-testid="stSidebarNav"]').count() == 0
+        refused = pg.locator(NAV).count() == 0
         pg.goto(f"http://localhost:{port}/audit", wait_until="domcontentloaded")
         pg.wait_for_selector("text=Sign in", timeout=60000)
         ctx.close()
@@ -367,10 +389,18 @@ def tasks(page: Page, port: int) -> list[dict]:
         page.goto(f"http://localhost:{port}/airport", wait_until="domcontentloaded")
         wait_idle(page)
         jump(page, "Day 2 12:30 · COO decision")
-        body = until(lambda: (lambda b: b if "26 of 26" in b else None)(page.locator('[data-testid="stMain"]').inner_text())) or ""
-        has_play = page.get_by_text("Play messages").count() > 0
-        canvas = page.locator('[data-testid="stDeckGlJsonChart"] canvas').count() > 0
-        return has_play and canvas and "26 of 26" in body, "agents drawn over the airport with the 26 messages of the 12:30 cycle and a play control"
+        count = until(lambda: (lambda c: c if c.count() and "/ 26" in c.first.inner_text() else None)(page.locator(".count"))) 
+        stations = page.locator("svg.map g.st").count()
+        play = page.locator("button.play")
+        moved = False
+        if play.count():
+            play.first.click()                                # playback runs in the browser: the counter moves, the page does not rerun
+            page.wait_for_timeout(3500)
+            moved = page.locator(".count").first.inner_text().strip().startswith(("1 ", "2 ", "3 "))
+            play.first.click()
+            wait_idle(page)
+        ok = bool(count) and stations >= 12 and moved
+        return ok, f"Agents at work: {stations} stations, 26 messages, playback moves without a rerun: {moved}"
 
     def pick_mode(name):
         page.get_by_role("radio", name=name).first.click() if page.get_by_role("radio", name=name).count() else page.get_by_text(name, exact=True).first.click()
@@ -402,7 +432,7 @@ def tasks(page: Page, port: int) -> list[dict]:
         skip_tour(pg)
         jump(pg, "Day 2 18:00 · Closure risk")
         body = pg.locator('[data-testid="stMain"]').inner_text()
-        side = pg.locator('[data-testid="stSidebar"]').inner_text()
+        side = " ".join(nav_titles(pg))
         ok = "waiting for you" in body and "new)" in side
         ctx.close()
         return ok, f"banner on a normal page: {'waiting for you' in body}; menu badge: {'new)' in side}"

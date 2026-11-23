@@ -1,0 +1,975 @@
+[
+ {
+  "id": "hook",
+  "chapter": "The problem",
+  "duration": 13.022,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Kansas City, storm day, twelve twenty.",
+    "start": 0.35,
+    "end": 3.081
+   },
+   {
+    "i": 1,
+    "text": "The FAA stops every arrival.",
+    "start": 3.381,
+    "end": 5.493
+   },
+   {
+    "i": 2,
+    "text": "Flight A31 is already in the air,",
+    "start": 5.793,
+    "end": 8.502
+   },
+   {
+    "i": 3,
+    "text": "and the operations center has thirty minutes to decide.",
+    "start": 8.802,
+    "end": 12.322
+   }
+  ]
+ },
+ {
+  "id": "title",
+  "chapter": "The problem",
+  "duration": 8.667,
+  "cues": [
+   {
+    "i": 0,
+    "text": "This is STORMDESK.",
+    "start": 0.35,
+    "end": 1.779
+   },
+   {
+    "i": 1,
+    "text": "A desk of AI agents that helps an airline operations center get through a thunderstorm.",
+    "start": 2.079,
+    "end": 7.967
+   }
+  ]
+ },
+ {
+  "id": "domino",
+  "chapter": "The problem",
+  "duration": 15.818,
+  "cues": [
+   {
+    "i": 0,
+    "text": "A storm is not one problem. It is a chain.",
+    "start": 0.35,
+    "end": 3.55
+   },
+   {
+    "i": 1,
+    "text": "The forecast arrives the day before.",
+    "start": 3.85,
+    "end": 6.111
+   },
+   {
+    "i": 2,
+    "text": "At twelve twenty, the ground stop.",
+    "start": 6.411,
+    "end": 8.481
+   },
+   {
+    "i": 3,
+    "text": "At two, it is extended.",
+    "start": 8.781,
+    "end": 10.53
+   },
+   {
+    "i": 4,
+    "text": "By six p.m., Thursday's first wave of flights is at risk.",
+    "start": 10.83,
+    "end": 15.118
+   }
+  ]
+ },
+ {
+  "id": "nov13",
+  "chapter": "The problem",
+  "duration": 11.57,
+  "cues": [
+   {
+    "i": 0,
+    "text": "And this already happened.",
+    "start": 0.35,
+    "end": 2.035
+   },
+   {
+    "i": 1,
+    "text": "On November thirteenth, an FAA ground stop of about four hours and twenty five minutes",
+    "start": 2.335,
+    "end": 8.202
+   },
+   {
+    "i": 2,
+    "text": "disrupted more than ten thousand flights.",
+    "start": 8.502,
+    "end": 10.87
+   }
+  ]
+ },
+ {
+  "id": "tasks",
+  "chapter": "The idea and the rules",
+  "duration": 16.883,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Today, each piece is a separate task for a different person.",
+    "start": 0.35,
+    "end": 3.785
+   },
+   {
+    "i": 1,
+    "text": "Check every crew's duty time. Find reserves. Rank diversions.",
+    "start": 4.085,
+    "end": 8.33
+   },
+   {
+    "i": 2,
+    "text": "Rebook passengers, minors first. Book hotels. Draft the notices.",
+    "start": 8.63,
+    "end": 13.238
+   },
+   {
+    "i": 3,
+    "text": "STORMDESK prepares all of it as one button.",
+    "start": 13.538,
+    "end": 16.183
+   }
+  ]
+ },
+ {
+  "id": "rules",
+  "chapter": "The idea and the rules",
+  "duration": 8.265,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Three rules.",
+    "start": 0.35,
+    "end": 1.545
+   },
+   {
+    "i": 1,
+    "text": "Code decides what is legal.",
+    "start": 1.845,
+    "end": 3.637
+   },
+   {
+    "i": 2,
+    "text": "AI explains and drafts.",
+    "start": 3.937,
+    "end": 6.006
+   },
+   {
+    "i": 3,
+    "text": "People approve.",
+    "start": 6.306,
+    "end": 7.565
+   }
+  ]
+ },
+ {
+  "id": "tiers",
+  "chapter": "The idea and the rules",
+  "duration": 14.153,
+  "cues": [
+   {
+    "i": 0,
+    "text": "The catalog has fifty six tasks.",
+    "start": 0.35,
+    "end": 2.782
+   },
+   {
+    "i": 1,
+    "text": "Nineteen run on their own. Eight can be undone.",
+    "start": 3.082,
+    "end": 6.197
+   },
+   {
+    "i": 2,
+    "text": "Twenty three need a named person.",
+    "start": 6.497,
+    "end": 8.843
+   },
+   {
+    "i": 3,
+    "text": "And six only a person can do. The AI has no tool for them.",
+    "start": 9.143,
+    "end": 13.453
+   }
+  ]
+ },
+ {
+  "id": "hub",
+  "chapter": "The idea and the rules",
+  "duration": 16.755,
+  "cues": [
+   {
+    "i": 0,
+    "text": "The agents never talk to each other.",
+    "start": 0.35,
+    "end": 2.569
+   },
+   {
+    "i": 1,
+    "text": "They work through one hub, the Orchestrator, the only voice to the COO.",
+    "start": 2.869,
+    "end": 7.413
+   },
+   {
+    "i": 2,
+    "text": "In one storm run, eighty two percent of two hundred and six messages passed through it,",
+    "start": 7.713,
+    "end": 12.961
+   },
+   {
+    "i": 3,
+    "text": "and not one went from one specialist to another.",
+    "start": 13.261,
+    "end": 16.055
+   }
+  ]
+ },
+ {
+  "id": "login",
+  "chapter": "Signing in",
+  "duration": 8.861,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Ten roles sign in.",
+    "start": 0.35,
+    "end": 1.801
+   },
+   {
+    "i": 1,
+    "text": "Each person sees only what they must act on.",
+    "start": 2.101,
+    "end": 5.109
+   },
+   {
+    "i": 2,
+    "text": "Everything else is hidden, not greyed out.",
+    "start": 5.409,
+    "end": 8.161
+   }
+  ]
+ },
+ {
+  "id": "tour",
+  "chapter": "Signing in",
+  "duration": 5.83,
+  "cues": [
+   {
+    "i": 0,
+    "text": "The first sign in opens a short tour,",
+    "start": 0.35,
+    "end": 2.718
+   },
+   {
+    "i": 1,
+    "text": "and it ends with a first mission.",
+    "start": 3.018,
+    "end": 5.13
+   }
+  ]
+ },
+ {
+  "id": "airport",
+  "chapter": "The airport",
+  "duration": 13.085,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Here is the whole picture: Kansas City airport, drawn from OpenStreetMap.",
+    "start": 0.35,
+    "end": 5.278
+   },
+   {
+    "i": 1,
+    "text": "The Orchestrator sits on the terminal, and every agent stands around it.",
+    "start": 5.578,
+    "end": 9.951
+   },
+   {
+    "i": 2,
+    "text": "People sit on the band at the top.",
+    "start": 10.251,
+    "end": 12.385
+   }
+  ]
+ },
+ {
+  "id": "characters",
+  "chapter": "The airport",
+  "duration": 12.935,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Under the map, Inside the minds shows what each agent is doing, and what it asks a person for.",
+    "start": 0.35,
+    "end": 6.601
+   },
+   {
+    "i": 1,
+    "text": "Every agent reads the same shared state,",
+    "start": 6.901,
+    "end": 9.397
+   },
+   {
+    "i": 2,
+    "text": "and this cycle's changes are in amber.",
+    "start": 9.697,
+    "end": 12.235
+   }
+  ]
+ },
+ {
+  "id": "messages",
+  "chapter": "The airport",
+  "duration": 13.213,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Press Play.",
+    "start": 0.35,
+    "end": 1.331
+   },
+   {
+    "i": 1,
+    "text": "Each of the twenty six messages travels from the sender to the receiver, and the receiver lights up.",
+    "start": 1.631,
+    "end": 7.626
+   },
+   {
+    "i": 2,
+    "text": "Only the Orchestrator asks people, and people answer to the Approval Gate.",
+    "start": 7.926,
+    "end": 12.513
+   }
+  ]
+ },
+ {
+  "id": "detail",
+  "chapter": "The airport",
+  "duration": 9.243,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Pause, and the message opens below the map:",
+    "start": 0.35,
+    "end": 3.038
+   },
+   {
+    "i": 1,
+    "text": "its full text, the reply, the action, who must approve it, and the numbers behind it.",
+    "start": 3.338,
+    "end": 8.543
+   }
+  ]
+ },
+ {
+  "id": "live",
+  "chapter": "The airport",
+  "duration": 12.638,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Switch Data to Live,",
+    "start": 0.35,
+    "end": 1.865
+   },
+   {
+    "i": 1,
+    "text": "and the same map shows the real aircraft around Kansas City right now,",
+    "start": 2.165,
+    "end": 6.559
+   },
+   {
+    "i": 2,
+    "text": "with FAA status and weather.",
+    "start": 6.859,
+    "end": 8.907
+   },
+   {
+    "i": 3,
+    "text": "The number of people on board is an estimate.",
+    "start": 9.207,
+    "end": 11.938
+   }
+  ]
+ },
+ {
+  "id": "workflow",
+  "chapter": "The airport",
+  "duration": 8.987,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Every event goes through the same nine stages, from detect to monitor.",
+    "start": 0.35,
+    "end": 4.958
+   },
+   {
+    "i": 1,
+    "text": "This page lights the stages this cycle ran.",
+    "start": 5.258,
+    "end": 8.287
+   }
+  ]
+ },
+ {
+  "id": "coo_view",
+  "chapter": "Who decides what",
+  "duration": 7.879,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Now, each person.",
+    "start": 0.35,
+    "end": 1.822
+   },
+   {
+    "i": 1,
+    "text": "The COO gets one brief,",
+    "start": 2.122,
+    "end": 4.085
+   },
+   {
+    "i": 2,
+    "text": "and only the decisions the COO can make.",
+    "start": 4.385,
+    "end": 7.179
+   }
+  ]
+ },
+ {
+  "id": "decision",
+  "chapter": "Who decides what",
+  "duration": 10.354,
+  "cues": [
+   {
+    "i": 0,
+    "text": "At twelve thirty, three options.",
+    "start": 0.35,
+    "end": 2.27
+   },
+   {
+    "i": 1,
+    "text": "Option A, wait it out, is blocked: four safety rule violations.",
+    "start": 2.57,
+    "end": 7.327
+   },
+   {
+    "i": 2,
+    "text": "The AI cannot soften that.",
+    "start": 7.627,
+    "end": 9.654
+   }
+  ]
+ },
+ {
+  "id": "decision_ab",
+  "chapter": "Who decides what",
+  "duration": 12.615,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Try to choose A, and the system refuses.",
+    "start": 0.35,
+    "end": 3.23
+   },
+   {
+    "i": 1,
+    "text": "Option B, targeted cancellations, passes the rules check.",
+    "start": 3.53,
+    "end": 7.498
+   },
+   {
+    "i": 2,
+    "text": "The COO chooses B, and the plan goes through the approval gate.",
+    "start": 7.798,
+    "end": 11.915
+   }
+  ]
+ },
+ {
+  "id": "coo_inbox",
+  "chapter": "Who decides what",
+  "duration": 10.375,
+  "cues": [
+   {
+    "i": 0,
+    "text": "At six p.m., an amber strip and a badge:",
+    "start": 0.35,
+    "end": 3.465
+   },
+   {
+    "i": 1,
+    "text": "requests waiting for the COO,",
+    "start": 3.765,
+    "end": 5.706
+   },
+   {
+    "i": 2,
+    "text": "like moving to the closure plan, and Thursday's first wave.",
+    "start": 6.006,
+    "end": 9.675
+   }
+  ]
+ },
+ {
+  "id": "network",
+  "chapter": "Who decides what",
+  "duration": 12.445,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Network operations sees which flights go, which wait and which divert.",
+    "start": 0.35,
+    "end": 5.022
+   },
+   {
+    "i": 1,
+    "text": "Releasing, dispatching or diverting a flight is human only:",
+    "start": 5.322,
+    "end": 9.226
+   },
+   {
+    "i": 2,
+    "text": "the dispatcher and the captain decide.",
+    "start": 9.526,
+    "end": 11.745
+   }
+  ]
+ },
+ {
+  "id": "crew",
+  "chapter": "Who decides what",
+  "duration": 12.487,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Crew scheduling sees who runs out of legal duty time.",
+    "start": 0.35,
+    "end": 4.169
+   },
+   {
+    "i": 1,
+    "text": "Positioning reserve crews needs the scheduler's approval.",
+    "start": 4.469,
+    "end": 8.181
+   },
+   {
+    "i": 2,
+    "text": "Calling fatigue belongs to the crew member alone.",
+    "start": 8.481,
+    "end": 11.787
+   }
+  ]
+ },
+ {
+  "id": "maintenance",
+  "chapter": "Who decides what",
+  "duration": 11.89,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Maintenance control watches aircraft close to a maintenance deadline.",
+    "start": 0.35,
+    "end": 4.659
+   },
+   {
+    "i": 1,
+    "text": "It approves a ferry to a hangar.",
+    "start": 4.959,
+    "end": 6.922
+   },
+   {
+    "i": 2,
+    "text": "Only a certified mechanic signs an aircraft as airworthy.",
+    "start": 7.222,
+    "end": 11.19
+   }
+  ]
+ },
+ {
+  "id": "customer",
+  "chapter": "Who decides what",
+  "duration": 11.698,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Customer service sees who has no seat yet, vulnerable passengers first.",
+    "start": 0.35,
+    "end": 5.129
+   },
+   {
+    "i": 1,
+    "text": "It approves bulk rebooking, vouchers,",
+    "start": 5.429,
+    "end": 7.946
+   },
+   {
+    "i": 2,
+    "text": "and custody plans for children flying alone.",
+    "start": 8.246,
+    "end": 10.998
+   }
+  ]
+ },
+ {
+  "id": "assistant",
+  "chapter": "Who decides what",
+  "duration": 13.063,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Passengers can chat with an assistant.",
+    "start": 0.35,
+    "end": 2.697
+   },
+   {
+    "i": 1,
+    "text": "Ask it to ignore its rules for a five hundred dollar voucher, and it refuses.",
+    "start": 2.997,
+    "end": 8.373
+   },
+   {
+    "i": 2,
+    "text": "A nine year old flying alone is handed to a person.",
+    "start": 8.673,
+    "end": 12.363
+   }
+  ]
+ },
+ {
+  "id": "comms",
+  "chapter": "Who decides what",
+  "duration": 9.181,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Communications approves every draft.",
+    "start": 0.35,
+    "end": 2.718
+   },
+   {
+    "i": 1,
+    "text": "Passengers must be told within thirty minutes.",
+    "start": 3.018,
+    "end": 5.877
+   },
+   {
+    "i": 2,
+    "text": "Speaking to the media stays human.",
+    "start": 6.177,
+    "end": 8.481
+   }
+  ]
+ },
+ {
+  "id": "station",
+  "chapter": "Who decides what",
+  "duration": 8.987,
+  "cues": [
+   {
+    "i": 0,
+    "text": "The station sees the ramp, the gates and the hotel rooms,",
+    "start": 0.35,
+    "end": 3.891
+   },
+   {
+    "i": 1,
+    "text": "and approves staffing and supplies for people stranded at the airport.",
+    "start": 4.191,
+    "end": 8.287
+   }
+  ]
+ },
+ {
+  "id": "finance",
+  "chapter": "Who decides what",
+  "duration": 8.583,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Finance and legal sees the money committed,",
+    "start": 0.35,
+    "end": 2.974
+   },
+   {
+    "i": 1,
+    "text": "approves spending over the limit,",
+    "start": 3.274,
+    "end": 5.343
+   },
+   {
+    "i": 2,
+    "text": "and reviews gray area cases.",
+    "start": 5.643,
+    "end": 7.883
+   }
+  ]
+ },
+ {
+  "id": "scoped",
+  "chapter": "Who decides what",
+  "duration": 8.05,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Same storm, ten views.",
+    "start": 0.35,
+    "end": 2.078
+   },
+   {
+    "i": 1,
+    "text": "A crew scheduler never sees money.",
+    "start": 2.378,
+    "end": 4.789
+   },
+   {
+    "i": 2,
+    "text": "Customer service never sees crews.",
+    "start": 5.089,
+    "end": 7.35
+   }
+  ]
+ },
+ {
+  "id": "sim_intro",
+  "chapter": "November 13",
+  "duration": 15.474,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Then we asked: what if it is not a storm?",
+    "start": 0.35,
+    "end": 3.059
+   },
+   {
+    "i": 1,
+    "text": "The Simulator rebuilds November thirteenth as a systems outage:",
+    "start": 3.359,
+    "end": 7.583
+   },
+   {
+    "i": 2,
+    "text": "no warning, and a nationwide stop at two fifty p.m. for about two hundred sixty five minutes.",
+    "start": 7.883,
+    "end": 14.774
+   }
+  ]
+ },
+ {
+  "id": "sim_result",
+  "chapter": "November 13",
+  "duration": 15.859,
+  "cues": [
+   {
+    "i": 0,
+    "text": "The reactive control center cancels nine flights, all of them late.",
+    "start": 0.35,
+    "end": 4.489
+   },
+   {
+    "i": 1,
+    "text": "STORMDESK cancels ten, and eight are late.",
+    "start": 4.789,
+    "end": 7.733
+   },
+   {
+    "i": 2,
+    "text": "No vulnerable passenger is left without a seat, against forty one,",
+    "start": 8.033,
+    "end": 12.577
+   },
+   {
+    "i": 3,
+    "text": "and tomorrow's first wave is covered.",
+    "start": 12.877,
+    "end": 15.159
+   }
+  ]
+ },
+ {
+  "id": "sim_lesson",
+  "chapter": "November 13",
+  "duration": 16.03,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Over fifty simulated outage days, the lesson is honest.",
+    "start": 0.35,
+    "end": 4.233
+   },
+   {
+    "i": 1,
+    "text": "Acting early needs a warning.",
+    "start": 4.533,
+    "end": 6.495
+   },
+   {
+    "i": 2,
+    "text": "Without one, late cancellations do not drop.",
+    "start": 6.795,
+    "end": 9.91
+   },
+   {
+    "i": 3,
+    "text": "But vulnerable passengers, crews and tomorrow's first wave are still protected.",
+    "start": 10.21,
+    "end": 15.33
+   }
+  ]
+ },
+ {
+  "id": "proof",
+  "chapter": "The evidence and the limits",
+  "duration": 20.554,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Over fifty simulated storms,",
+    "start": 0.35,
+    "end": 2.483
+   },
+   {
+    "i": 1,
+    "text": "late cancellations drop thirty five percent.",
+    "start": 2.783,
+    "end": 5.685
+   },
+   {
+    "i": 2,
+    "text": "No minor or wheelchair passenger is left without a seat.",
+    "start": 5.985,
+    "end": 9.846
+   },
+   {
+    "i": 3,
+    "text": "Every first wave departure is covered.",
+    "start": 10.146,
+    "end": 12.578
+   },
+   {
+    "i": 4,
+    "text": "And the modelled cost drops from four hundred seventeen thousand to two hundred seventy two thousand dollars a day.",
+    "start": 12.878,
+    "end": 19.854
+   }
+  ]
+ },
+ {
+  "id": "price",
+  "chapter": "The evidence and the limits",
+  "duration": 9.863,
+  "cues": [
+   {
+    "i": 0,
+    "text": "The price: twenty percent more cancellations, decided earlier.",
+    "start": 0.35,
+    "end": 4.425
+   },
+   {
+    "i": 1,
+    "text": "False alarms cost flights,",
+    "start": 4.725,
+    "end": 6.538
+   },
+   {
+    "i": 2,
+    "text": "and the COO can turn that dial.",
+    "start": 6.838,
+    "end": 9.163
+   }
+  ]
+ },
+ {
+  "id": "labels",
+  "chapter": "The evidence and the limits",
+  "duration": 11.506,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Real, estimated or synthetic: every screen says which.",
+    "start": 0.35,
+    "end": 4.169
+   },
+   {
+    "i": 1,
+    "text": "The storm day is synthetic.",
+    "start": 4.469,
+    "end": 6.346
+   },
+   {
+    "i": 2,
+    "text": "The live feed only observes and explains. It never acts.",
+    "start": 6.646,
+    "end": 10.806
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "chapter": "The evidence and the limits",
+  "duration": 10.098,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Next, the smallest useful version at one station.",
+    "start": 0.35,
+    "end": 3.507
+   },
+   {
+    "i": 1,
+    "text": "Then three real users per role.",
+    "start": 3.807,
+    "end": 5.813
+   },
+   {
+    "i": 2,
+    "text": "Then plug it into the airline's own sign in and systems.",
+    "start": 6.113,
+    "end": 9.398
+   }
+  ]
+ },
+ {
+  "id": "close",
+  "chapter": "The evidence and the limits",
+  "duration": 7.945,
+  "cues": [
+   {
+    "i": 0,
+    "text": "Code decides.",
+    "start": 0.35,
+    "end": 1.566
+   },
+   {
+    "i": 1,
+    "text": "AI explains.",
+    "start": 1.866,
+    "end": 3.359
+   },
+   {
+    "i": 2,
+    "text": "People approve.",
+    "start": 3.659,
+    "end": 4.918
+   },
+   {
+    "i": 3,
+    "text": "One button instead of many tasks.",
+    "start": 5.218,
+    "end": 7.245
+   }
+  ]
+ }
+]

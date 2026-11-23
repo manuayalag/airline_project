@@ -119,9 +119,11 @@ def panel(rv, ev, node_keys: set[str], msgs, upto: int) -> None:
     cur = msgs.iloc[upto - 1] if upto else None
     options = sorted(node_keys | set(msgs.sender) | set(msgs.receiver), key=lambda k: (agent_map.kind(k) != "agent", agent_map.name(k)))
     default = cur.sender if cur is not None and cur.sender in options else ("orchestrator" if "orchestrator" in options else options[0])
-    if st.session_state.get("char_pick") not in options:
+    follow = (ev["event_id"], int(cur.n) if cur is not None else 0)      # a new selected message brings its sender forward
+    if st.session_state.get("_char_follow") != follow or st.session_state.get("char_pick") not in options:
+        st.session_state["_char_follow"] = follow
         st.session_state["char_pick"] = default
-    st.markdown("### Inside the minds")
+    st.markdown("## Inside the minds")
     left, right = st.columns([1.15, 1])
     with left:
         who = st.selectbox("Character", options, key="char_pick", format_func=lambda k: f"{agent_map.name(k)} ({agent_map.kind(k)})")

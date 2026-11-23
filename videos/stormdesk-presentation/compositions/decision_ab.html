@@ -1,0 +1,57 @@
+<template>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:block;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:block;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:400;font-display:block;src:url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:600;font-display:block;src:url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");}
+@font-face{font-family:"Inter";font-weight:700;font-display:block;src:url("assets/fonts/inter-latin-700-normal.woff2") format("woff2");}
+#root{position:absolute;inset:0;overflow:hidden;background:#0B111E;font-family:"Inter",sans-serif;color:#EAF0F8}
+#root *{box-sizing:border-box}
+.abs{position:absolute}
+.disp{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.04}
+.ring{position:absolute;border:5px solid var(--c);border-radius:16px;opacity:0}
+.tag{position:absolute;padding:10px 20px 12px;border-radius:12px;background:var(--c);color:#0B111E;font:700 36px/1.1 "Space Grotesk",sans-serif;white-space:nowrap;opacity:0}
+.who{position:absolute;left:104px;top:72px;padding:14px 26px 16px;border-radius:14px;background:#F59E0B;color:#0B111E;font:700 44px/1 "Space Grotesk",sans-serif;opacity:0}
+.who small{display:block;font:600 28px/1.2 "Inter",sans-serif;margin-top:8px}
+.w{display:inline-block;opacity:0}
+.src{position:absolute;left:104px;bottom:54px;font:400 28px/1.3 "Inter",sans-serif;color:#A9B6C9;opacity:0}
+
+
+</style>
+<div id="root" data-composition-id="decision_ab" data-width="1920" data-height="1080">
+<div class="abs" id="decision_ab-cam" data-hold style="left:0;top:0;width:1920px;height:1080px;transform-origin:0 0">
+<img class="abs" id="decision_ab-i0" src="assets/img/coo_decision_A.jpg" style="left:0;top:0;width:1920px;height:1080px">
+<img class="abs" id="decision_ab-i1" src="assets/img/coo_decision_B.jpg" style="left:0;top:0;width:1920px;height:1080px;opacity:0">
+</div>
+<div class="ring" id="decision_ab-r0" style="--c:#F87171;left:141px;top:830px;width:975px;height:114px"></div>
+<div class="tag" id="decision_ab-t0" style="--c:#F87171;left:1129px;top:830px">The gate refuses option A</div>
+<div class="ring" id="decision_ab-r1" style="--c:#34D399;left:141px;top:962px;width:1658px;height:130px"></div>
+<div class="tag" id="decision_ab-t1" style="--c:#34D399;left:141px;top:890px">B recorded, goes to the Approval Gate</div>
+<svg class="abs" id="decision_ab-cur" width="44" height="52" viewBox="0 0 22 26" style="left:0;top:0;opacity:0"><path d="M2 2 L2 21 L7 16.5 L10.5 24 L14 22.5 L10.6 15.2 L17.5 15.2 Z" fill="#fff" stroke="#0B111E" stroke-width="1.6" stroke-linejoin="round"/></svg>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set("#decision_ab-cam",{scale:1.2509,x:-481.7,y:-271.0},0);
+tl.fromTo("#decision_ab-cam",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.4,ease:"expo.out"},0);
+tl.fromTo("#decision_ab-i1",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.25,ease:"power2.out"},3.530);
+tl.fromTo("#decision_ab-r0",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},1.250);
+tl.to("#decision_ab-r0",{opacity:0,duration:.2,ease:"power3.in"},3.830);
+tl.fromTo("#decision_ab-t0",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},1.370);
+tl.to("#decision_ab-t0",{opacity:0,duration:.18,ease:"power3.in"},3.850);
+tl.fromTo("#decision_ab-r1",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},3.930);
+tl.to("#decision_ab-r1",{opacity:0,duration:.2,ease:"power3.in"},12.065);
+tl.fromTo("#decision_ab-t1",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},4.050);
+tl.to("#decision_ab-t1",{opacity:0,duration:.18,ease:"power3.in"},12.085);
+tl.fromTo("#decision_ab-cur",{opacity:0,x:425,y:999},{opacity:1,x:165,y:779,duration:.7,ease:"power3.out"},0.200);
+tl.to("#decision_ab-cur",{scale:.82,duration:.07,ease:"power2.out"},0.950);
+tl.to("#decision_ab-cur",{scale:1,duration:.12,ease:"power2.out"},1.020);
+tl.to("#decision_ab-cur",{x:359,y:771,duration:.6,ease:"power2.inOut"},2.880);
+tl.to("#decision_ab-cur",{scale:.82,duration:.07,ease:"power2.out"},3.530);
+tl.to("#decision_ab-cur",{scale:1,duration:.12,ease:"power2.out"},3.600);
+tl.to("#decision_ab-cur",{opacity:0,duration:.25},4.730);
+tl.to("#decision_ab-cam",{opacity:0,filter:"blur(8px)",duration:.22,ease:"power3.in"},12.375);
+window.__timelines=window.__timelines||{};
+window.__timelines["decision_ab"]=tl;
+</script>
+</template>

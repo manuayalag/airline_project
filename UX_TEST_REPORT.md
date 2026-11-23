@@ -108,3 +108,21 @@ The analysis pages answered *how good is the plan*; the user needed to *watch th
 - **A scoped role saw every message**: the Orchestrator took part in all of them and was counted as the role's own agent, so Crew scheduling saw 21 of 21 messages. Now the Orchestrator never counts as "yours"; a test pins it across the whole run.
 - The `Next` button of the tour has the same name as the sidebar's `Next`; the tests scope to the dialog. In `AppTest`, `st.context.cookies` returns a non-string when there is no cookie, so the session lookup now ignores anything that is not a string.
 - Information density, measured: see `UX_INFORMATION_ARCHITECTURE.md` (Live Demo 630 words in Full, 411 in Simple).
+
+---
+
+## 2026-11-22 · UI redesign (Agents at work, top navigation, Decision Room cards)
+Run: `python -m stormdesk.ui.ux_test --port 8501` after the redesign; review and design system in
+`docs/UI_REVIEW_AND_DESIGN_SYSTEM.md`, report `docs/reports/2026-11-22_report_ui_redesign.md`.
+
+| Measure | Result |
+|---|---|
+| Views tested (18 pages × 3 moments on desktop, every page on laptop, tablet, phone) | 108 |
+| App exceptions | 0 |
+| Horizontal overflow | 0 |
+| User tasks | 23 / 23 (airport tasks rewritten for the new default view; navigation tasks now use the top bar) |
+| axe violations found on the first run and fixed | Stage feed chips at 3.82:1 (opacity on old cards), heading order ("Inside the minds" h3 after h1), phone navigation list semantics (Streamlit folds the top nav into a `<ul>` holding `<div>`s), dimmed station labels |
+| axe violations on the second run | 2: a disabled slider label in the Simulator (fixed after the run by hiding the control instead of greying it, project rule) and one intermittent `aria-required-children` on MCI Live that did not reproduce in three targeted scans |
+
+New task: "Agents and their messages appear on the map" now checks 19 stations, 26 messages and that playback moves
+the counter without a page rerun (the stage plays in the browser).
