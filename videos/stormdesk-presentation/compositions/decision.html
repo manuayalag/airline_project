@@ -22,10 +22,12 @@
 <div class="abs" id="decision-cam" data-hold style="left:0;top:0;width:1920px;height:1080px;transform-origin:0 0">
 <img class="abs" id="decision-i0" src="assets/img/coo_decision.jpg" style="left:0;top:0;width:1920px;height:1080px">
 </div>
-<div class="ring" id="decision-r0" style="--c:#34D399;left:132px;top:342px;width:1675px;height:137px"></div>
-<div class="tag" id="decision-t0" style="--c:#34D399;left:132px;top:270px">Three options at 12:30</div>
-<div class="ring" id="decision-r1" style="--c:#F87171;left:141px;top:402px;width:381px;height:69px"></div>
-<div class="tag" id="decision-t1" style="--c:#F87171;left:141px;top:484px">Blocked: 4 safety rule violations</div>
+<div class="ring" id="decision-r0" style="--c:#34D399;left:138px;top:346px;width:1656px;height:524px"></div>
+<div class="tag" id="decision-t0" style="--c:#34D399;left:138px;top:274px">Three options at 12:30</div>
+<div class="ring" id="decision-r1" style="--c:#F87171;left:179px;top:449px;width:364px;height:59px"></div>
+<div class="tag" id="decision-t1" style="--c:#F87171;left:558px;top:449px">Blocked</div>
+<div class="ring" id="decision-r2" style="--c:#F87171;left:178px;top:768px;width:464px;height:59px"></div>
+<div class="tag" id="decision-t2" style="--c:#F87171;left:656px;top:768px">4 safety rule violations</div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <script>
@@ -38,9 +40,13 @@ tl.to("#decision-r0",{opacity:0,duration:.2,ease:"power3.in"},2.670);
 tl.fromTo("#decision-t0",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},1.370);
 tl.to("#decision-t0",{opacity:0,duration:.18,ease:"power3.in"},2.690);
 tl.fromTo("#decision-r1",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},2.870);
-tl.to("#decision-r1",{opacity:0,duration:.2,ease:"power3.in"},9.804);
+tl.to("#decision-r1",{opacity:0,duration:.2,ease:"power3.in"},3.970);
 tl.fromTo("#decision-t1",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},2.990);
-tl.to("#decision-t1",{opacity:0,duration:.18,ease:"power3.in"},9.824);
+tl.to("#decision-t1",{opacity:0,duration:.18,ease:"power3.in"},3.990);
+tl.fromTo("#decision-r2",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},4.170);
+tl.to("#decision-r2",{opacity:0,duration:.2,ease:"power3.in"},9.804);
+tl.fromTo("#decision-t2",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},4.290);
+tl.to("#decision-t2",{opacity:0,duration:.18,ease:"power3.in"},9.824);
 tl.to("#decision-cam",{opacity:0,filter:"blur(8px)",duration:.22,ease:"power3.in"},10.114);
 window.__timelines=window.__timelines||{};
 window.__timelines["decision"]=tl;

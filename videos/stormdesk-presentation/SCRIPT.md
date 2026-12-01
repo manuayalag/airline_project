@@ -22,7 +22,7 @@ deck. The storm day, its flights, crews and passengers are synthetic; human deci
 - **tour**: The first sign in opens a short tour, | and it ends with a first mission.
 
 ## 4. The airport
-- **airport**: Here is the whole picture: Kansas City airport, drawn from OpenStreetMap. | The Orchestrator sits on the terminal, and every agent stands around it. | People sit on the band at the top.
+- **airport**: Here is the whole picture: Kansas City airport, drawn from OpenStreetMap. | The Orchestrator sits on the terminal, with the agents around it in three groups: operations, passengers and control. | People sit on the band at the top.
 - **characters**: Under the map, Inside the minds shows what each agent is doing, and what it asks a person for. | Every agent reads the same shared state, | and this cycle's changes are in amber.
 - **messages**: Press Play. | Each of the twenty six messages travels from the sender to the receiver, and the receiver lights up. | Only the Orchestrator asks people, and people answer to the Approval Gate.
 - **detail**: Pause, and the message opens below the map: | its full text, the reply, the action, who must approve it, and the numbers behind it.
@@ -44,10 +44,11 @@ deck. The storm day, its flights, crews and passengers are synthetic; human deci
 - **finance**: Finance and legal sees the money committed, | approves spending over the limit, | and reviews gray area cases.
 - **scoped**: Same storm, ten views. | A crew scheduler never sees money. | Customer service never sees crews.
 
-## 6. November 13
+## 6. Beyond one storm
 - **sim_intro**: Then we asked: what if it is not a storm? | The Simulator rebuilds November thirteenth as a systems outage: | no warning, and a nationwide stop at two fifty p.m. for about two hundred sixty five minutes.
 - **sim_result**: The reactive control center cancels nine flights, all of them late. | STORMDESK cancels ten, and eight are late. | No vulnerable passenger is left without a seat, against forty one, | and tomorrow's first wave is covered.
 - **sim_lesson**: Over fifty simulated outage days, the lesson is honest. | Acting early needs a warning. | Without one, late cancellations do not drop. | But vulnerable passengers, crews and tomorrow's first wave are still protected.
+- **snow**: We also tried snow: deicing on every departure, and runways closed for plowing. | With the thunderstorm setting, STORMDESK cancels too much: nearly nine flights a day that could have flown. | So the COO keeps a dial, and each kind of event gets its own setting. | Vulnerable passengers, crews and the first wave stay protected in all three events.
 
 ## 7. The evidence and the limits
 - **proof**: Over fifty simulated storms, | late cancellations drop thirty five percent. | No minor or wheelchair passenger is left without a seat. | Every first wave departure is covered. | And the modelled cost drops from four hundred seventeen thousand to two hundred seventy two thousand dollars a day.

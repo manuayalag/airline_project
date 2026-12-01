@@ -208,28 +208,27 @@ def scene_hub(sid, sp, c):
 # ---------------------------------------------------------------- ten views (real menus side by side)
 
 def scene_scoped(sid, sp, c):
-    cols = [("crew_home", "Crew scheduling", "4 pages"), ("customer_service_home", "Customer service", "5 pages"),
-            ("finance_legal_home", "Finance and legal", "4 pages"), ("coo_home", "COO", "9 pages")]
-    body = []
-    x0, cw, gap = 110, 400, 40
-    for k, (nm, title, pages) in enumerate(cols):
+    """Ten roles, one app: each role's real top menu (cropped from its capture), stacked, so the difference shows."""
+    rows = [("crew_home", "Crew scheduling", "4 pages"), ("customer_service_home", "Customer service", "5 pages"),
+            ("maintenance_home", "Maintenance control", "3 pages"), ("finance_legal_home", "Finance and legal", "4 pages"),
+            ("coo_home", "COO", "9 pages")]
+    k, x0, y0, rh, gap = 1.55, 700, 150, 120, 30           # crop of the bar: plate x 400-1000, y 0-78
+    body, js = [f'<div class="abs disp" id="{sid}-h" style="left:150px;top:60px;font-size:64px;opacity:0">Same storm, one menu per role</div>'], []
+    js.append(f'tl.fromTo("#{sid}-h",{{opacity:0,filter:"blur(8px)"}},{{opacity:1,filter:"blur(0px)",duration:.25}},{c(0):.3f});')
+    for i, (nm, title, pages) in enumerate(rows):
         path, ph = helpers["img"](nm)
-        x = x0 + k * (cw + gap)
-        body.append(f'<div class="abs" id="{sid}-c{k}" style="left:{x}px;top:200px;width:{cw}px;height:820px;border-radius:18px;overflow:hidden;'
-                    f'border:2px solid {C["LINE"]};opacity:0"><img src="{path}" style="position:absolute;left:0;top:-10px;width:1920px;height:{ph}px"></div>')
-        body.append(f'<div class="abs disp" id="{sid}-h{k}" style="left:{x}px;top:84px;width:{cw}px;font-size:38px;color:{C["HUMAN"]};opacity:0">{esc(title)}'
-                    f'<div style="font:400 28px Inter,sans-serif;color:{C["MUTED"]};margin-top:6px">{pages}</div></div>')
-    body.append(f'<div class="abs" id="{sid}-y" style="left:1880px;top:210px;width:10px;height:800px"></div>')
-    for k, (lbl, col_i) in enumerate([("No money", 0), ("No crews", 1)]):
-        x = x0 + col_i * (cw + gap)
-        body.append(f'<div class="ring" id="{sid}-r{k}" style="--c:{C["HUMAN"]};left:{x - 10}px;top:190px;width:{cw + 20}px;height:840px"></div>')
-        body.append(f'<div class="tag" id="{sid}-g{k}" style="--c:{C["HUMAN"]};left:{x + 30}px;top:920px">{lbl}</div>')
-    js = []
-    for k in range(4):
-        js.append(f'tl.fromTo(["#{sid}-c{k}","#{sid}-h{k}"],{{opacity:0,filter:"blur(8px)"}},{{opacity:1,filter:"blur(0px)",duration:.3,ease:"expo.out"}},{c(0) + k * .25:.3f});')
-    for k, t in enumerate([c(1), c(2)]):
-        js.append(f'tl.fromTo("#{sid}-r{k}",{{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"}},{{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"}},{t:.3f});')
-        js.append(f'tl.fromTo("#{sid}-g{k}",{{opacity:0}},{{opacity:1,duration:.18}},{t + .12:.3f});')
+        y = y0 + i * (rh + gap) + 60
+        body.append(f'<div class="abs" id="{sid}-n{i}" style="left:150px;top:{y + 18}px;width:520px;opacity:0">'
+                    f'<div class="disp" style="font-size:44px;color:{C["HUMAN"]}">{esc(title)}</div>'
+                    f'<div style="font:400 30px Inter,sans-serif;color:{C["MUTED"]};margin-top:4px">{pages}</div></div>')
+        body.append(f'<div class="abs" id="{sid}-b{i}" style="left:{x0}px;top:{y}px;width:{round(600 * k)}px;height:{rh}px;overflow:hidden;'
+                    f'border-radius:14px;border:2px solid {C["LINE"]};opacity:0">'
+                    f'<img src="{path}" style="position:absolute;left:{-round(400 * k)}px;top:{-round(6 * k)}px;width:{round(1920 * k)}px;height:{round(ph * k)}px"></div>')
+        js.append(f'tl.fromTo(["#{sid}-n{i}","#{sid}-b{i}"],{{opacity:0,filter:"blur(8px)"}},{{opacity:1,filter:"blur(0px)",duration:.3,ease:"expo.out"}},{c(0) + .4 + i * .22:.3f});')
+    for j, (row, lbl, t) in enumerate([(0, "No money", c(1)), (1, "No crews", c(2))]):
+        y = y0 + row * (rh + gap) + 60
+        body.append(f'<div class="tag" id="{sid}-g{j}" style="--c:{C["HUMAN"]};left:{x0 + round(600 * k) + 24}px;top:{y + 34}px">{lbl}</div>')
+        js.append(f'tl.fromTo("#{sid}-g{j}",{{opacity:0,filter:"blur(6px)"}},{{opacity:1,filter:"blur(0px)",duration:.18}},{t:.3f});')
     return "", "\n".join(body), js, []
 
 

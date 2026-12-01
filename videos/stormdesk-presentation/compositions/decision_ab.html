@@ -23,10 +23,10 @@
 <img class="abs" id="decision_ab-i0" src="assets/img/coo_decision_A.jpg" style="left:0;top:0;width:1920px;height:1080px">
 <img class="abs" id="decision_ab-i1" src="assets/img/coo_decision_B.jpg" style="left:0;top:0;width:1920px;height:1080px;opacity:0">
 </div>
-<div class="ring" id="decision_ab-r0" style="--c:#F87171;left:141px;top:830px;width:975px;height:114px"></div>
-<div class="tag" id="decision_ab-t0" style="--c:#F87171;left:1129px;top:830px">The gate refuses option A</div>
-<div class="ring" id="decision_ab-r1" style="--c:#34D399;left:141px;top:962px;width:1658px;height:130px"></div>
-<div class="tag" id="decision_ab-t1" style="--c:#34D399;left:141px;top:890px">B recorded, goes to the Approval Gate</div>
+<div class="ring" id="decision_ab-r0" style="--c:#F87171;left:166px;top:708px;width:1608px;height:117px"></div>
+<div class="tag" id="decision_ab-t0" style="--c:#F87171;left:166px;top:636px">The gate refuses option A</div>
+<div class="ring" id="decision_ab-r1" style="--c:#34D399;left:166px;top:859px;width:1608px;height:132px"></div>
+<div class="tag" id="decision_ab-t1" style="--c:#34D399;left:166px;top:787px">B recorded, goes to the Approval Gate</div>
 <svg class="abs" id="decision_ab-cur" width="44" height="52" viewBox="0 0 22 26" style="left:0;top:0;opacity:0"><path d="M2 2 L2 21 L7 16.5 L10.5 24 L14 22.5 L10.6 15.2 L17.5 15.2 Z" fill="#fff" stroke="#0B111E" stroke-width="1.6" stroke-linejoin="round"/></svg>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
@@ -36,17 +36,17 @@ tl.set("#decision_ab-cam",{scale:1.2509,x:-481.7,y:-271.0},0);
 tl.fromTo("#decision_ab-cam",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.4,ease:"expo.out"},0);
 tl.fromTo("#decision_ab-i1",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.25,ease:"power2.out"},3.530);
 tl.fromTo("#decision_ab-r0",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},1.250);
-tl.to("#decision_ab-r0",{opacity:0,duration:.2,ease:"power3.in"},3.830);
+tl.to("#decision_ab-r0",{opacity:0,duration:.2,ease:"power3.in"},3.330);
 tl.fromTo("#decision_ab-t0",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},1.370);
-tl.to("#decision_ab-t0",{opacity:0,duration:.18,ease:"power3.in"},3.850);
+tl.to("#decision_ab-t0",{opacity:0,duration:.18,ease:"power3.in"},3.350);
 tl.fromTo("#decision_ab-r1",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},3.930);
 tl.to("#decision_ab-r1",{opacity:0,duration:.2,ease:"power3.in"},12.065);
 tl.fromTo("#decision_ab-t1",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},4.050);
 tl.to("#decision_ab-t1",{opacity:0,duration:.18,ease:"power3.in"},12.085);
-tl.fromTo("#decision_ab-cur",{opacity:0,x:425,y:999},{opacity:1,x:165,y:779,duration:.7,ease:"power3.out"},0.200);
+tl.fromTo("#decision_ab-cur",{opacity:0,x:451,y:878},{opacity:1,x:191,y:658,duration:.7,ease:"power3.out"},0.200);
 tl.to("#decision_ab-cur",{scale:.82,duration:.07,ease:"power2.out"},0.950);
 tl.to("#decision_ab-cur",{scale:1,duration:.12,ease:"power2.out"},1.020);
-tl.to("#decision_ab-cur",{x:359,y:771,duration:.6,ease:"power2.inOut"},2.880);
+tl.to("#decision_ab-cur",{x:374,y:645,duration:.6,ease:"power2.inOut"},2.880);
 tl.to("#decision_ab-cur",{scale:.82,duration:.07,ease:"power2.out"},3.530);
 tl.to("#decision_ab-cur",{scale:1,duration:.12,ease:"power2.out"},3.600);
 tl.to("#decision_ab-cur",{opacity:0,duration:.25},4.730);

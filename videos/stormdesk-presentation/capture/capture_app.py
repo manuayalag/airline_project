@@ -72,7 +72,10 @@ def settle(pg: Page) -> None:
         pg.wait_for_function("!document.querySelector('[data-testid=stSkeleton]')", timeout=60000)
     except Exception:  # noqa: BLE001
         pass
-    wait_idle(pg)
+    try:
+        wait_idle(pg, 20000)                                # pages without a heading (the sign-in form) skip this
+    except Exception:  # noqa: BLE001
+        pass
     pg.wait_for_timeout(1500)
 
 
@@ -241,6 +244,9 @@ def g_overview(browser, port):
     until(lambda: "26 of 26" in main_text(pg), 60)
     pg.wait_for_timeout(2500)
     shot(pg, "airport_1230_agents", "Airport 3D, replay 12:30, agents and all 26 messages")
+    pg.get_by_text("3D airport", exact=True).first.click()        # Characters live in the 3D view
+    wait_idle(pg)
+    pg.wait_for_timeout(2500)
     pg.locator('[data-testid="stCheckbox"]', has_text="Characters").locator("label").first.click(force=True)
     wait_idle(pg)
     pg.wait_for_timeout(2500)
@@ -292,6 +298,10 @@ def g_overview(browser, port):
     pg.wait_for_timeout(2500)
     shot(pg, "sim_nov13", "Simulator, Nov 13 ground stop preset (systems outage)")
     shot(pg, "sim_nov13_tall", "Simulator, Nov 13 preset, whole page", tall=True, max_h=3600)
+    pg.get_by_text("Snow", exact=True).first.click()
+    wait_idle(pg, 240000)
+    pg.wait_for_timeout(2500)
+    shot(pg, "sim_snow_tall", "Simulator, Snow event with the approved assumptions", tall=True, max_h=3600)
     ctx.close()
 
 

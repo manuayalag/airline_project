@@ -21,30 +21,30 @@
 <div id="root" data-composition-id="coo_inbox" data-width="1920" data-height="1080">
 <div class="abs" id="coo_inbox-cam" data-hold style="left:0;top:0;width:1920px;height:1080px;transform-origin:0 0">
 <img class="abs" id="coo_inbox-i0" src="assets/img/coo_banner_1800.jpg" style="left:0;top:0;width:1920px;height:1080px">
-<img class="abs" id="coo_inbox-i1" src="assets/img/coo_inbox_1800_tall.jpg" style="left:0;top:0;width:1920px;height:1928px;opacity:0">
+<img class="abs" id="coo_inbox-i1" src="assets/img/coo_inbox_1800_tall.jpg" style="left:0;top:0;width:1920px;height:1501px;opacity:0">
 </div>
 <div class="ring" id="coo_inbox-r0" style="--c:#F59E0B;left:495px;top:66px;width:1330px;height:120px"></div>
 <div class="tag" id="coo_inbox-t0" style="--c:#F59E0B;left:495px;top:198px">Waiting for you</div>
-<div class="ring" id="coo_inbox-r1" style="--c:#F59E0B;left:141px;top:178px;width:1658px;height:374px"></div>
-<div class="tag" id="coo_inbox-t1" style="--c:#F59E0B;left:141px;top:106px">Thursday&#x27;s first wave</div>
-<div class="ring" id="coo_inbox-r2" style="--c:#F59E0B;left:141px;top:653px;width:1658px;height:287px"></div>
-<div class="tag" id="coo_inbox-t2" style="--c:#F59E0B;left:141px;top:952px">Closure plan</div>
+<div class="ring" id="coo_inbox-r1" style="--c:#F59E0B;left:164px;top:176px;width:1636px;height:372px"></div>
+<div class="tag" id="coo_inbox-t1" style="--c:#F59E0B;left:164px;top:104px">Thursday&#x27;s first wave</div>
+<div class="ring" id="coo_inbox-r2" style="--c:#F59E0B;left:164px;top:639px;width:1636px;height:289px"></div>
+<div class="tag" id="coo_inbox-t2" style="--c:#F59E0B;left:164px;top:940px">Closure plan</div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <script>
 const tl=gsap.timeline({paused:true});
 tl.set("#coo_inbox-cam",{scale:1.0,x:0.0,y:0.0},0);
 tl.fromTo("#coo_inbox-cam",{opacity:0,filter:"blur(10px)"},{opacity:1,filter:"blur(0px)",duration:.4,ease:"expo.out"},0);
-tl.to("#coo_inbox-cam",{scale:1.2509,x:-481.7,y:-836.0,duration:1.1,ease:"power2.inOut"},3.765);
+tl.to("#coo_inbox-cam",{scale:1.2343,x:-449.8,y:-299.3,duration:1.1,ease:"power2.inOut"},3.765);
 tl.fromTo("#coo_inbox-i1",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.25,ease:"power2.out"},3.765);
 tl.fromTo("#coo_inbox-r0",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},0.750);
 tl.to("#coo_inbox-r0",{opacity:0,duration:.2,ease:"power3.in"},3.515);
 tl.fromTo("#coo_inbox-t0",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},0.870);
 tl.to("#coo_inbox-t0",{opacity:0,duration:.18,ease:"power3.in"},3.535);
 tl.fromTo("#coo_inbox-r1",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},6.006);
-tl.to("#coo_inbox-r1",{opacity:0,duration:.2,ease:"power3.in"},7.506);
+tl.to("#coo_inbox-r1",{opacity:0,duration:.2,ease:"power3.in"},7.406);
 tl.fromTo("#coo_inbox-t1",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},6.126);
-tl.to("#coo_inbox-t1",{opacity:0,duration:.18,ease:"power3.in"},7.526);
+tl.to("#coo_inbox-t1",{opacity:0,duration:.18,ease:"power3.in"},7.426);
 tl.fromTo("#coo_inbox-r2",{opacity:1,clipPath:"inset(0 100% 0 0 round 16px)"},{clipPath:"inset(0 0% 0 0 round 16px)",duration:.45,ease:"power3.out"},7.606);
 tl.to("#coo_inbox-r2",{opacity:0,duration:.2,ease:"power3.in"},9.825);
 tl.fromTo("#coo_inbox-t2",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.18,ease:"power2.out"},7.726);

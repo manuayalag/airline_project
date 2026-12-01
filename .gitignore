@@ -57,3 +57,4 @@ videos/**/.thumbnails/
 videos/**/build/*.err
 videos/**/build/qa*.txt
 videos/**/.waveform-cache/
+videos/**/capture/old_shots/

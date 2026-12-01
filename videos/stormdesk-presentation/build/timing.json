@@ -282,7 +282,7 @@
  {
   "id": "airport",
   "chapter": "The airport",
-  "duration": 13.085,
+  "duration": 16.391,
   "cues": [
    {
     "i": 0,
@@ -292,15 +292,15 @@
    },
    {
     "i": 1,
-    "text": "The Orchestrator sits on the terminal, and every agent stands around it.",
+    "text": "The Orchestrator sits on the terminal, with the agents around it in three groups: operations, passengers and control.",
     "start": 5.578,
-    "end": 9.951
+    "end": 13.258
    },
    {
     "i": 2,
     "text": "People sit on the band at the top.",
-    "start": 10.251,
-    "end": 12.385
+    "start": 13.558,
+    "end": 15.691
    }
   ]
  },
@@ -744,7 +744,7 @@
  },
  {
   "id": "sim_intro",
-  "chapter": "November 13",
+  "chapter": "Beyond one storm",
   "duration": 15.474,
   "cues": [
    {
@@ -769,7 +769,7 @@
  },
  {
   "id": "sim_result",
-  "chapter": "November 13",
+  "chapter": "Beyond one storm",
   "duration": 15.859,
   "cues": [
    {
@@ -800,7 +800,7 @@
  },
  {
   "id": "sim_lesson",
-  "chapter": "November 13",
+  "chapter": "Beyond one storm",
   "duration": 16.03,
   "cues": [
    {
@@ -826,6 +826,37 @@
     "text": "But vulnerable passengers, crews and tomorrow's first wave are still protected.",
     "start": 10.21,
     "end": 15.33
+   }
+  ]
+ },
+ {
+  "id": "snow",
+  "chapter": "Beyond one storm",
+  "duration": 24.414,
+  "cues": [
+   {
+    "i": 0,
+    "text": "We also tried snow: deicing on every departure, and runways closed for plowing.",
+    "start": 0.35,
+    "end": 5.918
+   },
+   {
+    "i": 1,
+    "text": "With the thunderstorm setting, STORMDESK cancels too much: nearly nine flights a day that could have flown.",
+    "start": 6.218,
+    "end": 12.831
+   },
+   {
+    "i": 2,
+    "text": "So the COO keeps a dial, and each kind of event gets its own setting.",
+    "start": 13.131,
+    "end": 17.825
+   },
+   {
+    "i": 3,
+    "text": "Vulnerable passengers, crews and the first wave stay protected in all three events.",
+    "start": 18.125,
+    "end": 23.714
    }
   ]
  },

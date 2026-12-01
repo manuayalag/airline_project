@@ -19,14 +19,14 @@
 
 </style>
 <div id="root" data-composition-id="ch6" data-width="1920" data-height="1080">
-<div class="abs" id="ch6-fl" style="inset:0;background:#60A5FA"></div><div class="abs disp ch6-x" id="ch6-n" style="left:150px;top:330px;font-size:46px;color:#0B111E;opacity:0">Part 6</div><div class="abs disp ch6-x" style="left:150px;top:400px;width:1620px;font-size:150px;color:#0B111E"><span class="w" id="ch6-w0">November</span> <span class="w" id="ch6-w1">13</span></div>
+<div class="abs" id="ch6-fl" style="inset:0;background:#60A5FA"></div><div class="abs disp ch6-x" id="ch6-n" style="left:150px;top:330px;font-size:46px;color:#0B111E;opacity:0">Part 6</div><div class="abs disp ch6-x" style="left:150px;top:400px;width:1620px;font-size:150px;color:#0B111E"><span class="w" id="ch6-w0">Beyond</span> <span class="w" id="ch6-w1">one</span> <span class="w" id="ch6-w2">storm</span></div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <script>
 const tl=gsap.timeline({paused:true});
 tl.fromTo("#ch6-fl",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:.45,ease:"power2.inOut"},0);
 tl.fromTo("#ch6-n",{opacity:0},{opacity:1,duration:.2},.38);
-tl.fromTo(["#ch6-w0","#ch6-w1"],{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.16,stagger:0.09,ease:"power2.out"},0.450);
+tl.fromTo(["#ch6-w0","#ch6-w1","#ch6-w2"],{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.16,stagger:0.09,ease:"power2.out"},0.450);
 tl.to(".ch6-x",{opacity:0,filter:"blur(8px)",duration:.2,ease:"power3.in"},2.32);
 tl.to("#ch6-fl",{clipPath:"inset(0 0 0 100%)",duration:.42,ease:"power3.in"},2.36);
 window.__timelines=window.__timelines||{};
