@@ -1,0 +1,34 @@
+{
+  "sitrep": "MCI at watch level (2026-10-07T10:00): significant arrival restrictions, average inbound delay 38 min.\nRamp is open; 39 departures and 5197 passengers remain today; 9 approvals recorded; cost ledger at $0.\nChange: the Communications lead (simulated) approved delay notices for 8 departures in the next 2 hours, covering 1054 passengers.\nUnder 14 CFR 259.8 these notices must go out within 30 min. Sending is not yet confirmed.\nOnly Communications has reported. No ranked options were produced, so there is nothing to rank.",
+  "recommendation": "Stay at watch level and get confirmation now that the approved delay notices for the 8 departures went out within the 30-minute window. Task the other departments to report so options can be built and ranked; until then, no operational trade-off is on the table.",
+  "decisions_needed": [
+    "Communications lead: confirm the delay notices for 8 departures (1054 passengers) were actually sent within the 30-minute 14 CFR 259.8 window.",
+    "Communications lead: decide whether to pre-stage notices for the remaining departures if restrictions persist (39 departures and 5197 passengers remain today).",
+    "COO: direct the other departments to report so the shared picture is complete and options can be ranked. Currently there are no inputs on safety, crew, aircraft, vulnerable passengers or tomorrow's first wave."
+  ],
+  "watch_items": [
+    "The 30-minute notice window under 14 CFR 259.8 could be missed if sending is delayed. This is a legality item and ranks first.",
+    "Delays could spread beyond the 8 noticed flights to the remaining 39 departures and 5197 passengers, which would require further messaging.",
+    "It is not confirmed whether CBP, TSA and airport management were included in this message cycle.",
+    "Missing facts: no data on vulnerable passengers (e.g., unaccompanied minors, wheelchair or medical needs), crew legality or fatigue, aircraft status, or tomorrow's first-wave positioning.",
+    "The ramp is open now. Any change in ramp status or event level would change the picture."
+  ],
+  "conflicts": [
+    "No conflicts to resolve: only the Communications agent reported. If other agents later disagree, the order of priority is safety and legality first, then vulnerable passengers, then tomorrow's first wave, then passengers, then cost."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:25:11.892828+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 620,
+    "output_tokens": 1175,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.026112,
+    "latency_ms": 11124,
+    "fixture_key": "orchestrator__E08__v14__36cb8fc01869",
+    "stop_reason": "end_turn"
+  }
+}

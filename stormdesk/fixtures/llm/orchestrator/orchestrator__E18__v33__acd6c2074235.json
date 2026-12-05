@@ -1,0 +1,34 @@
+{
+  "sitrep": "Level: GROUND STOP remains in effect at 2026-10-07T15:10.\nChange: ramp reopened at 15:10 for a 25-min gap between storm waves. Rule R24 is met (no strikes within 5 mi for 15 min, confirmed by CP-04 clock watch), so fueling and loading resume automatically under tier T0.\nPicture: 0 departures and 0 passengers remaining, 22 approvals so far, cost ledger $11,220.\nNo plan was scored this cycle, so there are no options, compliance scores or blocks to report.",
+  "recommendation": "Hold the ground stop level and treat the 25-min ramp window as ramp work only, not as clearance for any flight release. First confirm that ramp crews are briefed to clear immediately if a strike returns within 5 mi.",
+  "decisions_needed": [
+    "Ramp/station lead (Compliance ask): confirm crews are briefed to clear the ramp immediately if a strike is detected within 5 mi during the 25-min window.",
+    "COO: decide how to use the 25-min window. The picture shows 0 departures and 0 passengers remaining, and the facts do not say what ramp work is pending.",
+    "Human-only, not decided by STORMDESK: any flight release, any change to the ground stop level, and any airport closure. The ramp reopening does not authorize any of these."
+  ],
+  "watch_items": [
+    "Window expiry: the ramp is open for only 25 min from 15:10. Ramp work must stop the moment strikes return within 5 mi.",
+    "Next storm wave: its exact timing and severity are not in the facts. Ask Weather for an update.",
+    "Vulnerable passengers: the facts give no status. Confirm none are stranded, even though 0 passengers are shown as remaining.",
+    "Tomorrow's first wave: the facts give no status on aircraft or crew positioning or on crew fatigue. Fatigue is a human-only call.",
+    "Cost ledger stands at $11,220. It is lowest priority under the trade-off order."
+  ],
+  "conflicts": [
+    "No agent conflicts this cycle: only Compliance & Safety reported, and no options were proposed or ranked. If later proposals conflict, the order is safety and legality, then vulnerable passengers, then tomorrow's first wave, then passengers, then cost."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:29:46.935953+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 544,
+    "output_tokens": 1036,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.023028,
+    "latency_ms": 10783,
+    "fixture_key": "orchestrator__E18__v33__acd6c2074235",
+    "stop_reason": "end_turn"
+  }
+}

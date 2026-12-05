@@ -1,0 +1,30 @@
+{
+  "headline": "Thursday first wave approved: 11 departures from 05:45, with 10 aircraft positioned in (4,043 miles).",
+  "explanation": "The COO / Network Operations duty director (simulated) accepted the plan for Thursday's first wave of 11 departures from 05:45. Only 1 aircraft is already at MCI. The solver's fewest-miles plan flies in 10 aircraft at first light, each with its rested crew: A28 from STL (236 mi), six from MDW (404 mi each: A08, A24, A30, A35, A53, A55) and three from DAL (461 mi each: A10, A13, A45). 34 crews at MCI were released early enough to get 10 hours' rest, so crew rest is not the limit for this wave. Today's operation is finished: 0 departures and 0 passengers remain, the ramp is closed, and 29 approvals have been recorded so far.",
+  "risks": [
+    "The storm may last 12-24 more hours, with a worst case of 24-36 hours. If it is still at MCI at first light, the 10 positioning flights and the 05:45 wave may not be able to operate. The facts give no weather confirmation for Thursday morning.",
+    "The ramp is currently closed. The facts do not say when it is expected to reopen, and the wave depends on it reopening before 05:45.",
+    "Hotels are nearly exhausted. The facts do not confirm that the 34 rested crews have rooms, so their 10-hour rest could be at risk."
+  ],
+  "asks": [
+    "COO / Network Operations duty director: set a go/no-go time before first light to launch the 10 positioning flights, based on the latest forecast and the ramp status.",
+    "Airport authority / station leadership: confirm when the MCI ramp is expected to reopen. Any closure decision stays with humans.",
+    "Crew scheduling: confirm the 34 crews counted as rested actually have hotel rooms for their 10-hour rest. Fatigue calls stay with humans."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:30:29.799208+00:00",
+    "agent": "aircraft_route",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 520,
+    "output_tokens": 659,
+    "cache_read_tokens": 680,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.015396,
+    "latency_ms": 7019,
+    "fixture_key": "aircraft_route__E20__v43__f04d8c29ac93",
+    "stop_reason": "end_turn"
+  }
+}

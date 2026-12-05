@@ -1,0 +1,29 @@
+{
+  "headline": "Option A costs 362,736 USD in delays; B and C cut delay cost but add up to 21,532 or 468,224 USD refunds.",
+  "explanation": "Finance costed the three options for the remaining 29 departures and 3,870 passengers during the ground stop at MCI. A (wait it out) carries 362,736 USD delay cost with no crew hotel or refund exposure. B (targeted cancellations) carries 262,984 USD delay cost, 660 USD crew hotels and refund exposure up to 21,532 USD. C (shut down the window) carries 63,479 USD delay cost, 5,940 USD crew hotels and refund exposure up to 468,224 USD. The facts do not include a spending limit, so Finance cannot say whether any option exceeds it.",
+  "risks": [
+    "No spending limit was provided in the facts, so over-limit flagging could not be performed.",
+    "Refund exposure figures are maximums; actual refunds under B or C may be lower, and Finance has no expected-value figure.",
+    "Costs shown are financial only; safety, crew fatigue and ramp status (currently closed) are human calls outside this estimate."
+  ],
+  "asks": [
+    "COO: choose among options A, B and C using these cost figures.",
+    "COO: confirm the spending limit that applies so Finance can flag any option over it."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:27:46.743197+00:00",
+    "agent": "finance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 570,
+    "output_tokens": 447,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 664,
+    "cost_usd": 0.01454,
+    "latency_ms": 5576,
+    "fixture_key": "finance__E16__v25__401035869931",
+    "stop_reason": "end_turn"
+  }
+}

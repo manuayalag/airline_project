@@ -15,10 +15,11 @@
 | Passenger delay hours (flown flights) | 4,515.2 | 2,879.9 | -36% | 41/50 | 0/50 |
 | Departures beyond crew legal limits | 0.0 | 0.0 | - | 0/50 | 0/50 |
 | Reserve crews used | 3.1 | 4.6 | +49% | - | - |
-| Cost (delay minutes, crew hotels, passenger time) | $416,817 | $271,805 | -35% | 36/50 | 14/50 |
+| Delay and crew-hotel cost (cancellations not priced) | $416,817 | $271,805 | -35% | 36/50 | 14/50 |
 
 ## Reading the results
 
 - **Cancelling earlier is the trade.** STORMDESK decides most cancellations at least 2 hours ahead (mean 24.8 early vs 6.1 late per day).
 - **False alarms cost flights.** On the 4 days with a false "extension likely" signal, STORMDESK cancelled on average 11.8 flights that could have flown. This is the price of acting early; the COO can raise the signal threshold to trade it off.
+- **The cost line is partial.** It adds delay minutes of flown flights, crew hotel rooms and passenger delay hours. A cancelled flight adds nothing (no refunds, rebooking or lost revenue), so a policy that cancels more looks cheaper. Do not quote it as a total saving.
 - **Model limits:** one station (MCI), synthetic passengers and crews, assumed storm distributions, Thursday crews assumed rested if released by 19:00, positioning flights assume the aircraft's own crew is rested at the outstation, no aircraft swaps in the reactive policy. Numbers compare policies; they are not a forecast of Southwest's real results.

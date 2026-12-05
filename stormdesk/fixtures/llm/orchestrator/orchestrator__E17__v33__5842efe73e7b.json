@@ -1,0 +1,45 @@
+{
+  "sitrep": "MCI Ground Stop extended as of 2026-10-07T14:00; level is ground_stop and the ramp is closed.\nAircraft & Route Planning proposes cancelling the 25 remaining departures. The picture shows 0 departures remaining.\nCustomer Service has 3320 passengers to rebook: 810 fit on later flights and 2510 have no seat yet.\nHotels: crews hold 102 rooms first. That leaves 237 passenger rooms against 1030 needed, a shortfall of 793.\nCrew hotel spend is 11,220 USD (simulated CFO approval), and 22 approvals are recorded so far. Code supplied no ranked options.",
+  "recommendation": "Hold the crew-first hotel allocation of 102 rooms so crews are rested and legal for the first wave. Then urgently confirm the counts of minors and assisted passengers so they get the 237 rooms first, and authorise sourcing more lodging or terminal overnight care for the 793-room shortfall even above contract, because cost ranks last. Convert all simulated approvals (CFO, Communications, station staffing) into real recorded sign-offs before spend or messages are treated as final.",
+  "decisions_needed": [
+    "Director, Network Operations Control: approve or confirm the proposed cancellation of the 25 remaining departures (F37–F67 as listed). The picture shows 0 departures remaining, but the facts do not show this approval recorded.",
+    "Customer service supervisor: source rooms beyond the current hotels and/or arrange terminal overnight care (cots, food, staff) for the 793-room passenger shortfall.",
+    "Customer service supervisor: provide the counts of minors with escorts and assisted passengers, so the 237 rooms can be confirmed for them first.",
+    "Customer service supervisor: approve how the 2510 unprotected passengers are split among Thursday seats, ground transport and refunds.",
+    "Crew scheduling lead: confirm whether the 34 released crews cover first-wave needs. Fatigue and legality of individual crews remain human-only calls.",
+    "Crew hotel desk: confirm the 102 crew rooms are booked, not just held, and report any shortfall.",
+    "CFO / Finance director: confirm the simulated approval of the 11,220 USD crew-hotel spend and above-contract rooms as a real recorded approval.",
+    "Communications lead: confirm the simulated send approval is real, and decide whether CBP and TSA need a separate notice."
+  ],
+  "watch_items": [
+    "Vulnerable passengers: their counts are missing, so we cannot yet confirm all have rooms.",
+    "793 passengers may spend the night in the terminal unless more lodging is found.",
+    "2510 passengers have no confirmed seat. Thursday seat, ground transport and refund capacity are not given in the facts.",
+    "First-wave coverage: the number of crews the first wave needs is not stated, so coverage by the 34 crews is unconfirmed.",
+    "No restart time is given. Releasing ramp and gate shifts assumes the ground stop holds tonight.",
+    "Messages are matched to plan version 32. Any plan change means re-checking and re-sending.",
+    "The 11,220 USD uses an assumed crew rate, and the above-contract portion is not broken out."
+  ],
+  "conflicts": [
+    "Passenger counts: the picture and Communications show 0 passengers remaining, but Customer Service reports 3320 to rebook, with 2510 lacking seats. The ledger value likely means no passengers are still to depart, not that all are protected. Treat the 2510 as open; the vulnerable-passengers and passengers priorities outrank a clean-looking ledger.",
+    "Departures: Aircraft & Route Planning still frames the 25 cancellations as a proposal needing Director NOC approval, while the picture shows 0 departures remaining and Communications has drafted cancellation notices. Confirm the human approval exists; it is a human-only call.",
+    "Crew room status: Scheduling says the facts do not show how many crew rooms are secured. Customer Service reports hotel holds of 102 crew rooms across H-A, H-B, H-C, H-G and H-K. Finance says the room count is not given. Treat these as holds pending confirmed bookings.",
+    "Crew rooms versus passenger rooms: crews take 102 rooms first, leaving a 793-room passenger shortfall. The lexicographic rule settles it: safety, legality and the first wave come before general passengers, so the crew-first allocation stands. Within the passenger rooms, vulnerable passengers come first.",
+    "Cost versus passenger lodging: above-contract spend is flagged, but cost ranks last. Sourcing extra rooms for passengers takes priority over contract limits, subject to real CFO sign-off."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:29:31.314260+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 2334,
+    "output_tokens": 2230,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.054068,
+    "latency_ms": 20887,
+    "fixture_key": "orchestrator__E17__v33__5842efe73e7b",
+    "stop_reason": "end_turn"
+  }
+}

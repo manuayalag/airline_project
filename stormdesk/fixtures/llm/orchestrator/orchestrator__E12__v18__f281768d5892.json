@@ -1,0 +1,34 @@
+{
+  "sitrep": "Level: GDP. The FAA Ground Delay Program for MCI is in effect as of 2026-10-07T11:15. 34 departures and 4550 passengers remain, the ramp is open, and the expected delay is 90-120 min. Changed: GDP slot substitution was accepted for 31 inbound arrivals with EDCTs, with the earliest slots going to A35→F35 (FPS 66), A60→F60 (FPS 60), A63→F63 (FPS 60), A49→F49 (FPS 58) and A50→F50 (FPS 56). Changed: delay notices were approved for all 34 departures with EDCT-driven delays of 30 min or more. Approvals so far: 12. Cost ledger: 0 USD.",
+  "recommendation": "No ranked options were produced for this picture, so there is nothing new for the COO to choose between. The priority now is to make the two approved actions actually take effect: get the slot substitutions filed with FAA/ATCSCC and confirm who receives the 34 delay notices. In parallel, ask for the missing facts on vulnerable passengers and tomorrow's first wave, because the trade-off order cannot be applied until those exist.",
+  "decisions_needed": [
+    "Director, Network Operations Control: confirm the approved slot substitutions are filed with FAA/ATCSCC so the EDCT swaps take effect.",
+    "Communications lead: confirm which stakeholder groups receive the 34 delay notices (employees, vendors, airport management, CBP, TSA) and how often updates go out if EDCTs change.",
+    "COO: ask for options to be computed if any departures need to hold, consolidate or cancel. No such options are in the facts, and those calls stay with the humans who own them."
+  ],
+  "watch_items": [
+    "GDP revisions or EDCT changes would require recomputing the slot substitution ranking and sending fast follow-ups to the 34 notices to avoid conflicting messages.",
+    "Slot order is listed only for the top 5 pairings. Order for the remaining inbounds of the 31 is not given.",
+    "Vulnerable passengers: the facts contain no data. This is the second priority in the trade-off order and should be requested.",
+    "Tomorrow's first wave: the facts contain no data on aircraft positioning or crew legality for tomorrow.",
+    "Customer Service gave counts and the expected delay only. No risks, asks or rebooking and care plan for the 4550 passengers are provided."
+  ],
+  "conflicts": [
+    "No direct disagreement between agents was found. One item needs reconciling: Aircraft & Route Planning cites 31 inbound arrivals with EDCTs, while Communications cites 34 departures with EDCT-driven delays of 30 min or more. The facts do not explain how the two figures relate. This is not a safety or legality issue, so no trade-off rule is triggered, but the numbers should be confirmed so messaging matches the slot plan."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:26:27.776418+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 1126,
+    "output_tokens": 1386,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.032356,
+    "latency_ms": 12986,
+    "fixture_key": "orchestrator__E12__v18__f281768d5892",
+    "stop_reason": "end_turn"
+  }
+}

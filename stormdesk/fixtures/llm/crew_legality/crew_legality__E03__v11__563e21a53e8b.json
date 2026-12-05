@@ -1,0 +1,29 @@
+{
+  "headline": "With a 90-min expected delay, 4 crews would exceed their legal duty limit: F26, F27, F46, F67.",
+  "explanation": "The official duty calculator, run with the storm now 90% likely and a 90-minute expected delay, shows 4 crews (F26, F27, F46, F67) would go over their duty limit. Separately, 9 pilot pairs would need a duty extension, and that extension is the captain's call, not the system's. With 51 departures and 6,792 passengers still to move and the storm developing faster with multiple waves possible, these crews may need replacement or flight re-planning before the delay materializes.",
+  "risks": [
+    "If the delay runs longer or a second storm wave hits, more crews could cross their limits; the facts do not give a count beyond the 90-minute case.",
+    "The 9 pilot pairs needing extensions depend on individual captain decisions; any refusals would add to the 4 crews already at risk.",
+    "The facts do not say whether reserve crews are available to cover F26, F27, F46, F67."
+  ],
+  "asks": [
+    "Crew Scheduling: decide how to cover or re-plan flights F26, F27, F46 and F67 before their crews exceed duty limits.",
+    "Captains of the 9 affected pilot pairs: decide whether to accept a duty extension (fatigue is a human-only call)."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:23:43.969734+00:00",
+    "agent": "crew_legality",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 275,
+    "output_tokens": 450,
+    "cache_read_tokens": 676,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.010235,
+    "latency_ms": 5091,
+    "fixture_key": "crew_legality__E03__v11__563e21a53e8b",
+    "stop_reason": "end_turn"
+  }
+}

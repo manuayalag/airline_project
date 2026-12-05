@@ -1,0 +1,35 @@
+{
+  "sitrep": "07:00, 2026-10-07: MCI is at WATCH level; no disruption is in effect yet.\nWhat changed: ATC is discussing traffic-management initiatives for later today. No timing, scope or rates have been given.\nPicture: 51 departures and 6,792 passengers remain. The ramp is open.\nSo far: 8 approvals logged and a cost ledger of $0.\nNo department notes and no computed options have arrived yet, so there are no options to rank.",
+  "recommendation": "Hold the current operation with no plan changes. Have each department submit its findings and have code compute 2-3 feasible options before any ATC initiative is announced, so you can choose quickly if the level is raised.",
+  "decisions_needed": [
+    "Direct all departments to report now. No agent notes have been received, so there is no input to merge or rank.",
+    "Request computed contingency options that are ready to brief the moment ATC defines the traffic-management initiative. None exist in the current picture."
+  ],
+  "watch_items": [
+    "ATC announcement of any traffic-management initiative. Start time, duration and affected flows are not yet known.",
+    "Ramp status, currently open. Any lightning-driven ramp closure would change the picture.",
+    "The 51 remaining departures and 6,792 remaining passengers, if delays begin.",
+    "Vulnerable passengers (for example unaccompanied minors and passengers needing assistance) on the remaining flights. No data has been provided yet, and they rank second after safety and legality.",
+    "Tomorrow's first wave: aircraft and crew positioning has not been reported yet.",
+    "Crew legality and fatigue exposure if delays build. These are human-only calls, and no data has been provided.",
+    "Cost ledger, currently $0."
+  ],
+  "conflicts": [
+    "No agent notes were received, so there are no disagreements to settle. When proposals arrive, conflicts will be settled in this order: safety and legality, then vulnerable passengers, then tomorrow's first wave, then passengers, then cost."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:24:21.452953+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 197,
+    "output_tokens": 773,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.01638,
+    "latency_ms": 8350,
+    "fixture_key": "orchestrator__E04__v11__7fca1d0737e5",
+    "stop_reason": "end_turn"
+  }
+}

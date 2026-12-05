@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0B111E; }
+      #root { position: relative; width: 100%; height: 100%; background: #0B111E; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="370.68" data-width="1920" data-height="1080">
+      <div id="cover" data-composition-id="cover" data-composition-src="compositions/cover.html" data-start="0.000" data-duration="31.373" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="domino" data-composition-id="domino" data-composition-src="compositions/domino.html" data-start="31.373" data-duration="24.950" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="button" data-composition-id="button" data-composition-src="compositions/button.html" data-start="56.323" data-duration="21.982" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="roles3" data-composition-id="roles3" data-composition-src="compositions/roles3.html" data-start="78.305" data-duration="23.859" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="hub" data-composition-id="hub" data-composition-src="compositions/hub.html" data-start="102.164" data-duration="33.463" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="scoped" data-composition-id="scoped" data-composition-src="compositions/scoped.html" data-start="135.627" data-duration="12.701" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="demo" data-composition-id="demo" data-composition-src="compositions/demo.html" data-start="148.328" data-duration="4.806" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="d1" data-composition-id="d1" data-composition-src="compositions/d1.html" data-start="153.134" data-duration="9.842" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="d2" data-composition-id="d2" data-composition-src="compositions/d2.html" data-start="162.976" data-duration="12.146" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="d3" data-composition-id="d3" data-composition-src="compositions/d3.html" data-start="175.122" data-duration="19.998" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="d4" data-composition-id="d4" data-composition-src="compositions/d4.html" data-start="195.120" data-duration="20.147" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="d5" data-composition-id="d5" data-composition-src="compositions/d5.html" data-start="215.267" data-duration="20.895" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="d6" data-composition-id="d6" data-composition-src="compositions/d6.html" data-start="236.162" data-duration="20.981" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="proof" data-composition-id="proof" data-composition-src="compositions/proof.html" data-start="257.143" data-duration="46.905" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="events" data-composition-id="events" data-composition-src="compositions/events.html" data-start="304.048" data-duration="26.122" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="real" data-composition-id="real" data-composition-src="compositions/real.html" data-start="330.170" data-duration="13.939" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="next" data-composition-id="next" data-composition-src="compositions/next.html" data-start="344.109" data-duration="12.402" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <div id="close" data-composition-id="close" data-composition-src="compositions/close.html" data-start="356.511" data-duration="13.973" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:10"></div>
+      <audio id="vo-cover" class="clip" src="assets/voice/cover.wav" data-start="0.000" data-duration="31.373" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-domino" class="clip" src="assets/voice/domino.wav" data-start="31.373" data-duration="24.950" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-button" class="clip" src="assets/voice/button.wav" data-start="56.323" data-duration="21.982" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-roles3" class="clip" src="assets/voice/roles3.wav" data-start="78.305" data-duration="23.859" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-hub" class="clip" src="assets/voice/hub.wav" data-start="102.164" data-duration="33.463" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-scoped" class="clip" src="assets/voice/scoped.wav" data-start="135.627" data-duration="12.701" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-demo" class="clip" src="assets/voice/demo.wav" data-start="148.328" data-duration="4.806" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-d1" class="clip" src="assets/voice/d1.wav" data-start="153.134" data-duration="9.842" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-d2" class="clip" src="assets/voice/d2.wav" data-start="162.976" data-duration="12.146" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-d3" class="clip" src="assets/voice/d3.wav" data-start="175.122" data-duration="19.998" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-d4" class="clip" src="assets/voice/d4.wav" data-start="195.120" data-duration="20.147" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-d5" class="clip" src="assets/voice/d5.wav" data-start="215.267" data-duration="20.895" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-d6" class="clip" src="assets/voice/d6.wav" data-start="236.162" data-duration="20.981" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-proof" class="clip" src="assets/voice/proof.wav" data-start="257.143" data-duration="46.905" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-events" class="clip" src="assets/voice/events.wav" data-start="304.048" data-duration="26.122" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-real" class="clip" src="assets/voice/real.wav" data-start="330.170" data-duration="13.939" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-next" class="clip" src="assets/voice/next.wav" data-start="344.109" data-duration="12.402" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-close" class="clip" src="assets/voice/close.wav" data-start="356.511" data-duration="10.973" data-track-index="3" data-volume="1"></audio>
+      <audio id="fx-000" class="clip" src="assets/sfx/click.mp3" data-start="153.884" data-duration="0.36" data-track-index="4" data-volume="0.45"></audio>
+      <audio id="fx-001" class="clip" src="assets/sfx/click.mp3" data-start="163.226" data-duration="0.36" data-track-index="5" data-volume="0.45"></audio>
+      <audio id="fx-002" class="clip" src="assets/sfx/click.mp3" data-start="176.072" data-duration="0.36" data-track-index="4" data-volume="0.45"></audio>
+      <audio id="fx-003" class="clip" src="assets/sfx/error.mp3" data-start="176.372" data-duration="1.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-004" class="clip" src="assets/sfx/click.mp3" data-start="180.700" data-duration="0.36" data-track-index="4" data-volume="0.45"></audio>
+      <audio id="fx-005" class="clip" src="assets/sfx/notification.mp3" data-start="196.470" data-duration="2.45" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="fx-006" class="clip" src="assets/sfx/click.mp3" data-start="237.112" data-duration="0.36" data-track-index="4" data-volume="0.45"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

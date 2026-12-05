@@ -1,0 +1,28 @@
+{
+  "headline": "Ground stop at MCI: Director approved Option B, cancelling one flight (F46); 29 departures remain.",
+  "explanation": "Under the current ground stop, the Director, Network Operations Control (simulated) approved Option B, targeted cancellations, which cancels 1 flight, F46. After this action, 29 departures and 3,870 passengers remain in today's plan, and the ramp is currently closed. This is the 16th approval so far this event. The facts do not include tomorrow's aircraft positioning, crew impact, or rebooking options for F46 passengers, so I cannot report on those yet.",
+  "risks": [
+    "The ramp is closed and 29 departures with 3,870 passengers are still pending, so further cancellations or holds may be needed if the ground stop continues.",
+    "No facts were provided on whether cancelling F46 leaves an aircraft out of position for tomorrow's first departures."
+  ],
+  "asks": [
+    "Director, Network Operations Control: confirm whether you want the next cycle to evaluate further consolidations among the 29 remaining departures if the ramp stays closed.",
+    "Orchestrator: provide aircraft-routing and tomorrow-origination data so the impact of the F46 cancellation on tomorrow's plan can be checked."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:28:02.489198+00:00",
+    "agent": "aircraft_route",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 254,
+    "output_tokens": 420,
+    "cache_read_tokens": 680,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.009552,
+    "latency_ms": 4705,
+    "fixture_key": "aircraft_route__E16__v25__3a36101a4e37",
+    "stop_reason": "end_turn"
+  }
+}

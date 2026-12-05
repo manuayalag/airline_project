@@ -1,0 +1,29 @@
+{
+  "headline": "Crew hotel spend of 11,220 USD flagged over limit; CFO (simulated) approved it including above-contract rooms.",
+  "explanation": "With the ground stop extended at MCI, crew hotel spend came to 11,220 USD at the assumed crew rate, and rooms above contract were automatically flagged. The CFO / Finance director (simulated) accepted the recommendation and approved both the crew-hotel spend and the above-contract rooms. No departures or passengers remain and the ramp is closed, so this spend covers crews held overnight. The facts do not give the number of rooms, the contract rate, or how much of the total is above contract.",
+  "risks": [
+    "The 11,220 USD figure uses an assumed crew rate, so the actual invoiced cost may differ.",
+    "The above-contract portion is not broken out, so the overrun versus contract is unknown.",
+    "The approval is marked simulated; confirm it is recorded as a real CFO approval before committing spend."
+  ],
+  "asks": [
+    "CFO / Finance director: confirm the simulated approval of the 11,220 USD crew-hotel spend and above-contract rooms as a real, recorded approval.",
+    "Crew hotel desk / Finance: provide the room count and contract versus actual rates so the above-contract overrun can be quantified."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:29:05.532790+00:00",
+    "agent": "finance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 324,
+    "output_tokens": 431,
+    "cache_read_tokens": 664,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.010049,
+    "latency_ms": 5127,
+    "fixture_key": "finance__E17__v33__077f47df0f06",
+    "stop_reason": "end_turn"
+  }
+}

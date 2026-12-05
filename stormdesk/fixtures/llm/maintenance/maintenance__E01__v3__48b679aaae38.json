@@ -1,0 +1,29 @@
+{
+  "headline": "10 of 14 deadline aircraft risk being trapped at MCI; 7 need swaps or a maintenance team.",
+  "explanation": "14 aircraft have a maintenance deadline before Thursday 05:00; 4 leave MCI before the storm window and are safe. 10 are at risk of being grounded at MCI if the storm (11:00-19:00 tomorrow) holds them there. Of these, 7 (A02, A07, A12, A21, A25, A38, A50) are scheduled back at MCI, which is not a hangar base, before their deadline. The Director, Maintenance Control approved (simulated) the recommendation to swap them onto rotations ending at a hangar base or send a maintenance team to MCI. The rule is that the maintenance deadline wins over the schedule.",
+  "risks": [
+    "A02 has the earliest deadline (10-07T16:00), inside the storm window, so it has the least room for delay.",
+    "A37, A39 and A41 depart during the storm window (14:05-15:05) and are not covered by the approved swap or team action. The facts do not show a plan for them if they are held at MCI.",
+    "The facts do not say whether swaps or a maintenance team are actually available."
+  ],
+  "asks": [
+    "Director, Maintenance Control: choose between rotation swaps and sending a maintenance team to MCI for A02, A07, A12, A21, A25, A38 and A50, starting with A02.",
+    "Director, Maintenance Control: decide on a protection plan for A37, A39 and A41 if storm delays hold them at MCI past their deadlines."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:22:00.557226+00:00",
+    "agent": "maintenance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 884,
+    "output_tokens": 529,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 665,
+    "cost_usd": 0.017441,
+    "latency_ms": 5920,
+    "fixture_key": "maintenance__E01__v3__48b679aaae38",
+    "stop_reason": "end_turn"
+  }
+}

@@ -57,7 +57,7 @@ PACK = CarrierPack(
         "fare_per_mile_usd": 0.11,           # ASSUMPTION
     },
     cost_sources={
-        "block_minute_usd": "A4A 2024 (research/05 §4)", "passenger_time_usd_per_h": "A4A (research/05 §4)",
+        "block_minute_usd": "A4A 2024 (research/05 §4); A4A 2025 figure is 98.41", "passenger_time_usd_per_h": "A4A (research/05 §4)",
         "meal_voucher_usd": "ASSUMPTION", "consent_order_voucher_usd": "DOT consent order (research/04 §4) [UNVERIFIED current]",
         "crew_hotel_usd": "ASSUMPTION", "van16_per_h_usd": "Transportation file", "van8_per_h_usd": "Transportation file",
         "uberxl_trip_usd": "Transportation file", "base_fare_usd": "ASSUMPTION", "fare_per_mile_usd": "ASSUMPTION",

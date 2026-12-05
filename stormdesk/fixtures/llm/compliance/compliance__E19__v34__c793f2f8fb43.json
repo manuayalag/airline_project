@@ -1,0 +1,30 @@
+{
+  "headline": "Ramp closed under R24 after a strike 3 mi out; 0 departures and 0 passengers remain.",
+  "explanation": "A second storm wave put a lightning strike 3 mi from the field, so the ramp is closed under rule R24 and fueling is stopped under R25. These are automatic safety blocks, and this agent cannot lift them. Tarmac-delay clocks now run for any aircraft that has passengers on board. The facts show 0 departures and 0 passengers remaining, and 22 approvals have been recorded so far. No plans were scored this cycle, so there are no compliance scores to report.",
+  "risks": [
+    "The facts do not say whether any boarded aircraft are on the ramp or how long their tarmac clocks have been running. That count needs to be confirmed.",
+    "Any fueling that was in progress when R25 took effect has stopped. Affected aircraft must not be released on assumed fuel figures.",
+    "The 22 approvals already granted came before the ramp closure. They may need to be checked again against current conditions before anyone acts on them."
+  ],
+  "asks": [
+    "Duty Manager: confirm whether any aircraft have passengers boarded and are now on a tarmac clock.",
+    "Ramp/Station Manager (human-only call): decide when the ramp reopens once lightning criteria clear. Until then, R24 and R25 stay in force.",
+    "Dispatcher: confirm whether any of the 22 prior approvals need to be re-released after the ramp closure."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:29:53.054951+00:00",
+    "agent": "compliance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 279,
+    "output_tokens": 487,
+    "cache_read_tokens": 667,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.010989,
+    "latency_ms": 6116,
+    "fixture_key": "compliance__E19__v34__c793f2f8fb43",
+    "stop_reason": "end_turn"
+  }
+}

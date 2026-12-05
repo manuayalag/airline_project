@@ -117,7 +117,7 @@ Design and results documents: `IMPLEMENTATION_PLAN.md`, `PROGRESS.md`, `CASE_RUN
 ## Results, honestly
 On 50 simulated storms (synthetic data, assumed storm behaviour), STORMDESK against a reactive control center:
 late cancellations -35%, minors and wheelchair users without a seat 127 to 0, crews without a room 54 to 0, delay hours
--36%, modelled cost -35%. The trade-off: it cancels 20% more flights, earlier, and on false-alarm days it cancels about
+-36%, delay and crew-hotel cost -35% (cancellations are not priced, so this is not a total saving). The trade-off: it cancels 20% more flights, earlier, and on false-alarm days it cancels about
 12 flights that could have flown. These numbers compare policies; they do not forecast Southwest's results.
 
 ## Data and credits

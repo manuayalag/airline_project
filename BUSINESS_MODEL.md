@@ -25,11 +25,13 @@ STORMDESK is a decision layer for the airline's operations control center. When 
 | Crew members without a room | 53.6 | 0 | −100% |
 | Thursday first-wave departures uncovered | 8.5 | 0 | −100% |
 | Passenger delay hours | 4,515 | 2,880 | −36% |
-| Modeled cost (delay minutes at the A4A block-minute rate, crew hotels, passenger time) | $416,817 | $271,805 | −$145,012 |
+| Delay and crew-hotel cost, **cancellations not priced** (delay minutes at the A4A block-minute rate, crew hotels, passenger time) | $416,817 | $271,805 | −$145,012 |
 | Departures cancelled | 25.8 | 30.9 | **+20%** |
 | Passengers without a seat the same day | 3,490 | 3,579 | **+3%** |
 
-**What we can honestly claim:** fewer late cancellations, vulnerable passengers and crews always covered, tomorrow protected, fewer delay hours, lower modeled cost. **What we must say up front:** STORMDESK cancels more, earlier, and a false "extension likely" signal costs flights. The risk-aversion dial lets the COO choose the point.
+**What we can honestly claim:** fewer late cancellations, vulnerable passengers and crews always covered, tomorrow protected, fewer delay hours, lower delay and crew-hotel cost. **What we must say up front:** STORMDESK cancels more, earlier, and a false "extension likely" signal costs flights. The risk-aversion dial lets the COO choose the point.
+
+> **Warning (2026-12-01).** The $145,012 is not a total saving: the model prices no cancellation (refunds, rebooking, lost revenue) and STORMDESK cancels 20% more. It disappears if each extra cancellation costs more than about $28,300; with every fare on the extra cancellations refunded (synthetic fares, ASSUMPTION), about $21,400 a day would remain. Do not quote the annual value below until a cancellation cost is added.
 
 ### Annual value (illustrative)
 | Assumption (HYPOTHESIS) | Low | Mid | High |

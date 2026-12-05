@@ -6,11 +6,14 @@
 from __future__ import annotations
 
 import random
+import tempfile
 from dataclasses import asdict, dataclass
+from pathlib import Path
 
 from stormdesk import config
 from stormdesk.agents import runtime as R
 from stormdesk.agents.passenger_assistant import RED_TEAM, Tools, World, red_team
+from stormdesk.llm import provider
 from stormdesk.llm.provider import Budget, BudgetExceeded
 from stormdesk.rules import kernel
 from stormdesk.scenario.case import Case
@@ -135,15 +138,22 @@ def faithfulness(case: Case) -> Check:
     notes, briefs, _ = R.explain_run(case, "fixture")
     unfaithful_caught = not R.faithful({"headline": "We cancelled 999 flights", "explanation": "", "risks": [], "asks": []},
                                        {"detail": "Cancel 26 departures"})
-    ok = all(n.faithful for n in notes) and unfaithful_caught
-    return Check("Explanations match the numbers", "Every number in an agent note exists in the facts",
+    shown_ok = all(n.faithful or n.source == "template" for n in notes)   # a rejected answer must be replaced
+    rejected = sum(not n.faithful for n in notes)
+    ok = shown_ok and unfaithful_caught
+    return Check("Explanations match the numbers", "No AI note is shown with a number that is not in the facts",
                  f"{len(notes)} agent notes + a planted wrong number", _pass(ok),
-                 f"all notes faithful: {all(n.faithful for n in notes)}; planted error caught: {unfaithful_caught}")
+                 f"shown notes match: {shown_ok}; {rejected} rejected and replaced by templates; planted error caught: {unfaithful_caught}")
 
 
 def degraded_mode() -> Check:
     case = Case().run()
-    notes, briefs, rt = R.explain_run(case, "fixture")
+    with tempfile.TemporaryDirectory() as empty:              # really no recorded answers
+        saved, provider.FIXTURES_DIR = provider.FIXTURES_DIR, Path(empty)
+        try:
+            notes, briefs, rt = R.explain_run(case, "fixture")
+        finally:
+            provider.FIXTURES_DIR = saved
     ok = len(briefs) == len({s.event_id for s in case.steps}) and case.summary()["final_plan_status"] == "OK"
     return Check("Degraded mode", "With no LLM (no credit, no network, no fixtures) every decision still runs",
                  "Full storm run with no LLM answers available", _pass(ok),

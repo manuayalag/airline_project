@@ -1,0 +1,29 @@
+{
+  "headline": "Fuel inventory at MCI and diversion airports is unknown; 1 missing input escalated before storms at 11:00.",
+  "explanation": "Logistics ran its fuel supply check (LG-01) for tomorrow's storm watch (11:00-19:00), but tank levels at MCI and the diversion airports are not in our data, so we cannot confirm fuel is available. The gap has been escalated to the fuel consortium with a request for tank levels before 11:00 tomorrow. This matters because 67 departures and 9017 passengers remain, and diversions during the storm would depend on fuel at those alternate airports. No fuel, parts or catering numbers have been computed beyond this check.",
+  "risks": [
+    "If diversion airports lack fuel, aircraft diverting during the 11:00-19:00 storm window could be stranded or forced to alternates further away.",
+    "Without MCI tank levels we cannot confirm fuel for the 67 remaining departures if the storm causes delays and extra fuel loads.",
+    "If the consortium does not reply before 11:00 tomorrow, the fuel picture stays unknown when storms may start."
+  ],
+  "asks": [
+    "Logistics/fuel desk lead: confirm someone owns the follow-up with the fuel consortium and will get tank levels for MCI and diversion airports before 11:00 tomorrow.",
+    "Dispatch lead: decide whether to plan extra fuel or tankering as a precaution while inventory is unknown (human call; no figures provided)."
+  ],
+  "confidence": "low",
+  "_meta": {
+    "at": "2026-12-01T14:22:17.076043+00:00",
+    "agent": "logistics",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 272,
+    "output_tokens": 497,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 664,
+    "cost_usd": 0.014348,
+    "latency_ms": 6101,
+    "fixture_key": "logistics__E01__v3__a3895712470e",
+    "stop_reason": "end_turn"
+  }
+}

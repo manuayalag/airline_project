@@ -1,0 +1,29 @@
+{
+  "headline": "At current forecast, 9 flight-attendant teams would exceed duty; 12 pilot pairs need the 2-hour extension.",
+  "explanation": "The official duty calculator ran automatically against tomorrow's storm window of 11:00-19:00 (watch level). It shows 9 flight-attendant teams would exceed legal duty time and 0 pilot pairs would exceed it. However, 12 pilot pairs would only stay legal by using the 2-hour extension. This matters because 67 departures and 9017 passengers remain, so crew limits, not just weather, may constrain the operation.",
+  "risks": [
+    "9 flight-attendant teams would go illegal if the storm hits as forecast, which could cancel or delay their flights unless reserves or swaps are found.",
+    "12 pilot pairs depend on the 2-hour extension; if the storm runs longer than forecast, some could also exceed duty.",
+    "The facts do not list which specific flights or crews are affected, nor reserve crew availability, so the impact per flight is not yet known."
+  ],
+  "asks": [
+    "Crew Scheduling duty manager: decide whether to begin lining up reserve or replacement flight attendants for the 9 teams projected to exceed duty.",
+    "Crew Scheduling duty manager: decide whether to plan on using the 2-hour extension for the 12 pilot pairs, noting that fatigue calls remain with the pilots and human managers."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:22:10.971174+00:00",
+    "agent": "crew_legality",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 277,
+    "output_tokens": 473,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 676,
+    "cost_usd": 0.013948,
+    "latency_ms": 5456,
+    "fixture_key": "crew_legality__E01__v3__e9a066e5cb9b",
+    "stop_reason": "end_turn"
+  }
+}

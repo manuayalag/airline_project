@@ -18,7 +18,7 @@ from stormdesk.live.feeds import MCI
 NEAR_NM, LOW_AGL_FT = 6.0, 2500
 MCI_GROUND_NM = 3.0          # on the ground within 3 NM = at MCI; farther = another airfield (Olathe, Lee's Summit...)
 DESCENT_FPM, CLIMB_FPM = -300, 300
-LOAD_FACTOR = 0.77           # ASSUMPTION: Southwest company-level load factor 2025 (~77%, Q4 2025 earnings coverage)
+LOAD_FACTOR = 0.77           # ASSUMPTION applied to every airline: Southwest company load factor was 77.4% in 2025, 77.2% in Q4 (Southwest EX-99.1, 2026-01-28)
 SEATS = {                    # ASSUMPTION for non-Southwest types: typical single-class or two-class counts
     "A319": 128, "A320": 150, "A20N": 150, "A321": 190, "A21N": 190, "B739": 178, "B39M": 178, "B752": 190,
     "BCS1": 110, "BCS3": 130, "E75L": 76, "E75S": 76, "E170": 70, "E145": 50, "CRJ7": 65, "CRJ9": 76, "CRJ2": 50,

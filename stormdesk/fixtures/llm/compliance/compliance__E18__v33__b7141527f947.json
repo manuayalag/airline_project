@@ -1,0 +1,27 @@
+{
+  "headline": "Ramp reopened at 15:10 for 25 min: no strikes within 5 mi for 15 min (R24).",
+  "explanation": "CP-04 clock watch confirmed the lightning rule R24 is satisfied, so fueling and loading resume automatically under tier T0. This is a gap between storm waves, and the ground stop level remains in effect. The picture shows 0 departures and 0 passengers remaining, with 22 approvals so far. No plan was scored this cycle, so there is no compliance score or block to report.",
+  "risks": [
+    "The window is only 25 min before the next wave. Ramp work must stop again the moment strikes return within 5 mi.",
+    "The facts give no compliance scores for this cycle. Do not treat the ramp reopening as clearance for any flight release, which remains a human-only call."
+  ],
+  "asks": [
+    "Ramp/station lead: confirm crews are briefed to clear the ramp immediately if a strike is detected within 5 mi during the 25-min window."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:29:36.148155+00:00",
+    "agent": "compliance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 227,
+    "output_tokens": 334,
+    "cache_read_tokens": 667,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.007721,
+    "latency_ms": 4829,
+    "fixture_key": "compliance__E18__v33__b7141527f947",
+    "stop_reason": "end_turn"
+  }
+}

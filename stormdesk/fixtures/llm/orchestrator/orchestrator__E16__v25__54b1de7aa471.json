@@ -1,0 +1,46 @@
+{
+  "sitrep": "Level: GROUND STOP at MCI, ramp closed; the COO has given the team 30 minutes. 29 departures and 3,870 passengers remain, with 16 approvals logged so far. Option A (wait it out) is BLOCKED by 4 compliance failures (F50, F60, F64 on R6; F67 on R1). Options B and C both pass compliance (92.6 and 94.3). Changed: the Director NOC (simulated) approved B, cancelling F46. 18 of its 141 passengers are rebooked and 123 still have no seat. Communications (simulated) approved CO-03 notices.",
+  "recommendation": "Confirm Option B (targeted cancellations: 1 flight, F46, 141 passengers) as the live plan with real, non-simulated sign-offs. Get the 123 unprotected passengers and any minors covered before anything else moves. Keep Option C (23 cancellations, 3,090 passengers) ready as the fallback if the ramp stays closed. Option A is not eligible while it is blocked.",
+  "decisions_needed": [
+    "COO: confirm Option B as the live plan or switch to Option C. Ranking: 1) B, which passes compliance at 92.6 and cancels 1 flight with 141 passengers. 2) C, which passes at 94.3 but cancels 23 flights with 3,090 passengers. 3) A, which is BLOCKED and needs its 4 failures worked before it can be considered.",
+    "Director, Network Operations Control: give the real (non-simulated) approval of Option B, and say whether the next cycle should look at further consolidations among the 29 remaining departures.",
+    "Communications lead: give the real approval of CO-03 and confirm which plan version the notices are built on before anything goes out externally.",
+    "Customer Service supervisor: decide now whether the 123 unprotected F46 passengers get hotel, transport or refund options. Confirm that vulnerable passengers among the 141 are identified and handled first.",
+    "Station/Customer Service lead at MCI: name an owner for custody plans for any minors on cancelled flights and provide the count of minors. That count is not in the facts.",
+    "Customer Service lead: confirm refunds on request for every cancelled passenger under 14 CFR 260.",
+    "Dispatch / flight release authority: make the release decisions for any flight operated under the chosen plan. Ramp and airport status, airworthiness and crew fatigue stay with their human owners.",
+    "COO/Finance: state the spending limit that applies. None was provided, so no option has been checked against a limit."
+  ],
+  "watch_items": [
+    "Ramp status at MCI, currently closed. If it stays closed, Option C may need to be reconsidered.",
+    "Minors and other vulnerable passengers: no counts appear in the facts for the 141 on F46 or for the 29 remaining departures.",
+    "Tomorrow's first wave: there is no data on whether cancelling F46 leaves an aircraft out of position. Aircraft & Route Planning needs routing and tomorrow-origination data.",
+    "The 123 F46 passengers still without seats. The count will grow if more flights are bulk rebooked.",
+    "Refund exposure figures are maximums: up to 21,532 USD under B and up to 468,224 USD under C. Finance has no expected-value figure.",
+    "The cost ledger shows 0 USD, while Finance estimates B at 262,984 USD in delay cost plus 660 USD in crew hotels. Costs are not yet booked.",
+    "Notice timing and recipients: there are no message counts or per-flight breakdown. Avoid stating firm departure times while the ground stop holds.",
+    "Rules R6 and R1, which block Option A, are not described in the facts."
+  ],
+  "conflicts": [
+    "Compliance score versus passenger impact: C scores higher on compliance (94.3 against 92.6). B cancels 1 flight and 141 passengers, while C cancels 23 flights and 3,090 passengers. Both pass safety and legality, so the next tiers decide. Vulnerable passengers (fewer potential minor-custody cases) and passengers (far fewer cancelled) both favour B.",
+    "Finance versus passenger impact: C has the lowest delay cost (63,479 USD against 262,984 USD for B) but adds 5,940 USD in crew hotels and up to 468,224 USD in refunds. Cost is the last tier in the order, so it does not override B's lower passenger and vulnerable-passenger impact.",
+    "Option A versus everything: A has no refund or hotel exposure but carries 362,736 USD in delay cost and is BLOCKED. Safety and legality come first, so A is out until the 4 failures are resolved by humans.",
+    "Communications versus Aircraft Planning: the CO-03 headline describes 'mass cancellation' notices, but the approved Option B cancels only 1 flight (F46). Safety and legality govern, and passengers must get accurate information, so the notices must not go out until the plan version is confirmed.",
+    "Picture ambiguity: Finance costed options for 29 departures and 3,870 passengers. Aircraft Planning says 29 and 3,870 remain after cancelling F46. The facts do not say whether the option figures already reflect F46's cancellation. The Orchestrator flags this for confirmation and does not resolve it."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:28:42.172836+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 3011,
+    "output_tokens": 2897,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.070116,
+    "latency_ms": 28807,
+    "fixture_key": "orchestrator__E16__v25__54b1de7aa471",
+    "stop_reason": "end_turn"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sitrep": "09:00, MCI, level WATCH: arrival rates could begin decreasing around 10:00.\nStill to handle: 43 departures and 5746 passengers. The ramp is open.\nApprovals so far: 8. Cost ledger: $0.\nNo department agent notes have been received, and code has produced no ranked options yet.\nWhat changed: the forecast arrival-rate drop is the only new item. There is no impact data yet.",
+  "recommendation": "Stay at WATCH and direct all departments to submit their computed findings and feasible plans before the possible arrival-rate drop around 10:00. There is nothing to approve or rank yet, so make no trade-off decisions until code returns options.",
+  "decisions_needed": [
+    "Confirm STORMDESK remains at WATCH level. No escalation trigger has been reported in the facts given.",
+    "Direct department agents (crew/fatigue, maintenance, ground/ramp, customer, network) to report before 10:00. No agent notes have been received.",
+    "Ask code to compute options for the possible arrival-rate drop so they can be ranked. Rank in this order: safety and legality, vulnerable passengers, tomorrow's first wave, passengers, cost. Options are missing right now."
+  ],
+  "watch_items": [
+    "Arrival rates could begin decreasing around 10:00. The size and duration of the drop are not in the facts.",
+    "Ramp status is currently open. Any ramp closure is a human-only call and has not been reported.",
+    "43 departures and 5746 passengers remain. There is no breakdown of vulnerable passengers (unaccompanied minors, mobility assistance, medical); that data is missing.",
+    "There is no data on crew fatigue or legality exposure. Fatigue calls are human-only.",
+    "There is no data on aircraft or airworthiness status. Airworthiness calls are human-only.",
+    "There is no data on tomorrow's first-wave aircraft and crew positioning.",
+    "Cost ledger stands at $0. No costs have been committed."
+  ],
+  "conflicts": [
+    "No conflicts to report: no agent notes have been received, so there are no disagreements to settle. If conflicts arise, they will be settled in this order: safety and legality, vulnerable passengers, tomorrow's first wave, passengers, cost."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:24:43.366608+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 198,
+    "output_tokens": 1041,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.021744,
+    "latency_ms": 11207,
+    "fixture_key": "orchestrator__E06__v12__569beab956ae",
+    "stop_reason": "end_turn"
+  }
+}

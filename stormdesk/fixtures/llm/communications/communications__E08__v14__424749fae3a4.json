@@ -1,0 +1,29 @@
+{
+  "headline": "Delay notices approved for 8 departures in the next 2 hours, covering 1054 passengers.",
+  "explanation": "MCI is under significant arrival restrictions with an average inbound delay of 38 min, at watch level. The Communications lead (simulated) approved mass delay notices, which must go out within 30 min under 14 CFR 259.8, for 8 departures in the next 2 h carrying 1054 passengers. Overall, 39 departures and 5197 passengers remain today, the ramp is open, and 9 approvals have been recorded so far. This keeps employees, vendors, airport management, CBP and TSA working from one consistent message.",
+  "risks": [
+    "The 30-minute notice window under 14 CFR 259.8 may be missed if sending is delayed.",
+    "Delays may spread beyond the 8 flights already noticed to the remaining 39 departures and 5197 passengers, requiring further messaging.",
+    "The facts do not confirm whether CBP, TSA and airport management have been included in this message cycle."
+  ],
+  "asks": [
+    "Communications lead: confirm the delay notices have actually been sent within the 30-minute window.",
+    "Communications lead: decide whether to pre-stage notices for the remaining departures if restrictions persist."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:25:00.723654+00:00",
+    "agent": "communications",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 268,
+    "output_tokens": 413,
+    "cache_read_tokens": 662,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.009464,
+    "latency_ms": 8343,
+    "fixture_key": "communications__E08__v14__424749fae3a4",
+    "stop_reason": "end_turn"
+  }
+}

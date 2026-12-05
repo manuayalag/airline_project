@@ -1,0 +1,29 @@
+{
+  "headline": "Ground stop extended at MCI: crews overnighting need 102 hotel rooms; station staffing change approved.",
+  "explanation": "With the ground stop extended and no departures remaining, crews overnighting at MCI need 102 rooms, since MCI is not a crew base. MCI station leadership (simulated) approved the staffing recommendation: release ramp and gate shifts not needed tonight, and keep customer service and bag-room staff for rebooking and bags. 34 crews already released can be legal for the first wave. The ramp is closed and 22 approvals have been recorded so far.",
+  "risks": [
+    "The facts do not say how many rooms are already secured against the 102 needed. Crews without rest accommodation could fail to be legal or rested for the first wave.",
+    "34 crews are listed as able to be legal for the first wave, but the facts do not state how many crews the first wave needs. Coverage is unconfirmed.",
+    "Releasing ramp and gate shifts assumes the ground stop holds tonight. The facts give no restart time to check staffing against."
+  ],
+  "asks": [
+    "Crew hotel desk / crew scheduling lead: confirm booking of the 102 crew rooms at MCI and report any shortfall.",
+    "Crew scheduling lead: confirm whether the 34 released crews cover first-wave needs. Any fatigue or legality call on individual crews remains a human decision."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:29:00.402599+00:00",
+    "agent": "scheduling",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 363,
+    "output_tokens": 460,
+    "cache_read_tokens": 669,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.010786,
+    "latency_ms": 5732,
+    "fixture_key": "scheduling__E17__v33__19b2d39575a9",
+    "stop_reason": "end_turn"
+  }
+}

@@ -89,7 +89,7 @@ def write_report(df: pd.DataFrame, path=None, snow_low: pd.DataFrame | None = No
         line = (f"- **What snow shows.** At the thunderstorm dial (risk aversion {config.PLAYBOOK.risk_aversion}) STORMDESK cancels "
                 f"{s.loc['cancelled'].change_pct:.0f}% more flights and {s.loc['avoidable_cancels'].stormdesk:.1f} a day could have "
                 f"flown, for late cancellations {s.loc['late_cancels'].reactive:.1f} to {s.loc['late_cancels'].stormdesk:.1f} and a "
-                f"{-s.loc['cost_usd'].change_pct:.0f}% lower modelled cost. ")
+                f"{-s.loc['cost_usd'].change_pct:.0f}% lower delay and crew-hotel cost (cancellations not priced). ")
         if snow_low is not None:
             lo = snow_low[snow_low.policy == "stormdesk"].mean(numeric_only=True)
             line += (f"With the dial at 0.4 it cancels {lo.cancelled:.1f} a day ({lo.avoidable_cancels:.1f} could have flown) but has "
@@ -97,6 +97,7 @@ def write_report(df: pd.DataFrame, path=None, snow_low: pd.DataFrame | None = No
         line += ("Deicing delays make the trade-off steeper than in a thunderstorm: each kind of event needs its own calibration, "
                  "and the COO's dial is the lever. Vulnerable passengers, crews and the first wave stay protected either way.")
         lines.append(line)
+    lines.append("- **The cost line is partial.** A cancelled flight adds nothing (no refunds, rebooking or lost revenue), so a policy that cancels more looks cheaper. Do not quote it as a total saving.")
     lines.append("- **Model limits:** one station (MCI), one day, synthetic passengers and crews, assumed event distributions "
                  "(snow parameters approved by Manu on 2026-11-23 with no source yet); the outage does not model the knock-on "
                  "days that followed the real 13 November event.")

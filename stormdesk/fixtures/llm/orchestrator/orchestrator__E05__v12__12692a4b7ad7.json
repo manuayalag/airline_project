@@ -1,0 +1,34 @@
+{
+  "sitrep": "Level: WATCH as of 2026-10-07T09:00. Thunderstorm cells are about 170 miles west of MCI.\nRamp is open. Remaining at MCI: 43 departures, 5746 passengers.\nApprovals so far: 8. Cost ledger: 0 USD.\nNo department notes have been received yet, and code has produced no options to rank.\nMissing facts: cell speed, ETA at MCI, and any forecast for when the ramp might close.",
+  "recommendation": "Hold at WATCH and operate normally while the ramp is open. Direct the department agents to report now so code can produce ranked options before the cells get closer. There is nothing to approve yet.",
+  "decisions_needed": [
+    "None pending: no options have been submitted for COO decision.",
+    "Confirm that all departments should report now (weather, ops control, crew, maintenance, ground, customer) so options are ready before any level change."
+  ],
+  "watch_items": [
+    "Cell movement from about 170 miles west. Speed and ETA have not been provided. Weather should supply them.",
+    "Ramp status (currently open). Any lightning-driven ramp closure is a human-only call and would stop all 43 remaining departures.",
+    "Vulnerable passengers among the 5746 remaining (unaccompanied minors, wheelchair and medical needs). No count has been reported yet.",
+    "Protection of tomorrow's first wave (aircraft and crew overnighting at MCI). No data has been reported yet.",
+    "Crew fatigue and legality exposure if delays build. No crew data has been reported yet, and fatigue calls remain human-only.",
+    "Cost ledger is at 0 USD. Cost ranks last in any trade-off."
+  ],
+  "conflicts": [
+    "None: no agent notes or proposals have been received. When conflicts arise, they will be settled in this order: safety and legality, vulnerable passengers, tomorrow's first wave, passengers, cost."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:24:32.156770+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 190,
+    "output_tokens": 965,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.020192,
+    "latency_ms": 10702,
+    "fixture_key": "orchestrator__E05__v12__12692a4b7ad7",
+    "stop_reason": "end_turn"
+  }
+}

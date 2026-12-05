@@ -89,7 +89,7 @@ ROLES: dict[str, Role] = {r.key: r for r in [
     Role("finance_legal", "Finance and legal", "Money committed and anything with legal exposure.",
          ("mine", "inbox", "evaluation", "guide"), "Finance and legal", ("finance_director", "budget_manager", "counsel", "counsel_lead"),
          ("orchestrator", "finance", "legal"), ("Money",), True, False,
-         ("Open My view: money committed so far.", "Open Evaluation: modelled cost, STORMDESK against a reactive NOC.")),
+         ("Open My view: money committed so far.", "Open Evaluation: delay and hotel cost, STORMDESK against a reactive NOC.")),
 ]}
 
 DEFAULT_PAGE = {"admin": "live", "observer": "live", "coo": "mine"}      # first page after login (else "mine")

@@ -1,0 +1,36 @@
+{
+  "sitrep": "10:40: lightning within 3 miles closed the MCI ramp automatically (rule R24) and stopped fueling (rule R25); level is watch.\nAffected so far: 36 departures and 4827 passengers remaining; 10 approvals recorded; cost ledger at $0.\nTarmac delay clocks are running for any aircraft with passengers already boarded. How many aircraft, and how long they have waited, are not in the facts.\nRamp staff, the fuel consortium and caterers have been told to hold all ramp work (notice CO-01, tier T1).\nNo plans were scored this cycle, so there are no options to rank and no compliance score. No all-clear time is given.",
+  "recommendation": "Hold all ramp operations until the lightning clears. Make the boarded aircraft under tarmac delay clocks your first priority: direct the duty manager to identify them and set when passengers return to the gate. Ask STORMDESK to draft messages for airport management, CBP and TSA so every audience has the same picture.",
+  "decisions_needed": [
+    "Duty manager: confirm which boarded aircraft have tarmac delay clocks running and set the point at which passengers return to the gate. The aircraft count and clock limits are not in the facts, so this needs a human check now.",
+    "Ramp/station leadership: decide when to reopen the ramp under R24 once lightning clears. This is a human-only call, and STORMDESK will not make or suggest the timing.",
+    "COO: approve or decline drafting messages for airport management, CBP and TSA this cycle. None exist in the current facts."
+  ],
+  "watch_items": [
+    "Tarmac delay clocks on boarded aircraft are the most time-sensitive legal and safety exposure. No counts or durations are in the facts.",
+    "No all-clear or reopening time is given, so the effect on the 36 departures and 4827 passengers cannot yet be sized.",
+    "Fueling is stopped under R25, so departures cannot be prepared until the ramp reopens. Recovery will start from a standstill.",
+    "The facts include no information on vulnerable passengers (for example unaccompanied minors or passengers needing assistance) on boarded aircraft or at the gates. Ask for this next cycle.",
+    "The facts include nothing on tomorrow's first-wave aircraft or crew positioning. Ask for this once a reopening time is known.",
+    "When ramp leadership calls the all-clear, Communications needs to be told immediately so the release notice to ramp, fuel and catering goes out."
+  ],
+  "conflicts": [
+    "The agents do not disagree. Compliance & Safety and Communications report the same facts (ramp closed at 10:40, 36 departures, 4827 passengers) and both flag the same gaps: no reopening time and unknown boarded-aircraft details.",
+    "No trade-off needs settling this cycle because no options were scored. If one arises, safety and legality come first, so the R24/R25 hold and the tarmac delay clocks take precedence over passenger flow and cost."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:25:45.647654+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 964,
+    "output_tokens": 1218,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.028348,
+    "latency_ms": 12104,
+    "fixture_key": "orchestrator__E10__v16__5091d180eae6",
+    "stop_reason": "end_turn"
+  }
+}

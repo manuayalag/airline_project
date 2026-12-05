@@ -1,0 +1,34 @@
+{
+  "sitrep": "Level: WATCH at MCI, 2026-10-07T10:00. A social media post claimed the airport is closing; it is false, and the ramp is open. The Communications lead approved (simulated) a correction to staff, airport partners and social channels: MCI is open, and flights are delayed, not cancelled airport-wide. 39 departures and 5197 passengers remain. Approvals so far: 10; cost ledger: $0.",
+  "recommendation": "Keep operating at WATCH and back the single correction message. Confirm it has reached every named channel and that airport management, CBP and TSA are using the same wording. No ranked options were submitted, so there is no operational trade-off to choose between right now.",
+  "decisions_needed": [
+    "Communications lead: confirm the correction has gone out on all named channels (staff, airport partners, social).",
+    "Communications lead: confirm airport management, CBP and TSA have received and aligned on the same wording; the facts do not show receipt yet.",
+    "Any change to airport or ramp status is a human-only call. If one is made, Communications must be told immediately so the correction can be revised."
+  ],
+  "watch_items": [
+    "Rumor spread after the correction: the facts do not show its reach.",
+    "Passengers among the 5197 who believed the rumor and may miss delayed or rebooked flights.",
+    "Possible call-centre surges and confused partners caused by the false closure message.",
+    "Thunderstorm conditions: the correction must stay accurate if the ramp or airport status changes.",
+    "Vulnerable passengers and tomorrow's first wave: no facts were provided on either, so the impact is unknown."
+  ],
+  "conflicts": [
+    "None. Only Communications reported, and no agents disagree. No options were proposed, so no trade-off ranking was applied."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:25:24.502646+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 627,
+    "output_tokens": 660,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.01584,
+    "latency_ms": 7367,
+    "fixture_key": "orchestrator__E09__v15__d8ff454f5d3a",
+    "stop_reason": "end_turn"
+  }
+}

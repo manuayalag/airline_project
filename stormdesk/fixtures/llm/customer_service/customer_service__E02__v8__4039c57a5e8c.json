@@ -1,0 +1,29 @@
+{
+  "headline": "1190 passengers on cancelled flights: 941 have seats offered, 249 still have no seat tomorrow.",
+  "explanation": "Of the 1190 passengers on the cancelled flights, 552 fit on other flights to the same city and 389 on later flights; 249 have no seat tomorrow yet. The Customer service supervisor (simulated) approved bulk rebooking of all 1190 into those seats as offers, so each passenger can accept, choose another flight, or take a refund. The facts do not include how many passengers are in vulnerable priority groups, nor any hotel or transport counts, so I cannot confirm that vulnerable travellers are covered first. With 60-70 mph winds and a possible closure, 59 departures carrying 7827 passengers remain at risk.",
+  "risks": [
+    "249 passengers have no seat tomorrow and no hotel, transport or refund arrangement appears in the facts.",
+    "If MCI closes, more of the 59 remaining departures (7827 passengers) could cancel and compete for the same limited seats.",
+    "Vulnerable-passenger counts and their protection status are missing from this cycle's facts."
+  ],
+  "asks": [
+    "Customer service supervisor: decide how to protect the 249 unprotected passengers (hotels, ground transport, or other carriers) and confirm whether vulnerable passengers among them get first priority.",
+    "Customer service supervisor: confirm whether hotel and transport capacity should be pre-arranged now in case MCI closes and the 7827 remaining passengers are affected."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:22:56.786060+00:00",
+    "agent": "customer_service",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 415,
+    "output_tokens": 509,
+    "cache_read_tokens": 667,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.011973,
+    "latency_ms": 5802,
+    "fixture_key": "customer_service__E02__v8__4039c57a5e8c",
+    "stop_reason": "end_turn"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "headline": "About 793 stranded passengers lack hotel rooms at MCI; terminal supplies and parts staging approved.",
+  "explanation": "The storm complex is expected to last 12-24 more hours, worst case 24-36 hours, with hotels nearly exhausted and the ramp closed. Southwest MCI station leadership approved supplying about 793 passengers without rooms with cots, water and food in the terminal, plus vans to farther hotels while rooms last. The Director, Supply Chain approved staging parts and a maintenance team kit at MCI in case the aircraft ferry is not possible. Both approvals are simulated, and 29 approvals have been recorded so far.",
+  "risks": [
+    "If the storm runs to the 24-36 hour worst case, terminal supplies for about 793 people may need resupply; quantities on hand are not given in the facts.",
+    "Remaining hotel rooms are nearly exhausted, so the van option may end soon and more passengers would stay in the terminal.",
+    "Ramp is closed, which may delay delivery of staged parts and supplies; timing is not given in the facts."
+  ],
+  "asks": [
+    "Southwest at MCI station leadership: confirm a resupply trigger for cots, water and food if the event extends to the 24-36 hour worst case.",
+    "Director, Supply Chain: confirm when maintenance will decide between the ferry and on-site repair so the staged parts and kit are used or released."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:30:22.625682+00:00",
+    "agent": "logistics",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 393,
+    "output_tokens": 471,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 664,
+    "cost_usd": 0.014312,
+    "latency_ms": 5733,
+    "fixture_key": "logistics__E20__v43__1cd0c0d4ca07",
+    "stop_reason": "end_turn"
+  }
+}

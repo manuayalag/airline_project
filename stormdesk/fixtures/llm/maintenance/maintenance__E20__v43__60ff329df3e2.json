@@ -1,0 +1,29 @@
+{
+  "headline": "2 of 3 aircraft at MCI (A02, A07) pass maintenance deadlines before 05:00; ferry approved.",
+  "explanation": "Three aircraft are on the ground at MCI tonight: A02, A07 and A29. A02 and A07 pass their maintenance deadline before 05:00 and cannot fly until maintenance is done. The Director, Maintenance Control (simulated) approved ferrying A02 and A07 to a hangar base at the first ramp opening, or bringing a maintenance team to MCI. Another 12 deadline aircraft are held at other stations, mostly hangar bases, and maintenance control at those stations takes them. A41 at LAS is the only one not listed as a hangar base.",
+  "risks": [
+    "The ramp is closed, and the storm may last 12-24 h more, or 24-36 h in the worst case. The ferry may be delayed a long time, and the facts give no timing for a maintenance team reaching MCI.",
+    "A41 is held at LAS, which is not listed as a hangar base. The facts do not say how its maintenance will be handled.",
+    "The facts do not give A29's maintenance deadline beyond showing it is not among the aircraft that expire before 05:00. A longer closure could push it past its limit."
+  ],
+  "asks": [
+    "Director, Maintenance Control: choose between waiting for the ferry and sending a maintenance team to MCI, given the possible 24-36 h closure and nearly exhausted hotels.",
+    "Director, Maintenance Control: confirm who covers A41's maintenance at LAS."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:30:16.888770+00:00",
+    "agent": "maintenance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 604,
+    "output_tokens": 519,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 665,
+    "cost_usd": 0.016121,
+    "latency_ms": 5313,
+    "fixture_key": "maintenance__E20__v43__60ff329df3e2",
+    "stop_reason": "end_turn"
+  }
+}

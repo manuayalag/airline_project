@@ -1,0 +1,27 @@
+{
+  "headline": "Catering and provisioning plan approved: 8 departures removed from tomorrow's load plan at MCI.",
+  "explanation": "With forecast confidence rising for 60-70 mph winds and a possible closure, Logistics recommended pulling 8 departures from tomorrow's catering and provisioning load plan. The materials, fuel and provisioning managers approved it (simulated), so these flights will not be catered or stocked. The ramp is open, with 59 departures and 7827 passengers remaining. This is the 6th approval so far this event.",
+  "risks": [
+    "If the storm weakens or closure is avoided, any of the 8 flights that end up operating will need catering and provisioning restored at short notice.",
+    "The facts give no fuel, parts or ground-supply status for the remaining 59 departures, so those needs are not yet confirmed."
+  ],
+  "asks": [
+    "Materials, fuel and provisioning managers: confirm who will trigger a fast reinstatement of catering if any of the 8 removed departures are put back on the schedule."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:23:05.890869+00:00",
+    "agent": "logistics",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 259,
+    "output_tokens": 347,
+    "cache_read_tokens": 664,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.008109,
+    "latency_ms": 4502,
+    "fixture_key": "logistics__E02__v8__9e602fec7c39",
+    "stop_reason": "end_turn"
+  }
+}

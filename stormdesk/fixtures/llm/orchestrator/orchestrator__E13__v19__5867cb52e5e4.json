@@ -1,0 +1,36 @@
+{
+  "sitrep": "Level: GDP. At 12:05 lightning within 3 miles automatically closed the MCI ramp (R24) and stopped fueling (R25).\nOn hold: 31 departures and 4143 passengers. Approvals so far: 12. Cost ledger: $0.\nTarmac delay clocks are running for any aircraft already boarded. How many are boarded and their elapsed times were not provided.\nNo plan was scored this cycle, so there is no compliance score and no options to rank.\nA hold notice went to ramp staff, the fuel consortium and caterers. Airport management, CBP and TSA have not been updated.",
+  "recommendation": "Get the count of boarded aircraft and their tarmac clock times now, because the tarmac legal limits are the top-priority risk while the ramp is closed. Leave the ramp reopening and fueling restart to the ramp/station manager. Authorize matching updates to airport management, CBP and TSA so every audience has the same picture.",
+  "decisions_needed": [
+    "Ramp/station manager (human-only): decide when lightning conditions allow the ramp to reopen and fueling to resume under R24/R25. This is also the single authority for the all-clear.",
+    "Duty manager: provide the number of boarded aircraft and their elapsed tarmac times so Compliance can track the legal limits.",
+    "COO: confirm whether Communications should draft updates for airport management, CBP and TSA this cycle.",
+    "COO: note that no options were produced this cycle, so there is nothing to rank or choose yet. Request scored plans once the ramp status and tarmac data are known."
+  ],
+  "watch_items": [
+    "Tarmac delay clocks on boarded aircraft. The limits could be approached while the ramp stays closed, and elapsed times are unknown.",
+    "Fuel-dependent departures cannot be released until fueling resumes under R25.",
+    "No expected all-clear time is in the facts, so vendors and passengers cannot be told how long the hold will last.",
+    "The facts contain no information on vulnerable passengers (for example, those on boarded aircraft). Request it.",
+    "The facts contain no information on the impact to tomorrow's first wave. Request it before any cancellation or consolidation plan is scored."
+  ],
+  "conflicts": [
+    "The two agents do not disagree. Both report the same closure, 31 departures and 4143 passengers.",
+    "Sequencing between their asks is settled by the trade-off order (safety and legality first). Compliance's request for boarded-aircraft tarmac times comes before Communications' wider stakeholder updates. Both should still proceed."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:26:49.762504+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 918,
+    "output_tokens": 1234,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.028484,
+    "latency_ms": 12453,
+    "fixture_key": "orchestrator__E13__v19__5867cb52e5e4",
+    "stop_reason": "end_turn"
+  }
+}

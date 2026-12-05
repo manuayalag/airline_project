@@ -1,0 +1,45 @@
+{
+  "sitrep": "Level: closure_risk at MCI as of 2026-10-07T18:00. Slow-moving storm, 12-24 h more, worst case 24-36 h; ramp closed, hotels nearly exhausted. Today is finished: 0 departures and 0 passengers remain. 29 approvals so far, all simulated; crew hotel cost logged is 11,220 USD. Approved so far: Thursday first wave of 11 departures from 05:45 (10 aircraft positioned in), terminal support for about 793 passengers without rooms, custody for all 33 unaccompanied minors, a ferry or on-site maintenance team for A02/A07, and the evening mass update. Code returned no ranked options this cycle, so this brief gives priorities, not a ranked choice.",
+  "recommendation": "Treat the 05:45 wave as conditional and set a go/no-go time before first light, tied to the forecast and ramp reopening. Then, following the priority order (safety first, minors second), make sure crew rest rooms for the 34 crews and rooms or overnight space for the minors and their escorts are secured before the remaining hotel rooms go to general passengers.",
+  "decisions_needed": [
+    "COO / Network Operations duty director: set the go/no-go time for the 10 positioning flights and the 05:45 wave, based on the latest forecast and ramp status.",
+    "Airport authority / station leadership: give the expected MCI ramp reopening time. Any closure call is human-only.",
+    "Crew scheduling: confirm the 34 crews counted as rested actually have hotel rooms for their 10-hour rest. Fatigue calls are human-only.",
+    "Customer Service supervisor: confirm how many of the 33 minors are with guardians versus in employee custody, and that overnight space is secured for minors and escorts. Decide on escort relief staffing for a 24-36 h closure.",
+    "Director, Maintenance Control: choose between waiting for the A02/A07 ferry (needs the ramp open) and sending a maintenance team to MCI using the staged parts and kit. Confirm who covers A41 at LAS. Airworthiness calls are human-only.",
+    "MCI station leadership: set a resupply trigger for cots, water and food for about 793 passengers if the event reaches 24-36 h.",
+    "Counsel on duty: confirm the custody and terminal-overnight approval still holds if the disruption runs 24-36 h, and replace the simulated sign-off with a real one.",
+    "COO: confirm the spending limit for this event. No limit or per-option cost totals were provided."
+  ],
+  "watch_items": [
+    "Forecast versus the 05:45 first wave: a 12-24 h or 24-36 h storm may still be over MCI at first light. No Thursday morning weather confirmation is in the facts.",
+    "Ramp reopening time is unknown, and the wave, the A02/A07 ferry and parts delivery all depend on it.",
+    "A29's maintenance deadline is not given. A longer closure could push it past its limit.",
+    "Hotel exhaustion: the van-to-farther-hotels option may end soon, moving more passengers into the terminal.",
+    "Terminal supply quantities on hand are not in the facts.",
+    "Evening update: no delivery confirmation yet for employees, vendors, airport management, CBP and TSA, and no next update time set. Holding wording for terminal overnight support is pending approval.",
+    "Finance: per-option delay and refund exposure figures are missing, so an over-limit condition cannot be ruled out."
+  ],
+  "conflicts": [
+    "Hotel rooms are nearly exhausted, and three groups need them: the 34 crews' 10-hour rest, the minors and their escorts, and about 793 passengers. Priority order settles it: crew rest (safety and legality) comes first, minors (vulnerable passengers) second, and general passengers get terminal support or remaining rooms after that.",
+    "The Thursday wave approved for 05:45 conflicts with a storm forecast of 12-24 h more, worst case 24-36 h. Safety and legality outrank the first wave, so positioning flights and departures launch only on a human go/no-go after weather and ramp status are confirmed.",
+    "For A02/A07, the ferry depends on the ramp opening, while an on-site team has no arrival timing in the facts. Safety and airworthiness come first, and the call belongs to the Director, Maintenance Control. The staged parts and kit should be held until that decision is made.",
+    "Communications has promised hotel support that may not be deliverable. One consistent message to all audiences outranks speed, so approve holding wording before hotels run out.",
+    "Legal's approval may not cover a longer custody and terminal period. Legality ranks first, so Counsel should reconfirm for a 24-36 h extension before the plans are relied on beyond the period reviewed."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:31:14.991200+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 3696,
+    "output_tokens": 2409,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.063096,
+    "latency_ms": 23392,
+    "fixture_key": "orchestrator__E20__v43__0e1f8753aaec",
+    "stop_reason": "end_turn"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "sitrep": "WATCH level: severe storms possible tomorrow 11:00-19:00 at MCI; ramp open; 67 departures and 9017 passengers remain.\nThe current plan scores 95.7 but is BLOCKED by 3 blocking violations, with 35 warnings. The facts do not say which rules the blocks relate to.\nMaintenance: 10 of 14 deadline aircraft risk being trapped at MCI. A swap-or-team action is approved (simulated) for 7 of them. A37, A39 and A41 have no plan.\nCrew: 9 flight-attendant teams would exceed legal duty. 12 pilot pairs stay legal only by using the 2-hour extension.\nFuel at MCI and the diversion airports is unknown and has been escalated. 2 approvals so far (maintenance, unaccompanied minors). Cost ledger is $0.",
+  "recommendation": "Do not act on the current plan. It is blocked by 3 violations, and a 95.7 score does not override a block. Have the 3 blocks identified from the compliance log, routed to their owners and re-scored. Meanwhile, push the maintenance, crew, unaccompanied-minor and fuel decisions below to their human owners now. Code has computed no ranked options, so I cannot offer 2-3 options yet. The facts also do not cover tomorrow's first wave.",
+  "decisions_needed": [
+    "Duty manager: confirm no action on the current plan until all 3 blocking violations are identified from the compliance log, cleared and re-scored.",
+    "Director, Maintenance Control: choose rotation swaps or a maintenance team at MCI for A02, A07, A12, A21, A25, A38 and A50. Start with A02, whose deadline is 10-07T16:00, inside the storm window.",
+    "Director, Maintenance Control: decide a protection plan for A37, A39 and A41, which depart 14:05-15:05, if storm delays hold them at MCI past their deadlines.",
+    "Crew Scheduling duty manager: decide whether to line up reserve or replacement flight attendants for the 9 teams projected to exceed duty.",
+    "Crew Scheduling duty manager, with the pilots: decide whether to plan on the 2-hour extension for the 12 pilot pairs. Fatigue calls stay with the pilots and human managers.",
+    "Customer service supervisor: name a human agent to call both guardians for the 2 unaccompanied minors on F06 to CUN before boarding, and confirm rebooking with an adult or a refund (R21).",
+    "Logistics/fuel desk lead: confirm an owner for the fuel consortium follow-up, to get MCI and diversion tank levels before 11:00 tomorrow.",
+    "Dispatch lead: decide whether to plan extra fuel or tankering as a precaution while inventory is unknown. This is a human call; no figures were provided."
+  ],
+  "watch_items": [
+    "Nature of the 3 blocking violations and the 35 warnings. These are unspecified, must not be assumed minor, and could compound if the plan is revised under time pressure.",
+    "Flight scoring is at only 50% confidence: 21 PROTECT, 9 MITIGATE, 8 CONSOLIDATE_OR_CANCEL, 29 MONITOR. Assignments may shift as the forecast firms up.",
+    "A02 has the least margin: its deadline is 10-07T16:00, inside the storm window.",
+    "Whether swaps or a maintenance team are actually available. This is not in the facts.",
+    "Pilot pairs on the extension could exceed duty if the storm runs past 19:00.",
+    "Which specific flights and crews are affected, and reserve crew availability. This is not in the facts.",
+    "Whether the guardians have been contacted and F06 gate staff have flagged the 2 minors. This is not in the facts.",
+    "Fuel consortium reply before 11:00 tomorrow. If there is none, diversions could be stranded.",
+    "No plan in the facts for hotel, transport or rebooking of the 9017 passengers, or for tomorrow's first wave."
+  ],
+  "conflicts": [
+    "Plan score vs. safety: the current plan scores 95.7 but has 3 blocking violations. Safety and legality come first, so the block stands regardless of score.",
+    "Maintenance deadline vs. schedule: 10 aircraft could be held at MCI, which is not a hangar base. The stated rule that the maintenance deadline wins over the schedule settles this. Swaps or a team take priority over keeping rotations as planned.",
+    "Crew extension vs. storm duration: keeping 12 pilot pairs legal relies on the 2-hour extension. Safety and legality outrank completing flights, and fatigue calls are human-only, so the extension cannot be assumed.",
+    "Unaccompanied minors vs. flight completion on F06: R21 bars boarding the 2 minors. Vulnerable passengers rank above general passengers and cost, so they are not boarded even if F06 operates.",
+    "No direct disagreement between agents was reported. Code has computed no options, so there is no ranking to arbitrate yet."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:22:38.571453+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 2613,
+    "output_tokens": 2245,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 660,
+    "cost_usd": 0.058652,
+    "latency_ms": 21492,
+    "fixture_key": "orchestrator__E01__v3__24944b2889c0",
+    "stop_reason": "end_turn"
+  }
+}

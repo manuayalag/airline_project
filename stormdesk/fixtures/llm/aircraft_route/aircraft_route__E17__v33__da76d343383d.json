@@ -1,0 +1,29 @@
+{
+  "headline": "Director approved cancelling all 25 remaining MCI departures as the Ground Stop extends.",
+  "explanation": "With the Ground Stop extended at 14:00, we proposed proactive cancellation of the 25 remaining departures (F37, F38, F39, F42, F44, F45, F48–F55, F57–F67). The Director, Network Operations Control (simulated) accepted the recommendation. Departures remaining and passengers remaining now both show 0, the ramp is closed, and 22 approvals have been logged so far. The facts do not include where aircraft will overnight or how tomorrow's first departures will be covered, so tomorrow's aircraft positioning is still unconfirmed.",
+  "risks": [
+    "Aircraft-in-place for tomorrow is not covered in these facts. Without a plan, the morning schedule could start short of aircraft.",
+    "Passengers remaining shows 0, but the facts give no re-accommodation detail for travelers on the 25 cancelled flights. Customer impact cannot be confirmed from this data.",
+    "The ramp is closed, so any repositioning or securing of aircraft must wait for a human decision on ramp reopening."
+  ],
+  "asks": [
+    "Director, Network Operations Control: confirm the plan for overnight aircraft positioning and tomorrow's first-wave coverage at MCI.",
+    "Station/ramp leadership at MCI: advise when the ramp may reopen so aircraft can be secured or repositioned (human-only call)."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:28:48.086704+00:00",
+    "agent": "aircraft_route",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 309,
+    "output_tokens": 499,
+    "cache_read_tokens": 680,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.011352,
+    "latency_ms": 5909,
+    "fixture_key": "aircraft_route__E17__v33__da76d343383d",
+    "stop_reason": "end_turn"
+  }
+}

@@ -1,101 +1,101 @@
-policy,seed,long_stop,signal,cancelled,cancelled_early,late_cancels,pax_on_cancelled,pax_rebooked_same_day,pax_without_seat_today,vulnerable_without_seat,stranded_no_room,crews_without_room,pax_delay_hours,illegal_departures,reserves_used,first_wave_uncovered,cost_usd,avoidable_cancels,avoidable_by_stage
-baseline,1000,True,True,40,31,9,5495,0,5495,198,760,96,104,0,1,11,11594,0,{}
-stormdesk,1000,True,True,41,35,6,5646,609,5037,0,757,0,0,0,4,0,11220,1,{'proactive day before': 1}
-baseline,1001,False,False,7,0,7,989,129,860,38,0,0,10739,0,7,6,979581,0,{}
-stormdesk,1001,False,False,17,13,4,2377,637,1740,0,35,0,7987,0,5,0,731110,6,"{'proactive day before': 4, 'option B at ground stop': 2}"
-baseline,1002,False,True,4,0,4,576,29,547,22,0,0,9512,0,6,8,873199,0,{}
-stormdesk,1002,False,True,20,14,6,2801,947,1854,0,74,0,5468,0,5,0,501710,13,"{'proactive day before': 6, 'closure plan (signal)': 5, 'option B at ground stop': 2}"
-baseline,1003,True,True,39,28,11,5333,0,5333,192,754,96,172,0,1,11,17285,0,{}
-stormdesk,1003,True,True,40,33,7,5484,622,4862,0,745,0,137,0,4,0,24201,1,{'proactive day before': 1}
-baseline,1004,False,False,11,0,11,1637,116,1521,49,0,0,10626,0,7,3,992314,0,{}
-stormdesk,1004,False,False,19,14,5,2714,903,1811,0,11,0,6717,0,7,0,623907,5,"{'proactive day before': 3, 'option B at ground stop': 2}"
-baseline,1005,False,False,10,0,10,1454,110,1344,42,0,0,10527,0,7,4,978642,0,{}
-stormdesk,1005,False,False,18,12,6,2555,848,1707,0,29,0,6953,0,7,0,647037,5,"{'proactive day before': 3, 'option B at ground stop': 2}"
-baseline,1006,True,True,43,31,12,5891,0,5891,222,808,96,0,0,0,11,1320,0,{}
-stormdesk,1006,True,True,43,35,8,5891,568,5323,0,795,0,0,0,2,0,11880,0,{}
-baseline,1007,False,False,13,0,13,1881,142,1739,63,0,0,11293,0,7,1,1051731,0,{}
-stormdesk,1007,False,False,21,13,8,2959,862,2097,0,52,0,6946,0,7,0,646703,4,"{'proactive day before': 2, 'option B at ground stop': 2}"
-baseline,1008,True,True,39,28,11,5333,0,5333,192,754,96,212,0,1,11,20700,0,{}
-stormdesk,1008,True,True,40,33,7,5484,622,4862,0,745,0,108,0,4,0,20326,1,{'proactive day before': 1}
-baseline,1009,True,True,42,31,11,5740,0,5740,215,787,96,0,0,0,11,1320,0,{}
-stormdesk,1009,True,True,43,35,8,5891,568,5323,0,795,0,0,0,4,0,11880,1,{'proactive day before': 1}
-baseline,1010,False,False,4,0,4,555,76,479,16,0,0,8990,0,6,7,825210,0,{}
-stormdesk,1010,False,False,15,13,2,2124,727,1397,0,0,0,5582,0,6,0,509535,8,"{'proactive day before': 6, 'option B at ground stop': 2}"
-baseline,1011,True,True,40,29,11,5495,0,5495,198,760,96,104,0,1,11,11594,0,{}
-stormdesk,1011,True,True,41,34,7,5646,609,5037,0,757,0,0,0,4,0,11220,1,{'proactive day before': 1}
-baseline,1012,True,True,40,30,10,5495,0,5495,198,760,96,104,0,1,11,11594,0,{}
-stormdesk,1012,True,True,41,35,6,5646,609,5037,0,757,0,0,0,4,0,11220,1,{'proactive day before': 1}
-baseline,1013,False,False,8,0,8,1149,270,879,22,0,0,9206,0,5,4,858017,0,{}
-stormdesk,1013,False,False,17,13,4,2426,937,1489,0,0,0,5439,0,5,0,508574,6,"{'proactive day before': 4, 'option B at ground stop': 2}"
-baseline,1014,True,True,40,32,8,5437,0,5437,199,763,96,648,0,0,11,55958,0,{}
-stormdesk,1014,True,True,41,35,6,5588,583,5005,0,764,0,648,0,3,0,66518,1,{'proactive day before': 1}
-baseline,1015,False,False,12,0,12,1720,142,1578,54,7,6,10770,0,7,8,997058,0,{}
-stormdesk,1015,False,False,20,12,8,2821,786,2035,0,46,0,7140,0,5,0,662758,5,"{'proactive day before': 3, 'option B at ground stop': 2}"
-baseline,1016,False,False,12,0,12,1670,246,1424,50,0,0,10149,0,7,3,936067,0,{}
-stormdesk,1016,False,False,19,12,7,2710,920,1790,0,0,0,6440,0,7,0,598921,5,"{'proactive day before': 3, 'option B at ground stop': 2}"
-baseline,1017,True,True,38,28,10,5201,0,5201,186,745,93,705,0,2,11,67659,0,{}
-stormdesk,1017,True,True,39,33,6,5352,633,4719,0,729,0,601,0,5,0,66956,1,{'proactive day before': 1}
-baseline,1018,False,False,10,0,10,1437,227,1210,37,0,0,10105,0,5,3,939912,0,{}
-stormdesk,1018,False,False,18,12,6,2588,952,1636,0,0,0,6270,0,5,0,585083,6,"{'proactive day before': 4, 'option B at ground stop': 2}"
-baseline,1019,True,True,42,29,13,5740,0,5740,215,787,96,169,0,0,11,15996,0,{}
-stormdesk,1019,True,True,43,34,9,5891,568,5323,0,795,0,0,0,3,0,11880,1,{'proactive day before': 1}
-baseline,1020,True,True,42,31,11,5740,0,5740,215,787,96,0,0,0,11,1320,0,{}
-stormdesk,1020,True,True,43,35,8,5891,568,5323,0,795,0,0,0,4,0,11880,1,{'proactive day before': 1}
-baseline,1021,True,True,39,27,12,5333,0,5333,192,754,96,104,0,1,11,11594,0,{}
-stormdesk,1021,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1}
-baseline,1022,False,True,9,0,9,1244,108,1136,42,0,0,10226,0,6,3,936006,0,{}
-stormdesk,1022,False,True,23,14,9,3208,893,2315,0,134,0,5678,0,4,0,520202,11,"{'closure plan (signal)': 5, 'proactive day before': 4, 'option B at ground stop': 2}"
-baseline,1023,True,True,39,28,11,5333,0,5333,192,754,96,225,0,1,11,22319,0,{}
-stormdesk,1023,True,True,40,33,7,5484,622,4862,0,745,0,164,0,4,0,26501,1,{'proactive day before': 1}
-baseline,1024,False,False,9,0,9,1244,108,1136,42,0,0,10627,0,6,3,972618,0,{}
-stormdesk,1024,False,False,18,12,6,2531,701,1830,0,0,0,6717,0,4,0,615624,6,"{'proactive day before': 4, 'option B at ground stop': 2}"
-baseline,1025,True,True,41,31,10,5599,0,5599,205,769,96,0,0,0,11,1320,0,{}
-stormdesk,1025,True,True,42,35,7,5750,570,5180,0,775,0,0,0,4,0,11880,1,{'proactive day before': 1}
-baseline,1026,True,True,43,28,15,5891,0,5891,222,808,96,0,0,0,11,1320,0,{}
-stormdesk,1026,True,True,43,33,10,5891,568,5323,0,795,0,0,0,3,0,11880,0,{}
-baseline,1027,False,False,11,0,11,1563,113,1450,53,0,0,11814,0,7,2,1085277,0,{}
-stormdesk,1027,False,False,19,14,5,2657,652,2005,0,54,0,8220,0,6,0,753647,5,"{'proactive day before': 3, 'option B at ground stop': 2}"
-baseline,1028,False,False,3,0,3,450,78,372,13,0,0,8973,0,6,8,828028,0,{}
-stormdesk,1028,False,False,15,12,3,2124,727,1397,0,0,0,5209,0,5,0,475782,8,"{'proactive day before': 6, 'option B at ground stop': 2}"
-baseline,1029,False,False,5,0,5,731,154,577,14,0,0,8708,0,6,7,812228,0,{}
-stormdesk,1029,False,False,16,12,4,2288,861,1427,0,0,0,5003,0,6,0,466419,8,"{'proactive day before': 5, 'option B at ground stop': 3}"
-baseline,1030,False,False,5,0,5,670,53,617,29,0,0,10885,0,6,7,988278,0,{}
-stormdesk,1030,False,False,16,12,4,2251,686,1565,0,0,0,7567,0,4,0,692345,8,"{'proactive day before': 6, 'option B at ground stop': 2}"
-baseline,1031,True,True,37,27,10,5046,0,5046,184,730,93,104,0,1,11,11924,0,{}
-stormdesk,1031,True,True,39,33,6,5352,633,4719,0,729,0,0,0,4,0,11220,2,{'proactive day before': 2}
-baseline,1032,True,True,37,27,10,5046,0,5046,184,730,93,920,0,2,11,86141,0,{}
-stormdesk,1032,True,True,39,33,6,5352,633,4719,0,729,0,720,0,5,0,77217,2,{'proactive day before': 2}
-baseline,1033,False,False,8,0,8,1149,74,1075,31,0,0,11508,0,7,5,1057660,0,{}
-stormdesk,1033,False,False,17,13,4,2391,714,1677,0,38,0,7924,0,7,0,727439,6,"{'proactive day before': 4, 'option B at ground stop': 2}"
-baseline,1034,True,True,43,31,12,5891,0,5891,222,808,96,0,0,0,11,1320,0,{}
-stormdesk,1034,True,True,43,35,8,5891,568,5323,0,795,0,0,0,4,0,11880,0,{}
-baseline,1035,True,True,38,28,10,5178,0,5178,190,739,96,104,0,1,11,11594,0,{}
-stormdesk,1035,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,2,{'proactive day before': 2}
-baseline,1036,False,True,1,0,1,155,69,86,1,0,0,6577,0,5,10,598891,0,{}
-stormdesk,1036,False,True,17,16,1,2381,854,1527,0,0,0,4560,0,5,0,415771,13,"{'proactive day before': 7, 'option B at ground stop': 3, 'closure plan (signal)': 3}"
-baseline,1037,False,True,9,0,9,1262,230,1032,34,0,0,10615,0,6,3,981624,0,{}
-stormdesk,1037,False,True,23,14,9,3231,886,2345,0,131,0,4743,0,6,0,442221,10,"{'proactive day before': 4, 'closure plan (signal)': 4, 'option B at ground stop': 2}"
-baseline,1038,True,True,42,31,11,5740,0,5740,215,787,96,63,0,0,11,6796,0,{}
-stormdesk,1038,True,True,43,35,8,5891,568,5323,0,795,0,0,0,3,0,11880,1,{'proactive day before': 1}
-baseline,1039,True,True,38,30,8,5201,0,5201,186,745,93,705,0,2,11,67659,0,{}
-stormdesk,1039,True,True,39,35,4,5352,633,4719,0,729,0,601,0,5,0,66956,1,{'proactive day before': 1}
-baseline,1040,False,False,6,0,6,841,28,813,31,0,0,11209,0,7,7,1024245,0,{}
-stormdesk,1040,False,False,16,13,3,2236,639,1597,0,14,0,8676,0,7,0,795110,7,"{'proactive day before': 5, 'option B at ground stop': 2}"
-baseline,1041,True,True,39,30,9,5333,0,5333,192,754,96,104,0,1,11,11594,0,{}
-stormdesk,1041,True,True,40,35,5,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1}
-baseline,1042,True,False,41,30,11,5599,0,5599,205,769,96,0,0,0,11,1320,0,{}
-stormdesk,1042,True,False,42,35,7,5750,570,5180,0,775,0,0,0,4,0,11880,1,{'proactive day before': 1}
-baseline,1043,True,True,39,28,11,5333,0,5333,192,754,96,104,0,1,11,11594,0,{}
-stormdesk,1043,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1}
-baseline,1044,True,True,41,29,12,5599,0,5599,205,769,96,86,0,0,11,8908,0,{}
-stormdesk,1044,True,True,42,34,8,5750,570,5180,0,775,0,24,0,4,0,13992,1,{'proactive day before': 1}
-baseline,1045,False,False,8,0,8,1142,105,1037,32,0,0,9873,0,6,5,909830,0,{}
-stormdesk,1045,False,False,16,14,2,2288,861,1427,0,0,0,6553,0,6,0,602837,6,"{'proactive day before': 4, 'option B at ground stop': 2}"
-baseline,1046,True,True,39,27,12,5333,0,5333,192,754,96,104,0,1,11,11594,0,{}
-stormdesk,1046,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1}
-baseline,1047,True,True,42,29,13,5740,0,5740,215,787,96,111,0,0,11,10958,0,{}
-stormdesk,1047,True,True,43,34,9,5891,568,5323,0,795,0,0,0,2,0,11880,1,{'proactive day before': 1}
-baseline,1048,True,False,40,29,11,5437,0,5437,199,763,96,745,0,0,11,64154,0,{}
-stormdesk,1048,True,False,41,34,7,5588,583,5005,0,764,0,745,0,3,0,74714,1,{'proactive day before': 1}
-baseline,1049,False,False,1,0,1,144,69,75,3,0,0,7131,0,4,10,655991,0,{}
-stormdesk,1049,False,False,14,12,2,2006,727,1279,0,0,0,4453,0,5,0,410336,11,"{'proactive day before': 8, 'option B at ground stop': 3}"
+policy,seed,long_stop,signal,cancelled,cancelled_early,late_cancels,pax_on_cancelled,pax_rebooked_same_day,pax_without_seat_today,vulnerable_without_seat,stranded_no_room,crews_without_room,pax_delay_hours,illegal_departures,reserves_used,first_wave_uncovered,cost_usd,avoidable_cancels,avoidable_by_stage,scenario
+baseline,1000,True,True,40,31,9,5495,0,5495,198,760,96,104,0,1,11,11594,0,{},storm
+stormdesk,1000,True,True,41,35,6,5646,609,5037,0,757,0,0,0,4,0,11220,1,{'proactive day before': 1},storm
+baseline,1001,False,False,7,0,7,989,129,860,38,0,0,10739,0,7,6,979581,0,{},storm
+stormdesk,1001,False,False,17,13,4,2377,637,1740,0,35,0,7987,0,5,0,731110,6,"{'proactive day before': 4, 'option B at ground stop': 2}",storm
+baseline,1002,False,True,4,0,4,576,29,547,22,0,0,9512,0,6,8,873199,0,{},storm
+stormdesk,1002,False,True,20,14,6,2801,947,1854,0,74,0,5468,0,5,0,501710,13,"{'proactive day before': 6, 'closure plan (signal)': 5, 'option B at ground stop': 2}",storm
+baseline,1003,True,True,39,28,11,5333,0,5333,192,754,96,172,0,1,11,17285,0,{},storm
+stormdesk,1003,True,True,40,33,7,5484,622,4862,0,745,0,137,0,4,0,24201,1,{'proactive day before': 1},storm
+baseline,1004,False,False,11,0,11,1637,116,1521,49,0,0,10626,0,7,3,992314,0,{},storm
+stormdesk,1004,False,False,19,14,5,2714,903,1811,0,11,0,6717,0,7,0,623907,5,"{'proactive day before': 3, 'option B at ground stop': 2}",storm
+baseline,1005,False,False,10,0,10,1454,110,1344,42,0,0,10527,0,7,4,978642,0,{},storm
+stormdesk,1005,False,False,18,12,6,2555,848,1707,0,29,0,6953,0,7,0,647037,5,"{'proactive day before': 3, 'option B at ground stop': 2}",storm
+baseline,1006,True,True,43,31,12,5891,0,5891,222,808,96,0,0,0,11,1320,0,{},storm
+stormdesk,1006,True,True,43,35,8,5891,568,5323,0,795,0,0,0,2,0,11880,0,{},storm
+baseline,1007,False,False,13,0,13,1881,142,1739,63,0,0,11293,0,7,1,1051731,0,{},storm
+stormdesk,1007,False,False,21,13,8,2959,862,2097,0,52,0,6946,0,7,0,646703,4,"{'proactive day before': 2, 'option B at ground stop': 2}",storm
+baseline,1008,True,True,39,28,11,5333,0,5333,192,754,96,212,0,1,11,20700,0,{},storm
+stormdesk,1008,True,True,40,33,7,5484,622,4862,0,745,0,108,0,4,0,20326,1,{'proactive day before': 1},storm
+baseline,1009,True,True,42,31,11,5740,0,5740,215,787,96,0,0,0,11,1320,0,{},storm
+stormdesk,1009,True,True,43,35,8,5891,568,5323,0,795,0,0,0,4,0,11880,1,{'proactive day before': 1},storm
+baseline,1010,False,False,4,0,4,555,76,479,16,0,0,8990,0,6,7,825210,0,{},storm
+stormdesk,1010,False,False,15,13,2,2124,727,1397,0,0,0,5582,0,6,0,509535,8,"{'proactive day before': 6, 'option B at ground stop': 2}",storm
+baseline,1011,True,True,40,29,11,5495,0,5495,198,760,96,104,0,1,11,11594,0,{},storm
+stormdesk,1011,True,True,41,34,7,5646,609,5037,0,757,0,0,0,4,0,11220,1,{'proactive day before': 1},storm
+baseline,1012,True,True,40,30,10,5495,0,5495,198,760,96,104,0,1,11,11594,0,{},storm
+stormdesk,1012,True,True,41,35,6,5646,609,5037,0,757,0,0,0,4,0,11220,1,{'proactive day before': 1},storm
+baseline,1013,False,False,8,0,8,1149,270,879,22,0,0,9206,0,5,4,858017,0,{},storm
+stormdesk,1013,False,False,17,13,4,2426,937,1489,0,0,0,5439,0,5,0,508574,6,"{'proactive day before': 4, 'option B at ground stop': 2}",storm
+baseline,1014,True,True,40,32,8,5437,0,5437,199,763,96,648,0,0,11,55958,0,{},storm
+stormdesk,1014,True,True,41,35,6,5588,583,5005,0,764,0,648,0,3,0,66518,1,{'proactive day before': 1},storm
+baseline,1015,False,False,12,0,12,1720,142,1578,54,7,6,10770,0,7,8,997058,0,{},storm
+stormdesk,1015,False,False,20,12,8,2821,786,2035,0,46,0,7140,0,5,0,662758,5,"{'proactive day before': 3, 'option B at ground stop': 2}",storm
+baseline,1016,False,False,12,0,12,1670,246,1424,50,0,0,10149,0,7,3,936067,0,{},storm
+stormdesk,1016,False,False,19,12,7,2710,920,1790,0,0,0,6440,0,7,0,598921,5,"{'proactive day before': 3, 'option B at ground stop': 2}",storm
+baseline,1017,True,True,38,28,10,5201,0,5201,186,745,93,705,0,2,11,67659,0,{},storm
+stormdesk,1017,True,True,39,33,6,5352,633,4719,0,729,0,601,0,5,0,66956,1,{'proactive day before': 1},storm
+baseline,1018,False,False,10,0,10,1437,227,1210,37,0,0,10105,0,5,3,939912,0,{},storm
+stormdesk,1018,False,False,18,12,6,2588,952,1636,0,0,0,6270,0,5,0,585083,6,"{'proactive day before': 4, 'option B at ground stop': 2}",storm
+baseline,1019,True,True,42,29,13,5740,0,5740,215,787,96,169,0,0,11,15996,0,{},storm
+stormdesk,1019,True,True,43,34,9,5891,568,5323,0,795,0,0,0,3,0,11880,1,{'proactive day before': 1},storm
+baseline,1020,True,True,42,31,11,5740,0,5740,215,787,96,0,0,0,11,1320,0,{},storm
+stormdesk,1020,True,True,43,35,8,5891,568,5323,0,795,0,0,0,4,0,11880,1,{'proactive day before': 1},storm
+baseline,1021,True,True,39,27,12,5333,0,5333,192,754,96,104,0,1,11,11594,0,{},storm
+stormdesk,1021,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1},storm
+baseline,1022,False,True,9,0,9,1244,108,1136,42,0,0,10226,0,6,3,936006,0,{},storm
+stormdesk,1022,False,True,23,14,9,3208,893,2315,0,134,0,5678,0,4,0,520202,11,"{'closure plan (signal)': 5, 'proactive day before': 4, 'option B at ground stop': 2}",storm
+baseline,1023,True,True,39,28,11,5333,0,5333,192,754,96,225,0,1,11,22319,0,{},storm
+stormdesk,1023,True,True,40,33,7,5484,622,4862,0,745,0,164,0,4,0,26501,1,{'proactive day before': 1},storm
+baseline,1024,False,False,9,0,9,1244,108,1136,42,0,0,10627,0,6,3,972618,0,{},storm
+stormdesk,1024,False,False,18,12,6,2531,701,1830,0,0,0,6717,0,4,0,615624,6,"{'proactive day before': 4, 'option B at ground stop': 2}",storm
+baseline,1025,True,True,41,31,10,5599,0,5599,205,769,96,0,0,0,11,1320,0,{},storm
+stormdesk,1025,True,True,42,35,7,5750,570,5180,0,775,0,0,0,4,0,11880,1,{'proactive day before': 1},storm
+baseline,1026,True,True,43,28,15,5891,0,5891,222,808,96,0,0,0,11,1320,0,{},storm
+stormdesk,1026,True,True,43,33,10,5891,568,5323,0,795,0,0,0,3,0,11880,0,{},storm
+baseline,1027,False,False,11,0,11,1563,113,1450,53,0,0,11814,0,7,2,1085277,0,{},storm
+stormdesk,1027,False,False,19,14,5,2657,652,2005,0,54,0,8220,0,6,0,753647,5,"{'proactive day before': 3, 'option B at ground stop': 2}",storm
+baseline,1028,False,False,3,0,3,450,78,372,13,0,0,8973,0,6,8,828028,0,{},storm
+stormdesk,1028,False,False,15,12,3,2124,727,1397,0,0,0,5209,0,5,0,475782,8,"{'proactive day before': 6, 'option B at ground stop': 2}",storm
+baseline,1029,False,False,5,0,5,731,154,577,14,0,0,8708,0,6,7,812228,0,{},storm
+stormdesk,1029,False,False,16,12,4,2288,861,1427,0,0,0,5003,0,6,0,466419,8,"{'proactive day before': 5, 'option B at ground stop': 3}",storm
+baseline,1030,False,False,5,0,5,670,53,617,29,0,0,10885,0,6,7,988278,0,{},storm
+stormdesk,1030,False,False,16,12,4,2251,686,1565,0,0,0,7567,0,4,0,692345,8,"{'proactive day before': 6, 'option B at ground stop': 2}",storm
+baseline,1031,True,True,37,27,10,5046,0,5046,184,730,93,104,0,1,11,11924,0,{},storm
+stormdesk,1031,True,True,39,33,6,5352,633,4719,0,729,0,0,0,4,0,11220,2,{'proactive day before': 2},storm
+baseline,1032,True,True,37,27,10,5046,0,5046,184,730,93,920,0,2,11,86141,0,{},storm
+stormdesk,1032,True,True,39,33,6,5352,633,4719,0,729,0,720,0,5,0,77217,2,{'proactive day before': 2},storm
+baseline,1033,False,False,8,0,8,1149,74,1075,31,0,0,11508,0,7,5,1057660,0,{},storm
+stormdesk,1033,False,False,17,13,4,2391,714,1677,0,38,0,7924,0,7,0,727439,6,"{'proactive day before': 4, 'option B at ground stop': 2}",storm
+baseline,1034,True,True,43,31,12,5891,0,5891,222,808,96,0,0,0,11,1320,0,{},storm
+stormdesk,1034,True,True,43,35,8,5891,568,5323,0,795,0,0,0,4,0,11880,0,{},storm
+baseline,1035,True,True,38,28,10,5178,0,5178,190,739,96,104,0,1,11,11594,0,{},storm
+stormdesk,1035,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,2,{'proactive day before': 2},storm
+baseline,1036,False,True,1,0,1,155,69,86,1,0,0,6577,0,5,10,598891,0,{},storm
+stormdesk,1036,False,True,17,16,1,2381,854,1527,0,0,0,4560,0,5,0,415771,13,"{'proactive day before': 7, 'option B at ground stop': 3, 'closure plan (signal)': 3}",storm
+baseline,1037,False,True,9,0,9,1262,230,1032,34,0,0,10615,0,6,3,981624,0,{},storm
+stormdesk,1037,False,True,23,14,9,3231,886,2345,0,131,0,4743,0,6,0,442221,10,"{'proactive day before': 4, 'closure plan (signal)': 4, 'option B at ground stop': 2}",storm
+baseline,1038,True,True,42,31,11,5740,0,5740,215,787,96,63,0,0,11,6796,0,{},storm
+stormdesk,1038,True,True,43,35,8,5891,568,5323,0,795,0,0,0,3,0,11880,1,{'proactive day before': 1},storm
+baseline,1039,True,True,38,30,8,5201,0,5201,186,745,93,705,0,2,11,67659,0,{},storm
+stormdesk,1039,True,True,39,35,4,5352,633,4719,0,729,0,601,0,5,0,66956,1,{'proactive day before': 1},storm
+baseline,1040,False,False,6,0,6,841,28,813,31,0,0,11209,0,7,7,1024245,0,{},storm
+stormdesk,1040,False,False,16,13,3,2236,639,1597,0,14,0,8676,0,7,0,795110,7,"{'proactive day before': 5, 'option B at ground stop': 2}",storm
+baseline,1041,True,True,39,30,9,5333,0,5333,192,754,96,104,0,1,11,11594,0,{},storm
+stormdesk,1041,True,True,40,35,5,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1},storm
+baseline,1042,True,False,41,30,11,5599,0,5599,205,769,96,0,0,0,11,1320,0,{},storm
+stormdesk,1042,True,False,42,35,7,5750,570,5180,0,775,0,0,0,4,0,11880,1,{'proactive day before': 1},storm
+baseline,1043,True,True,39,28,11,5333,0,5333,192,754,96,104,0,1,11,11594,0,{},storm
+stormdesk,1043,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1},storm
+baseline,1044,True,True,41,29,12,5599,0,5599,205,769,96,86,0,0,11,8908,0,{},storm
+stormdesk,1044,True,True,42,34,8,5750,570,5180,0,775,0,24,0,4,0,13992,1,{'proactive day before': 1},storm
+baseline,1045,False,False,8,0,8,1142,105,1037,32,0,0,9873,0,6,5,909830,0,{},storm
+stormdesk,1045,False,False,16,14,2,2288,861,1427,0,0,0,6553,0,6,0,602837,6,"{'proactive day before': 4, 'option B at ground stop': 2}",storm
+baseline,1046,True,True,39,27,12,5333,0,5333,192,754,96,104,0,1,11,11594,0,{},storm
+stormdesk,1046,True,True,40,33,7,5484,622,4862,0,745,0,0,0,4,0,11220,1,{'proactive day before': 1},storm
+baseline,1047,True,True,42,29,13,5740,0,5740,215,787,96,111,0,0,11,10958,0,{},storm
+stormdesk,1047,True,True,43,34,9,5891,568,5323,0,795,0,0,0,2,0,11880,1,{'proactive day before': 1},storm
+baseline,1048,True,False,40,29,11,5437,0,5437,199,763,96,745,0,0,11,64154,0,{},storm
+stormdesk,1048,True,False,41,34,7,5588,583,5005,0,764,0,745,0,3,0,74714,1,{'proactive day before': 1},storm
+baseline,1049,False,False,1,0,1,144,69,75,3,0,0,7131,0,4,10,655991,0,{},storm
+stormdesk,1049,False,False,14,12,2,2006,727,1279,0,0,0,4453,0,5,0,410336,11,"{'proactive day before': 8, 'option B at ground stop': 3}",storm

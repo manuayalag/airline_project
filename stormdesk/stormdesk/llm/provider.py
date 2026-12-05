@@ -101,8 +101,8 @@ class FixtureProvider:
 
     mode = "fixture"
 
-    def __init__(self, root: Path = FIXTURES_DIR):
-        self.root = root
+    def __init__(self, root: Path | None = None):
+        self.root = root or FIXTURES_DIR
         self.budget = Budget(0.0)
 
     def complete(self, req: LLMRequest) -> dict:

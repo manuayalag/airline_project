@@ -541,7 +541,7 @@ METRICS = [("cancelled", "Departures cancelled", "lower"), ("late_cancels", "Lat
            ("first_wave_uncovered", "Thursday first-wave departures without an aircraft or crew", "lower"),
            ("pax_delay_hours", "Passenger delay hours (flown flights)", "lower"),
            ("illegal_departures", "Departures beyond crew legal limits", "lower"),
-           ("reserves_used", "Reserve crews used", "info"), ("cost_usd", "Cost (delay minutes, crew hotels, passenger time)", "lower")]
+           ("reserves_used", "Reserve crews used", "info"), ("cost_usd", "Delay and crew-hotel cost (cancellations not priced)", "lower")]
 
 
 def summarize(df: pd.DataFrame) -> pd.DataFrame:
@@ -585,6 +585,9 @@ def write_report(df: pd.DataFrame, path=None, sweep: pd.DataFrame | None = None)
               f"- **False alarms cost flights.** On the {len(fa_days)} days with a false \"extension likely\" signal, STORMDESK "
               f"cancelled on average {fa_days.avoidable_cancels.mean() if len(fa_days) else 0:.1f} flights that could have flown. "
               "This is the price of acting early; the COO can raise the signal threshold to trade it off.",
+              "- **The cost line is partial.** It adds delay minutes of flown flights, crew hotel rooms and passenger delay hours. "
+              "A cancelled flight adds nothing (no refunds, rebooking or lost revenue), so a policy that cancels more looks cheaper. "
+              "Do not quote it as a total saving.",
               "- **Model limits:** one station (MCI), synthetic passengers and crews, assumed storm distributions, "
               "Thursday crews assumed rested if released by 19:00, positioning flights assume the aircraft's own crew is rested at the outstation, no aircraft swaps in the reactive policy. Numbers "
               "compare policies; they are not a forecast of Southwest's real results."]

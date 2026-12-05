@@ -1,0 +1,39 @@
+{
+  "sitrep": "Level: ground stop at MCI, 12:20; ramp closed, no reopening estimate in the facts.\nNew: A31 airborne from DEN with 158 pax (42 connecting, 3 wheelchair) and 55 min hold/diversion fuel.\nA31 crew has 4:20 (4.33 h) duty left: enough to divert and wait about 2-3 h, not enough to fly the next leg.\nDiversion ranking ready: OMA 152 mi, DSM 164 mi, ICT 186 mi, TUL 224 mi. No ranked COO options were produced by code this cycle.\nStation: 30 departures and 4,011 pax remaining; 12 approvals so far; cost ledger $0.",
+  "recommendation": "Press dispatch and the A31 captain to make the hold-or-divert call now. With the ramp closed and no reopening time, holding risks using up the 55-minute fuel window. In parallel, direct Crew Scheduling to line up a reserve crew for A31's onward leg. No code-ranked options exist this cycle, so this brief does not pick an airport or approve any plan.",
+  "decisions_needed": [
+    "Dispatcher + A31 captain (human-only): hold at MCI or divert within the 55 min fuel, and to which airport (OMA 152 mi, DSM 164 mi, ICT 186 mi, TUL 224 mi), after checking weather at each.",
+    "Crew Scheduling duty manager: assign or pre-position a reserve crew for A31's next leg now, because the current crew cannot fly onward after a diversion.",
+    "Airport/ramp operations (human-only on closure): give an expected MCI ramp reopening time so the hold option can be judged against the fuel window.",
+    "Customer Service: once dispatch names the diversion station, have an agent and wheelchair assistance meet the 3 wheelchair passengers and start rebooking the 42 connections."
+  ],
+  "watch_items": [
+    "A31 fuel: 55 min of hold/diversion fuel is the hard limit; the clock started before 12:20.",
+    "No MCI ramp reopening estimate is in the facts.",
+    "Weather at OMA, DSM, ICT and TUL has not been checked.",
+    "Planning counts 5 reachable airports but lists only 4. Dispatch must confirm the fifth.",
+    "If A31 diverts and the ground stop lasts longer than the 2-3 h wait window, the crew times out and the 158 passengers could be stranded without a legal crew.",
+    "Other crews' duty clocks across the 30 remaining departures are running, but their countdowns are not in this cycle's facts.",
+    "No code-ranked options were produced this cycle, so there is nothing for the COO to rank or approve yet."
+  ],
+  "conflicts": [
+    "Customer Service plans as if A31 will divert (agent at diversion station). Aircraft & Route Planning says hold versus divert is still open. Rule: hold/divert is a human-only call for dispatcher and captain. Customer Service should prepare for either outcome and act only once a station is named.",
+    "Planning and Crew Legality otherwise agree. Holding is only sensible if the ramp reopens within 55 min, and a diversion means a fresh crew or an overnight for the onward leg. Safety and legality rank first in the trade-off order, ahead of the 42 connections and cost.",
+    "Data gap: Planning counts 5 reachable airports but lists only 4. This is unresolved, and dispatch must confirm before relying on the ranking."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:27:41.162999+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 1418,
+    "output_tokens": 1539,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.036584,
+    "latency_ms": 14654,
+    "fixture_key": "orchestrator__E15__v21__a0e4cbd7b992",
+    "stop_reason": "end_turn"
+  }
+}

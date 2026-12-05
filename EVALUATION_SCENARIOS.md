@@ -17,7 +17,7 @@
 | Crew members without a hotel room | 53.6 | 0.0 (-100%) | 13.2 | 0.0 (-100%) | 20.2 | 0.0 (-100%) |
 | Thursday first-wave departures without an aircraft or crew | 8.5 | 0.0 (-100%) | 8.8 | 0.0 (-100%) | 6.3 | 0.0 (-100%) |
 | Passenger delay hours (flown flights) | 4,515.2 | 2,879.9 (-36%) | 4,204.3 | 3,016.6 (-28%) | 11,119.0 | 7,940.6 (-29%) |
-| Cost (delay minutes, crew hotels, passenger time) | $416,817 | $271,805 (-35%) | $386,548 | $281,230 (-27%) | $1,024,571 | $742,802 (-28%) |
+| Delay and crew-hotel cost (cancellations not priced) | $416,817 | $271,805 (-35%) | $386,548 | $281,230 (-27%) | $1,024,571 | $742,802 (-28%) |
 
 ## Reading the results
 
@@ -25,5 +25,6 @@
 - **Systems outage (inspired by 13 Nov 2026).** Late cancellations 6.3 reactive vs 7.3 STORMDESK; minors and wheelchair passengers without a seat 47.4 vs 0.0; flights cancelled although they could have flown 2.2 per day with STORMDESK.
 - **Snow.** Late cancellations 8.7 reactive vs 8.4 STORMDESK; minors and wheelchair passengers without a seat 95.2 vs 0.6; flights cancelled although they could have flown 8.9 per day with STORMDESK.
 - **What the outage shows.** With no warning STORMDESK cannot make the day-before plan or the morning reserve call. Its late cancellations are not lower than the reactive NOC's: acting early needs a warning. What remains comes from deciding together during the stop: vulnerable passengers first, crews before passengers for hotel rooms, and the next morning's first wave.
-- **What snow shows.** At the thunderstorm dial (risk aversion 0.8) STORMDESK cancels 69% more flights and 8.9 a day could have flown, for late cancellations 8.7 to 8.4 and a 28% lower modelled cost. With the dial at 0.4 it cancels 22.1 a day (2.5 could have flown) but has 10.1 late cancellations and costs $908,209. Deicing delays make the trade-off steeper than in a thunderstorm: each kind of event needs its own calibration, and the COO's dial is the lever. Vulnerable passengers, crews and the first wave stay protected either way.
+- **What snow shows.** At the thunderstorm dial (risk aversion 0.8) STORMDESK cancels 69% more flights and 8.9 a day could have flown, for late cancellations 8.7 to 8.4 and a 28% lower delay and crew-hotel cost (cancellations not priced). With the dial at 0.4 it cancels 22.1 a day (2.5 could have flown) but has 10.1 late cancellations and costs $908,209. Deicing delays make the trade-off steeper than in a thunderstorm: each kind of event needs its own calibration, and the COO's dial is the lever. Vulnerable passengers, crews and the first wave stay protected either way.
+- **The cost line is partial.** A cancelled flight adds nothing (no refunds, rebooking or lost revenue), so a policy that cancels more looks cheaper. Do not quote it as a total saving.
 - **Model limits:** one station (MCI), one day, synthetic passengers and crews, assumed event distributions (snow parameters approved by Manu on 2026-11-23 with no source yet); the outage does not model the knock-on days that followed the real 13 November event.

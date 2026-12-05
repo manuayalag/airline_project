@@ -88,7 +88,11 @@ def faithful(note: dict, facts: dict) -> bool:
     """Every number in the note's text must appear in the facts (IDs like F31 or A02 count as facts too)."""
     allowed = numbers_in(json.dumps(facts, default=str))
     allowed |= {str(int(float(x))) for x in allowed if re.fullmatch(r"\d+\.\d+", x)}
-    text = " ".join([note.get("headline", ""), note.get("explanation", ""), *note.get("risks", []), *note.get("asks", [])])
+    text = []                       # every text field: agent notes and COO briefs use different keys
+    for key, value in note.items():
+        if key not in ("confidence", "source", "faithful") and not key.startswith("_"):
+            text += [str(v) for v in (value if isinstance(value, list) else [value])]
+    text = " ".join(text)
     return numbers_in(text) <= allowed
 
 

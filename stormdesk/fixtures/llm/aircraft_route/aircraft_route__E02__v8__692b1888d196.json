@@ -1,0 +1,29 @@
+{
+  "headline": "Director approved cancelling 8 of 40 storm-window flights, affecting 1190 passengers; 3 high-risk flights kept.",
+  "explanation": "With confidence rising on 60-70 mph winds and closure possible, the solver (risk aversion 0.8) proposed cancelling 8 of 40 flights in or near the storm window: F29, F31, F36, F40, F41, F43, F47 and F56. The Director, Network Operations Control (simulated) accepted it. The plan cancels 0 round trips, so those aircraft stay at MCI for Thursday. F37, F38 and F45 stay in the schedule despite high risk because their aircraft must reach a hangar base or their priority outweighs the risk. 59 departures and 7827 passengers remain, and the ramp is open.",
+  "risks": [
+    "F37, F38 and F45 are kept despite high risk; if closure happens they may still be disrupted, and their release remains a human dispatch call.",
+    "The 1190 passengers on cancelled flights need reaccommodation. Their rebooking status is not in these facts.",
+    "Aircraft held at MCI depend on the airport and ramp staying usable. Closure is possible and is a human-only decision."
+  ],
+  "asks": [
+    "Director, Network Operations Control: confirm F37, F38 and F45 should stay protected as wind forecasts update, or say what trigger would reopen them for review.",
+    "Airport/station leadership (human-only call): advise on closure timing so the remaining 59 departures can be re-evaluated."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:22:50.981040+00:00",
+    "agent": "aircraft_route",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 399,
+    "output_tokens": 515,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 680,
+    "cost_usd": 0.015296,
+    "latency_ms": 6270,
+    "fixture_key": "aircraft_route__E02__v8__692b1888d196",
+    "stop_reason": "end_turn"
+  }
+}

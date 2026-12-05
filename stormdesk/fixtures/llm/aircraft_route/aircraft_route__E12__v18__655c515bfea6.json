@@ -1,0 +1,28 @@
+{
+  "headline": "GDP slot substitution approved: 31 inbound arrivals with EDCTs, earliest slots go to highest-priority turns.",
+  "explanation": "Under the FAA Ground Delay Program at MCI, 31 inbound Southwest arrivals hold EDCTs. We ranked them so the earliest slots go to aircraft that turn into the most important departures: A35→F35 (FPS 66), A60→F60 (FPS 60), A63→F63 (FPS 60), A49→F49 (FPS 58) and A50→F50 (FPS 56). The Director, Network Operations Control (simulated) accepted this recommendation. With 34 departures and 4550 passengers still remaining and the ramp open, this protects the highest-value outbound flights first.",
+  "risks": [
+    "Only the top 5 pairings are listed in the facts; slot order for the remaining inbounds is not given here.",
+    "The facts include no data on tomorrow's aircraft positioning, crew legality or any flights still slated to hold, consolidate or cancel. Those calls stay with the humans who own them.",
+    "If the GDP is revised or EDCTs change, the substitution ranking will need to be recomputed."
+  ],
+  "asks": [
+    "Director, Network Operations Control: confirm the approved slot substitutions are filed with FAA/ATCSCC so the EDCT swaps take effect."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:26:04.967250+00:00",
+    "agent": "aircraft_route",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 343,
+    "output_tokens": 462,
+    "cache_read_tokens": 680,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.010748,
+    "latency_ms": 4503,
+    "fixture_key": "aircraft_route__E12__v18__655c515bfea6",
+    "stop_reason": "end_turn"
+  }
+}

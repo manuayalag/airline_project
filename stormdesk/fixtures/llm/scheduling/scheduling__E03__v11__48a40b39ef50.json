@@ -1,0 +1,30 @@
+{
+  "headline": "All 4 at-risk flights now covered by reserve crews, 0 uncovered, all assignments acknowledged.",
+  "explanation": "The integrated solver picked reserves to protect the most passengers with the fewest reserves: F27 gets R09, F67 gets R10, F46 gets R11 and F26 gets R12. The Crew scheduling manager approved both steps (simulated), and all 4 reserve teams acknowledged their assignments within 15 minutes (simulated). This matters because the storm is developing faster with multiple waves possible, and 51 departures carrying 6792 passengers remain with the ramp still open. The facts do not include remaining reserve depth, duty-time or rest margins for these crews, or ground and vendor staff status.",
+  "risks": [
+    "Multiple storm waves could push delays long enough to threaten legal duty limits for R09–R12 and other crews; duty-time remaining is not in the facts.",
+    "Using 4 reserves now may leave fewer reserves for later waves; how many reserves remain is not in the facts.",
+    "Approvals and acknowledgments were simulated, so confirm the real crews actually received and accepted them."
+  ],
+  "asks": [
+    "Crew scheduling manager: confirm the actual reserve pool remaining after R09–R12 and whether more should be called in for later waves.",
+    "Crew scheduling manager: provide duty-time and rest status for R09–R12 so fatigue and legality can be checked; any fatigue call stays with you and the crews.",
+    "Ground operations lead: provide ground and vendor staffing status, which is missing from this cycle's facts."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:23:50.284975+00:00",
+    "agent": "scheduling",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 410,
+    "output_tokens": 531,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 669,
+    "cost_usd": 0.015605,
+    "latency_ms": 6242,
+    "fixture_key": "scheduling__E03__v11__48a40b39ef50",
+    "stop_reason": "end_turn"
+  }
+}

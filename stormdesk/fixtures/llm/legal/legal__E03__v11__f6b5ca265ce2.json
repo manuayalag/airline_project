@@ -1,0 +1,29 @@
+{
+  "headline": "Legal check LE-03 found no contract issue with reserve call-outs; 51 departures and 6792 passengers remain.",
+  "explanation": "We checked reserve crew call-outs against the flight-attendant contract and found no issue in the data we have. However, the actual contract rules are not in our files, so this check is limited and is not a full contract review. The storm is developing faster with multiple waves possible, which may drive more crew and staff moves. The ramp is open and 8 approvals have been given so far.",
+  "risks": [
+    "Contract rules are missing from our data, so a real labor-contract violation could go undetected.",
+    "If more storm waves force more reserve call-outs or staff moves, contract limits may be hit without our being able to see them.",
+    "We did not check pilot or ground-staff contracts in this cycle; only the flight-attendant contract was reviewed."
+  ],
+  "asks": [
+    "Labor Relations lead: confirm the reserve call-outs comply with the flight-attendant contract, or provide the contract rules so we can check them.",
+    "Crew Scheduling manager: tell Legal before adding further reserve call-outs if more storm waves arrive."
+  ],
+  "confidence": "low",
+  "_meta": {
+    "at": "2026-12-01T14:23:55.069445+00:00",
+    "agent": "legal",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 238,
+    "output_tokens": 384,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 662,
+    "cost_usd": 0.011942,
+    "latency_ms": 4777,
+    "fixture_key": "legal__E03__v11__f6b5ca265ce2",
+    "stop_reason": "end_turn"
+  }
+}

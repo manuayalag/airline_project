@@ -6,6 +6,7 @@ from stormdesk.agents import runtime as R
 from stormdesk.core import store
 from stormdesk.llm.provider import Budget, BudgetExceeded, FixtureProvider
 from stormdesk.scenario.case import Case
+from stormdesk.llm import provider
 
 
 def test_faithfulness_check():
@@ -13,6 +14,11 @@ def test_faithfulness_check():
     assert R.faithful({"headline": "26 flights cancelled", "explanation": "Crews get 102 rooms.", "risks": [], "asks": []}, facts)
     assert R.faithful({"headline": "Compliance 93.6", "explanation": "", "risks": [], "asks": []}, facts)
     assert not R.faithful({"headline": "30 flights cancelled", "explanation": "", "risks": [], "asks": []}, facts)
+    # COO briefs use other keys; an invented number there must be rejected too
+    brief = {"sitrep": "26 flights cancelled", "recommendation": "Hold.", "decisions_needed": [], "watch_items": [], "conflicts": []}
+    assert R.faithful(brief, facts)
+    assert not R.faithful({**brief, "sitrep": "999 passengers waiting"}, facts)
+    assert not R.faithful({**brief, "watch_items": ["Cancel 888 more"]}, facts)
 
 
 def test_budget_guard_stops_live_calls():
@@ -23,9 +29,11 @@ def test_budget_guard_stops_live_calls():
 
 
 @pytest.fixture(scope="module")
-def run(built):
+def run(built, tmp_path_factory):
     case = Case().run()
-    notes, briefs, rt = R.explain_run(case, "fixture")
+    with pytest.MonkeyPatch.context() as mp:                      # degraded mode: no recorded answers at all
+        mp.setattr(provider, "FIXTURES_DIR", tmp_path_factory.mktemp("no_fixtures"))
+        notes, briefs, rt = R.explain_run(case, "fixture")
     run_id = store.save_run(case, mode="test", label="pytest", llm_calls=rt.calls, notes=notes, briefs=briefs)
     return case, notes, briefs, run_id
 

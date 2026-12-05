@@ -1,0 +1,35 @@
+{
+  "sitrep": "Level: GROUND STOP since 2026-10-07T12:20. The GDP converted to a Ground Stop, so there are no departures toward MCI and the ramp is closed.\nHeld: 30 departures and 4011 passengers remaining.\nCompliance is watching crew duty, the 30-minute passenger notification clock and the tarmac clock. The facts give no remaining-time values for any of them.\nNo plan has been scored or blocked this cycle, and no options have been proposed. 12 approvals are recorded so far, and the cost ledger stands at 0 USD.",
+  "recommendation": "There are no options to rank this cycle, so put safety and legality first. Have the Duty Manager decide now on deplaning aircraft held at gates with passengers aboard, and get Crew Scheduling's duty-limit list to a human fatigue decision-maker. Hold any recovery planning until those facts come back.",
+  "decisions_needed": [
+    "Duty Manager / Ops Control (human-only): decide whether to deplane passengers from aircraft held at gates before tarmac limits are approached. Time remaining per aircraft is not in the facts.",
+    "Crew Scheduling / fatigue authority (human-only): identify which delayed crews are nearest their duty limits. No per-crew figures have been provided, and crews that hit limits could leave some of the 30 departures uncrewable.",
+    "Customer Notification lead: confirm that notifications for all affected departures are going out within the 30-minute window."
+  ],
+  "watch_items": [
+    "Tarmac clock on aircraft held at gates with passengers aboard while the ramp stays closed. No remaining-time values have been provided.",
+    "Crew duty clocks on every delayed crew. A breach would shrink the pool of crewable departures among the 30 remaining.",
+    "30-minute passenger notification clock for all departures. A missed notification is a regulatory issue.",
+    "Vulnerable passengers: no facts provided on unaccompanied minors, wheelchair users or medical needs among the 4011 held. This needs to be reported next cycle.",
+    "Tomorrow's first wave: no facts provided on aircraft or crew positioning for tomorrow's first departures. This needs to be reported next cycle.",
+    "Ramp status and Ground Stop lift time: neither a reopening time nor an end time for the stop is in the facts."
+  ],
+  "conflicts": [
+    "None this cycle. Only Compliance & Safety reported, so there is no disagreement between agents to settle. If recovery options arrive later, rank them in this order: safety and legality, then vulnerable passengers, then tomorrow's first wave, then passengers, then cost."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:27:06.809331+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 707,
+    "output_tokens": 1090,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.02476,
+    "latency_ms": 10734,
+    "fixture_key": "orchestrator__E14__v19__e9b6b7ac08ee",
+    "stop_reason": "end_turn"
+  }
+}

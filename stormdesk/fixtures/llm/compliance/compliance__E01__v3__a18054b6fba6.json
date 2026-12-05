@@ -1,0 +1,29 @@
+{
+  "headline": "Current plan scores 95.7 but is BLOCKED by 3 blocking violations, with 35 warnings.",
+  "explanation": "We scored all 67 remaining departures (9017 passengers) at 50% confidence ahead of severe storms possible tomorrow 11:00-19:00: 21 PROTECT, 9 MITIGATE, 8 CONSOLIDATE_OR_CANCEL, and 29 MONITOR. The current plan scores 95.7 overall, but 3 blocking violations mean it cannot proceed regardless of the high score. The facts given do not identify which rules the 3 blocks or 35 warnings relate to, so those details must be pulled from the compliance log before any revision.",
+  "risks": [
+    "The 3 blocking violations are unspecified in these facts; their nature (e.g., crew legality, maintenance) is unknown and must not be assumed minor.",
+    "Flight scoring is at only 50% confidence, so quadrant assignments may shift as the storm forecast firms up.",
+    "35 warnings could compound into additional blocks if the plan is revised under time pressure."
+  ],
+  "asks": [
+    "Orchestrator: route the 3 blocking violations to the responsible department owners for a revised plan, since a high score does not override a block.",
+    "Human approvers (duty manager): confirm you will not act on the current plan until all 3 blocks are cleared and re-scored."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:21:54.632220+00:00",
+    "agent": "compliance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 373,
+    "output_tokens": 465,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 667,
+    "cost_usd": 0.014127,
+    "latency_ms": 6721,
+    "fixture_key": "compliance__E01__v3__a18054b6fba6",
+    "stop_reason": "end_turn"
+  }
+}

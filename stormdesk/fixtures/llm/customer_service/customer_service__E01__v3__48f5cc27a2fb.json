@@ -1,0 +1,29 @@
+{
+  "headline": "Custody plan approved for 2 unaccompanied minors booked on F06 to CUN; guardians must be called.",
+  "explanation": "F06 to CUN has 2 unaccompanied minors booked, but Southwest does not accept minors on international flights (R21). The plan is to not board them; a human agent calls each guardian and either rebooks with an adult or refunds. The Customer service supervisor (simulated) approved this recommendation. This is a storm watch for 11:00-19:00 tomorrow, with 67 departures and 9017 passengers still to handle, ramp open, and 2 approvals so far.",
+  "risks": [
+    "If guardians are not reached before F06 boards, the 2 minors could arrive at the gate with no custody arrangement.",
+    "Facts do not say whether the guardians have been contacted yet or who the assigned human agent is.",
+    "Facts do not cover hotel, transport or rebooking plans for the other 9017 passengers if the storm hits."
+  ],
+  "asks": [
+    "Customer service supervisor: assign a named human agent to call both guardians and confirm rebooking with an adult or refund before F06 boarding.",
+    "F06 gate staff: confirm the 2 unaccompanied minors are flagged so they are not boarded."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:22:05.512604+00:00",
+    "agent": "customer_service",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 306,
+    "output_tokens": 421,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 667,
+    "cost_usd": 0.012979,
+    "latency_ms": 4953,
+    "fixture_key": "customer_service__E01__v3__48f5cc27a2fb",
+    "stop_reason": "end_turn"
+  }
+}

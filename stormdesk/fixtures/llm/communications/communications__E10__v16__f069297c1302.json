@@ -1,0 +1,28 @@
+{
+  "headline": "Ramp closed for lightning within 3 miles; 36 departures and 4827 passengers remaining await all-clear.",
+  "explanation": "At 10:40, lightning within 3 miles closed the ramp, and the event is at watch level. Communications automatically drafted a notice (CO-01, tier T1) telling ramp staff, the fuel consortium and caterers to hold all ramp work until the all-clear. 36 departures and 4827 passengers remain, and 10 approvals have been recorded so far. The facts include no drafted messages for airport management, CBP or TSA, and no expected all-clear time.",
+  "risks": [
+    "Messages for airport management, CBP and TSA are not in this cycle's facts, so those audiences may not have consistent information yet.",
+    "No all-clear time is given, so the duration of the hold and its effect on the 36 departures is unknown."
+  ],
+  "asks": [
+    "Orchestrator: confirm whether messages to airport management, CBP and TSA should be drafted this cycle.",
+    "Ramp/station leadership (the human responsible for lifting the closure): tell Communications when the all-clear is called so the release notice can go out."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:25:33.540472+00:00",
+    "agent": "communications",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 222,
+    "output_tokens": 383,
+    "cache_read_tokens": 662,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.00868,
+    "latency_ms": 4338,
+    "fixture_key": "communications__E10__v16__f069297c1302",
+    "stop_reason": "end_turn"
+  }
+}

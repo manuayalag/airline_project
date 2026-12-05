@@ -1,0 +1,29 @@
+{
+  "headline": "Current plan scores 90.3 but is BLOCKED by 2 blocking violations, with 63 warnings.",
+  "explanation": "We scored all 51 remaining departures at 90% confidence: 16 PROTECT, 10 MITIGATE, 21 MONITOR and 4 CONSOLIDATE_OR_CANCEL. The current plan scores 90.3 out of 100, but it has 2 blocking violations, so it cannot go forward as-is regardless of the high score. The facts given do not say which rules the 2 blocking violations or the 63 warnings involve. With the storm developing faster and multiple waves possible, 6792 passengers remain on these departures.",
+  "risks": [
+    "The plan stays blocked until both blocking violations are resolved; a high score does not override a block.",
+    "The specific rules behind the 2 blocks and 63 warnings are not in this cycle's facts, so the fix cannot be described here.",
+    "A faster-developing storm with multiple waves may add new violations before a revised plan is scored."
+  ],
+  "asks": [
+    "Orchestrator: route a revised plan that resolves the 2 blocking violations back to Compliance & Safety for re-scoring.",
+    "Human approvers (flight release / duty managers): review the 4 CONSOLIDATE_OR_CANCEL flights; consolidation or cancellation is your call."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:23:38.875581+00:00",
+    "agent": "compliance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 368,
+    "output_tokens": 452,
+    "cache_read_tokens": 667,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.010645,
+    "latency_ms": 5163,
+    "fixture_key": "compliance__E03__v11__30ca346a42dd",
+    "stop_reason": "end_turn"
+  }
+}

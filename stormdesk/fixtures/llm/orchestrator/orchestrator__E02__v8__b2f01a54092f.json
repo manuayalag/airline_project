@@ -1,0 +1,42 @@
+{
+  "sitrep": "WATCH level at 2026-10-06T18:00: confidence rising on 60-70 mph winds at MCI, closure possible. The Director accepted cancelling 8 of 40 storm-window flights (F29, F31, F36, F40, F41, F43, F47, F56), affecting 1190 passengers. 59 departures and 7827 passengers remain, the ramp is open, and 6 approvals have been given so far. Cancellation notices are sent, catering is pulled for the 8 flights, and 0 round trips are cancelled, so aircraft stay at MCI. SAFETY FLAG: Compliance reports the current plan BLOCKED, with 3 blocking violations and 35 warnings across 67 departures scored.",
+  "recommendation": "Treat the Compliance block as binding. Have Compliance confirm right away whether the 3 blocking violations apply to the plan version 6 schedule of 59 departures, and execute nothing further until they are named and cleared by the responsible humans. In parallel, approve the bulk rebooking offers and focus reaccommodation on the 249 passengers who have no seat tomorrow yet.",
+  "decisions_needed": [
+    "Compliance & Safety: confirm whether the BLOCKED score (3 blocking violations) was run on the current plan or on the pre-cancellation schedule. They scored 67 departures, but 59 remain. Also identify the 3 violations; the facts do not name them.",
+    "Customer service supervisor: approve bulk rebooking of the cancelled flights. 552 passengers fit on other flights to the same city and 389 fit on later flights, sent as offers with a refund option.",
+    "Director, Network Operations Control: confirm F37, F38 and F45 stay protected despite high risk, or set the trigger that reopens them for review. Their release remains a human dispatch call.",
+    "Airport/station leadership (human-only): advise on closure timing so the 59 remaining departures can be re-evaluated.",
+    "Communications lead: decide whether to pre-draft closure-scenario notices for airport management, CBP and TSA now.",
+    "Materials, fuel and provisioning managers: name who triggers fast catering reinstatement if any of the 8 removed departures return to the schedule."
+  ],
+  "watch_items": [
+    "Wind forecast and closure decision. Closure would affect many of the 59 departures and 7827 passengers, and aircraft held at MCI depend on the airport and ramp staying usable.",
+    "249 passengers from cancelled flights have no seat tomorrow yet. The facts have no data on vulnerable passengers (unaccompanied minors, mobility needs, etc.) among them, which is needed to prioritise.",
+    "Fuel, parts and ground-supply status for the remaining 59 departures is not in the facts.",
+    "Any new plan version requires re-checking all communication drafts before sending. Airport management, CBP and TSA have received no messages this cycle.",
+    "Passenger entitlements (weather, uncontrollable): rebooking or a refund on request. Meals and hotels are not owed, but discounted hotel rates are offered (R17, R19).",
+    "The cost ledger shows USD 0. It is unclear whether costs are not yet being recorded.",
+    "No ranked options were supplied by code this cycle, so no 2-3 option ranking can be given."
+  ],
+  "conflicts": [
+    "Compliance reports the plan BLOCKED (3 blocking violations), yet Aircraft & Route Planning, Communications and Logistics report approved and executed actions. Safety and legality rank first, so the block stands until Compliance confirms it does not apply to plan version 6 or the violations are cleared by humans.",
+    "Departure counts differ: Compliance scored 67 departures while the picture shows 59 remaining (8 were cancelled). This is unresolved until Compliance re-scores the current plan; do not assume the block has cleared.",
+    "F37, F38 and F45 are kept despite high risk to protect hangar positioning and priority, which serves tomorrow's first wave. Safety ranks above the first wave, so their release stays a human dispatch decision and the Director should set a review trigger.",
+    "Logistics notes that if the storm weakens, some of the 8 cancelled flights may need catering restored. Any reinstatement must first pass Compliance and a re-check of the communication drafts."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:23:33.710624+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 1854,
+    "output_tokens": 2582,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.059188,
+    "latency_ms": 27816,
+    "fixture_key": "orchestrator__E02__v8__b2f01a54092f",
+    "stop_reason": "end_turn"
+  }
+}

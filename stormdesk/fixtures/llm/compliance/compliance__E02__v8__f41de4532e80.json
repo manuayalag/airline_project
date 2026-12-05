@@ -1,0 +1,30 @@
+{
+  "headline": "Current plan is BLOCKED: score 95.7 but 3 blocking violations and 35 warnings must be resolved.",
+  "explanation": "At 18:00 the storm watch strengthened (60-70 mph winds, closure possible). We scored 67 remaining departures at 70% confidence: 20 PROTECT, 10 MITIGATE, 9 CONSOLIDATE_OR_CANCEL, 28 MONITOR. The current plan scores 95.7 but is BLOCKED by 3 blocking violations; a high score does not override a block, so it cannot proceed until they are fixed. Delays are classified as weather (uncontrollable): passengers get rebooking or a refund on request, meals and hotels are not owed, but discounted hotel rates are offered (R17, R19).",
+  "risks": [
+    "The 3 blocking violations are not itemized in these facts; approvers must review them before any revised plan.",
+    "Flight counts differ: 67 departures were scored but the picture shows 59 departures remaining with 7827 passengers. Reconcile before acting.",
+    "Possible airport closure at 60-70 mph winds; closure is a human-only call."
+  ],
+  "asks": [
+    "Orchestrator: route the 3 blocking violations to the responsible department owners for correction and rescoring.",
+    "Duty manager: decide whether to accept the 9 CONSOLIDATE_OR_CANCEL flights for consolidation or cancellation.",
+    "Airport/ops leadership: decide on closure readiness given the 60-70 mph wind forecast."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:22:44.707385+00:00",
+    "agent": "compliance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 485,
+    "output_tokens": 516,
+    "cache_read_tokens": 667,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.012393,
+    "latency_ms": 6133,
+    "fixture_key": "compliance__E02__v8__f41de4532e80",
+    "stop_reason": "end_turn"
+  }
+}

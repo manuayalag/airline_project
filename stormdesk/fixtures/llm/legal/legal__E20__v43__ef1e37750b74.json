@@ -1,0 +1,29 @@
+{
+  "headline": "Counsel on duty accepted the gray-area recommendation; 0 departures and 0 passengers remain, ramp closed.",
+  "explanation": "Legal task LE-02 sent two gray-area cases to Counsel on duty: the plan for minors in custody and the plan for passengers staying overnight in the terminal. Counsel (simulated) accepted the recommendation. This is approval number 29 so far in the event. The storm may last 12-24 more hours, or 24-36 hours in the worst case, and hotels are nearly exhausted. That makes the overnight terminal plan and minor custody more likely to be stretched over a longer period.",
+  "risks": [
+    "The facts do not include the actual terms of the minor custody plan or the overnight terminal plan, so the legal exposure of the specific measures cannot be stated here.",
+    "If the event runs to the 24-36 h worst case with hotels exhausted, the overnight terminal and custody arrangements may run longer than the period Counsel reviewed.",
+    "Counsel's approval was simulated. A real Counsel sign-off should be confirmed before relying on it."
+  ],
+  "asks": [
+    "Counsel on duty: confirm the approval is still valid if the disruption extends to 24-36 h.",
+    "Orchestrator: route the details of both plans so the legal record shows exactly what was approved."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:30:40.975164+00:00",
+    "agent": "legal",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 258,
+    "output_tokens": 443,
+    "cache_read_tokens": 662,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.010024,
+    "latency_ms": 5378,
+    "fixture_key": "legal__E20__v43__ef1e37750b74",
+    "stop_reason": "end_turn"
+  }
+}

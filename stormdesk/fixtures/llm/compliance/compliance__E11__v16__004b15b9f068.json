@@ -1,0 +1,29 @@
+{
+  "headline": "Ramp reopened at 11:05 after 15 minutes with no strikes within 5 miles; 34 departures remain.",
+  "explanation": "Rule R24 was met: no lightning strikes within 5 miles for 15 minutes, so the ramp reopened automatically and fueling and loading resume. This was an automatic T0 clock check, not an approval of any plan. The picture shows 34 departures and 4550 passengers remaining, with 10 approvals so far. No plan scores were provided this cycle, so Compliance has nothing new to score or block.",
+  "risks": [
+    "Status is still 'watch': a new strike within 5 miles would close the ramp again and restart the 15-minute clock.",
+    "Ramp reopening does not clear individual flights; flight release, airworthiness and crew fatigue remain separate human decisions not covered by these facts.",
+    "No compliance scores for pending recovery plans are in this cycle's facts, so their rule status is unknown here."
+  ],
+  "asks": [
+    "Duty manager / dispatchers: confirm each of the 34 remaining departures is released individually before boarding resumes; the ramp reopening is not a release.",
+    "Crew scheduling: confirm crew duty and fatigue status for resumed flights, since no fatigue data was provided this cycle."
+  ],
+  "confidence": "high",
+  "_meta": {
+    "at": "2026-12-01T14:25:50.592520+00:00",
+    "agent": "compliance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 229,
+    "output_tokens": 425,
+    "cache_read_tokens": 667,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.009549,
+    "latency_ms": 4942,
+    "fixture_key": "compliance__E11__v16__004b15b9f068",
+    "stop_reason": "end_turn"
+  }
+}

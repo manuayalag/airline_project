@@ -1,0 +1,28 @@
+{
+  "headline": "Lightning within 3 miles closed the MCI ramp; 31 departures and 4143 passengers are on hold.",
+  "explanation": "At 12:05 a strike within 3 miles automatically closed the ramp under rule R24 and stopped fueling under rule R25. Tarmac delay clocks now run for any aircraft already boarded. No plan was scored this cycle, so no compliance score or block is reported. The facts do not say how many aircraft are boarded or how long their clocks have run.",
+  "risks": [
+    "Boarded aircraft may approach tarmac delay limits while the ramp stays closed. Elapsed times were not provided.",
+    "Fueling is stopped under R25. Departures that need fuel cannot be released until fueling resumes."
+  ],
+  "asks": [
+    "Ramp/station manager (human-only): confirm when lightning conditions allow reopening the ramp and resuming fueling under R24/R25.",
+    "Duty manager: provide the count of boarded aircraft and their tarmac clock times so Compliance can track the limits."
+  ],
+  "confidence": "medium",
+  "_meta": {
+    "at": "2026-12-01T14:26:32.702332+00:00",
+    "agent": "compliance",
+    "purpose": "note",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 284,
+    "output_tokens": 348,
+    "cache_read_tokens": 667,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.008229,
+    "latency_ms": 4924,
+    "fixture_key": "compliance__E13__v19__70d4ff155167",
+    "stop_reason": "end_turn"
+  }
+}

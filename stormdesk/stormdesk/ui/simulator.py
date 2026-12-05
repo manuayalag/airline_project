@@ -22,7 +22,7 @@ METRICS = [   # field, label, lower is better
     ("avoidable_cancels", "Cancelled although it could have flown", True), ("pax_without_seat_today", "Passengers without a seat today", True),
     ("vulnerable_without_seat", "Minors and wheelchair users without a seat", True), ("crews_without_room", "Crew members without a room", True),
     ("first_wave_uncovered", "Tomorrow's first wave uncovered", True), ("pax_delay_hours", "Passenger delay hours", True),
-    ("illegal_departures", "Departures beyond crew legal limits", True), ("cost_usd", "Modelled cost (USD)", True),
+    ("illegal_departures", "Departures beyond crew legal limits", True), ("cost_usd", "Delay + crew-hotel cost, USD (cancellations not priced)", True),
 ]
 POLICY = {"baseline": "Reactive NOC", "stormdesk": "STORMDESK"}
 
@@ -142,7 +142,7 @@ def _many(seeds: int, lam: float, closure: str) -> None:
                  column_config={"Reactive NOC": st.column_config.NumberColumn(format="%.1f"), "STORMDESK": st.column_config.NumberColumn(format="%.1f"),
                                 "Change": st.column_config.NumberColumn(format="percent")})
     a, b = st.columns(2)
-    for col, f, title in ((a, "cost_usd", "Modelled cost per storm day (USD)"), (b, "late_cancels", "Late cancellations per storm day")):
+    for col, f, title in ((a, "cost_usd", "Delay + hotel cost per storm day (USD)"), (b, "late_cancels", "Late cancellations per storm day")):
         fig = px.box(df, x="Policy", y=f, color="Policy", points="all", height=320, title=title,
                      color_discrete_map={"Reactive NOC": SERIES["reactive"], "STORMDESK": SERIES["stormdesk"]}, labels={f: "", "Policy": ""})
         fig.update_layout(showlegend=False)
@@ -276,5 +276,5 @@ def _result(outs: list[dict]) -> None:
                 tile(int(sd["late_cancels"]) - int(base["late_cancels"]), "Change in late cancellations", 2,
                      tone="ok" if sd["late_cancels"] < base["late_cancels"] else ""),
                 tile(("+" if base["cost_usd"] >= sd["cost_usd"] else "-") + f"${abs(base['cost_usd'] - sd['cost_usd']):,.0f}",
-                     "Modelled saving with STORMDESK", 3, tone="ok" if sd["cost_usd"] < base["cost_usd"] else "bad")]))
+                     "Delay + hotel saving (cancellations not priced)", 3, tone="ok" if sd["cost_usd"] < base["cost_usd"] else "bad")]))
     _compare(outs)

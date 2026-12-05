@@ -1,0 +1,38 @@
+{
+  "sitrep": "Level: GROUND STOP at MCI as of 2026-10-07T15:35. Second storm wave: lightning strike 3 mi out.\nWhat changed: ramp is closed under R24 and fueling is stopped under R25. These are automatic safety blocks that no agent can lift.\nPicture: 0 departures remaining, 0 passengers remaining, 22 approvals recorded so far, cost ledger at 11220.0 USD.\nNo plans were scored this cycle, so there are no ranked options to present.\nComms has told ramp, the fuel consortium and caterers to hold all ramp work until the all-clear.",
+  "recommendation": "Hold everything under R24/R25 and have the Duty Manager immediately confirm whether any boarded aircraft are on a tarmac clock, since that is the only possible legal or passenger exposure right now. Do not act on any of the 22 prior approvals until Dispatch re-checks them against post-closure conditions.",
+  "decisions_needed": [
+    "Ramp/Station Manager (human-only): decide when the ramp reopens once lightning criteria clear. R24 and R25 stay in force until then.",
+    "Duty Manager: confirm whether any aircraft have passengers boarded and are now running tarmac-delay clocks. The facts report 0 passengers remaining but do not state this explicitly.",
+    "Dispatcher (human-only release call): decide which of the 22 prior approvals must be re-released. Any aircraft whose fueling stopped under R25 must not be released on assumed fuel figures.",
+    "COO: once the ramp reopens, direct a fresh planning cycle. No options exist this cycle to choose from."
+  ],
+  "watch_items": [
+    "Lightning proximity: the ramp stays closed while strikes remain within criteria. The facts do not give the clearing threshold or an expected time.",
+    "Tarmac-delay clocks: the count of aircraft and clock durations is not in the facts and must be confirmed.",
+    "Partially fueled aircraft: the facts do not say which aircraft were mid-fueling when R25 took effect.",
+    "Vulnerable passengers: no data was provided this cycle. Confirm with the station whether any are affected.",
+    "Tomorrow's first wave: no data was provided on aircraft positioning or crew legality. The impact of this closure on the first wave is unknown.",
+    "Cost ledger: at 11220.0 USD. Cost ranks last in priority and should not drive any decision now."
+  ],
+  "conflicts": [
+    "No direct disagreement between agents. Communications' hold notice matches Compliance's R24/R25 blocks.",
+    "Data gap, not a conflict: the picture shows 0 passengers remaining, but Compliance flags that tarmac clocks run for any boarded aircraft and cannot confirm none exist. Under the safety-and-legality-first rule, treat this as unresolved until the Duty Manager confirms.",
+    "The 22 approvals were granted before the closure and may no longer hold under current conditions. Safety and legality rank first, so they must be re-checked before anyone acts on them, even if that delays recovery."
+  ],
+  "_meta": {
+    "at": "2026-12-01T14:30:11.572757+00:00",
+    "agent": "orchestrator",
+    "purpose": "brief",
+    "model": "claude-opus-5-5",
+    "mode": "record",
+    "input_tokens": 796,
+    "output_tokens": 1362,
+    "cache_read_tokens": 660,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.030556,
+    "latency_ms": 13299,
+    "fixture_key": "orchestrator__E19__v34__395143a6af6c",
+    "stop_reason": "end_turn"
+  }
+}
